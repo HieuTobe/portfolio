@@ -57,13 +57,14 @@
   }
 
   function contactHTML() {
-    return '<p class="eyebrow">' + esc(t(S.contact.eyebrow)) + '</p>' +
+    var links = S.socials.map(function (s) { return { l: s.label, u: s.url }; }).concat([{ l: t(S.ui.downloadCv), u: root + S.cv }]);
+    return '<div class="contact__grid"><div class="contact__main"><p class="eyebrow">' + esc(t(S.contact.eyebrow)) + '</p>' +
       '<h2 class="contact__title">' + rich(S.contact.title) + '</h2>' +
       '<a class="contact__mail" href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a>' +
-      '<a class="contact__phone" href="tel:' + esc(S.phoneLink) + '">' + esc(S.phone) + '</a>' +
-      '<div class="socials">' + S.socials.map(function (s) {
-        return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + ' ↗</a>';
-      }).join('') + '<a href="' + root + esc(S.cv) + '" target="_blank" rel="noopener">' + esc(t(S.ui.downloadCv)) + '</a></div>';
+      '<a class="contact__phone" href="tel:' + esc(S.phoneLink) + '">' + esc(S.phone) + '</a></div>' +
+      '<div class="contact__side">' + links.map(function (k, i) {
+        return '<a class="clink" href="' + esc(k.u) + '" target="_blank" rel="noopener"><span class="clink__n">0' + (i + 1) + '</span><span class="clink__l">' + esc(k.l) + '</span><span class="clink__a">↗</span></a>';
+      }).join('') + '</div><span class="contact__star" aria-hidden="true">✦</span></div>';
   }
 
   function cardHTML(w, i) {
@@ -194,6 +195,7 @@
     renderChrome();
     if (document.body.getAttribute('data-page') === 'case') renderCase(); else renderHome();
     reveal();
+    if (window.__fx) window.__fx();
   }
 
   var io = null;
