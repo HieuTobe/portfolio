@@ -170,7 +170,7 @@
   setLang(start || 'en');
   if (isHome && location.hash.length > 1) {
     var jump = function () { var el = document.getElementById(location.hash.slice(1)); var n = $('nav'); if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - (n ? n.offsetHeight : 0) - 12), behavior: 'auto' }); };
-    requestAnimationFrame(jump); window.addEventListener('load', jump);
+    requestAnimationFrame(jump); setTimeout(jump, 300); setTimeout(jump, 900); window.addEventListener('load', function () { jump(); setTimeout(jump, 300); });
   }
 
   window.addEventListener('hashchange', function () { if (document.body.getAttribute('data-page') === 'case') { setLang(lang); window.scrollTo(0, 0); } });
