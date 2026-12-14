@@ -345,7 +345,7 @@ window.SITE = {
       company: "Circle K",
       color: "#9b3324",
       cover: "assets/work/circle-k/cover.jpg", hero: "assets/work/circle-k/hero.jpg",
-      gallery: ["c5","c6","c7","c8","c9"].map(function (n) { return "assets/work/circle-k/" + n + ".jpg"; }),
+      gallery: ["c5","c6","c7","c8","c9","c10","c11","c12"].map(function (n) { return "assets/work/circle-k/" + n + ".jpg"; }),
       tags: ["Convenience Retail", "Promotion"],
       title: { en: "CK Club & CK Go app promotions", vi: "Khuyến mãi trên app CK Club & CK Go" },
       summary: {
@@ -370,7 +370,7 @@ window.SITE = {
       solution: { en: "", vi: "" },
       points: [
         { en: "Cross-functional coordination of monthly CK Club / CK Go promotions and POSM", vi: "Điều phối liên phòng ban cho khuyến mãi CK Club / CK Go và POSM hằng tháng" },
-        { en: "Setting up and monitoring promotion schemes on the CK Club app and CK Go: concert-ticket code (June), summer deals (June), CK Go deal bundles with freeship (August, October, December)", vi: "Thiết lập và theo dõi cơ chế khuyến mãi trên app CK Club và CK Go: mã vé concert (tháng 6), deal hè (tháng 6), các gói deal CK Go kèm freeship (tháng 8, 10, 12)" },
+        { en: "Setting up and monitoring promotion schemes on the CK Club app and CK Go: concert-ticket code (June), summer deals (June), CK Go deal bundles with freeship (August, October, December), monthly gift-with-purchase campaigns (September, November)", vi: "Thiết lập và theo dõi cơ chế khuyến mãi trên app CK Club và CK Go: mã vé concert (tháng 6), deal hè (tháng 6), các gói deal CK Go kèm freeship (tháng 8, 10, 12), quà tặng kèm theo tháng (tháng 9, 11)" },
         { en: "Streamlined coordination and reporting workflows", vi: "Tinh gọn quy trình phối hợp và báo cáo" }
       ],
       how: { en: "", vi: "" },
