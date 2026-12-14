@@ -269,8 +269,8 @@ window.SITE = {
       logo: "assets/logos/nai.png",
       company: "W Business Center · NAI Vietnam",
       color: "#5A3B2A",
-      cover: "assets/work/nai-linkedin/w2.jpg", hero: "assets/work/nai-linkedin/w3.jpg",
-      gallery: ["assets/work/nai-linkedin/w1.jpg", "assets/work/nai-linkedin/w2.jpg", "assets/work/nai-linkedin/w3.jpg"],
+      cover: "assets/work/nai-linkedin/ev1.jpg", hero: "assets/work/nai-linkedin/w2.jpg",
+      gallery: ["assets/work/nai-linkedin/ev1.jpg", "assets/work/nai-linkedin/ev2.jpg", "assets/work/nai-linkedin/sv1.jpg", "assets/work/nai-linkedin/h1.jpg", "assets/work/nai-linkedin/b1.jpg", "assets/work/nai-linkedin/b2.jpg", "assets/work/nai-linkedin/b3.jpg", "assets/work/nai-linkedin/n1.jpg", "assets/work/nai-linkedin/n2.jpg", "assets/work/nai-linkedin/n3.jpg", "assets/work/nai-linkedin/p1.jpg", "assets/work/nai-linkedin/p2.jpg", "assets/work/nai-linkedin/p3.jpg", "assets/work/nai-linkedin/wc1.jpg", "assets/work/nai-linkedin/wc2.jpg", "assets/work/nai-linkedin/nl1.jpg", "assets/work/nai-linkedin/nl2.jpg"],
       tags: ["B2B", "LinkedIn"],
       title: { en: "LinkedIn as a lead-nurturing channel", vi: "LinkedIn thành kênh nuôi dưỡng khách hàng" },
       summary: {
@@ -296,7 +296,9 @@ window.SITE = {
       points: [
         { en: "Content strategy for brand awareness and lead generation", vi: "Chiến lược nội dung cho nhận biết thương hiệu và tìm khách hàng" },
         { en: "Clearer messaging and sales materials for the sales team", vi: "Thông điệp và tài liệu bán hàng rõ ràng hơn cho đội sales" },
-        { en: "Internal and client-facing events", vi: "Sự kiện nội bộ và sự kiện khách hàng" }
+        { en: "Internal and client-facing events", vi: "Sự kiện nội bộ và sự kiện khách hàng" },
+        { en: "Holiday posts, blogs and service promotions for W Business Center", vi: "Bài dịp lễ, blog và bài quảng bá dịch vụ cho W Business Center" },
+        { en: "Market snapshots, website articles, newsletters and event photography for NAI Vietnam", vi: "Báo cáo thị trường (snapshot), bài viết website, newsletter và chụp ảnh sự kiện cho NAI Vietnam" }
       ],
       how: { en: "", vi: "" },
       impact: {
@@ -308,10 +310,10 @@ window.SITE = {
     {
       id: "refico",
       logo: "assets/logos/refico.png",
-      company: "Refico Group",
+      company: "Refico Group · Elite Real Estate",
       color: "#5e4c39",
-      cover: "assets/work/refico/r1.jpg", hero: "assets/work/refico/r1.jpg",
-      gallery: ["assets/work/refico/r1.jpg", "assets/work/refico/r2.jpg", "assets/work/refico/r3.jpg"],
+      cover: "assets/work/refico/cover.jpg", hero: "assets/work/refico/e2.jpg",
+      gallery: ["assets/work/refico/e1.jpg", "assets/work/refico/e2.jpg", "assets/work/refico/e3.jpg", "assets/work/refico/e4.jpg", "assets/work/refico/e6.jpg", "assets/work/refico/e7.jpg", "assets/work/refico/e8.jpg", "assets/work/refico/e5.jpg", "assets/work/refico/r1.jpg"],
       tags: ["Real Estate", "Rebrand"],
       title: { en: "Brand identity refresh", vi: "Làm mới nhận diện thương hiệu" },
       summary: {
@@ -335,7 +337,9 @@ window.SITE = {
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
-        { en: "Brand identity refresh from concept to agency execution", vi: "Làm mới nhận diện từ ý tưởng đến triển khai cùng agency" },
+        { en: "New Elite Real Estate brand visual, from concept to agency execution", vi: "Bộ nhận diện mới cho Elite Real Estate, từ ý tưởng đến triển khai cùng agency" },
+        { en: "Brand collateral: bags, umbrellas, mugs, signage and stationery", vi: "Ấn phẩm thương hiệu: túi, dù, ly, biển hiệu và văn phòng phẩm" },
+        { en: "Social visuals for apartments for rent and for sale", vi: "Hình ảnh mạng xã hội cho căn hộ cho thuê và bán" },
         { en: "Resident, buyer and agent events", vi: "Sự kiện cho cư dân, người mua và môi giới" },
         { en: "Photography, 3D scans and drone footage for listings", vi: "Ảnh, quét 3D và quay flycam cho từng căn hộ" }
       ],
@@ -344,6 +348,44 @@ window.SITE = {
         en: "Consistent brand application across touchpoints, and 100% of available apartments represented across owned and third-party channels.",
         vi: "Thương hiệu được áp dụng nhất quán trên mọi điểm chạm, 100% căn hộ đang bán và cho thuê có mặt trên các kênh của công ty và bên thứ ba."
       },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "dominos",
+      logo: "assets/logos/dominos.png",
+      company: "Domino's Pizza",
+      color: "#7A2E1C",
+      cover: "assets/work/dominos/cover.jpg", hero: "assets/work/dominos/hero.jpg",
+      gallery: ["assets/work/dominos/d1.jpg", "assets/work/dominos/d2.jpg", "assets/work/dominos/d3.jpg", "assets/work/dominos/d4.jpg", "assets/work/dominos/d5.jpg", "assets/work/dominos/d6.jpg", "assets/work/dominos/d7.jpg", "assets/work/dominos/d8.jpg"],
+      tags: ["F&B", "Social Content"],
+      title: { en: "Social content for promotions", vi: "Nội dung mạng xã hội cho khuyến mãi" },
+      summary: {
+        en: "Creative briefs and social posts for seasonal deals, from Father's Day to the 30/4 holiday.",
+        vi: "Brief sáng tạo và bài đăng mạng xã hội cho các ưu đãi theo mùa, từ Ngày của Cha đến lễ 30/4."
+      },
+      headline: {
+        en: "Making every deal *worth a click.*",
+        vi: "Để mỗi ưu đãi đều *đáng một cú chạm.*"
+      },
+      intro: {
+        en: "As a Marketing Intern, I wrote creative briefs, produced social content for promotions and tracked campaign performance.",
+        vi: "Ở vị trí Marketing Intern, mình viết brief sáng tạo, sản xuất nội dung mạng xã hội cho các chương trình khuyến mãi và theo dõi hiệu quả chiến dịch."
+      },
+      facts: {
+        role: { en: "Marketing Intern", vi: "Marketing Intern" },
+        audience: { en: "Pizza lovers, families, students", vi: "Người yêu pizza, gia đình, sinh viên" },
+        tools: { en: "Facebook · Creative briefs · Performance tracking", vi: "Facebook · Brief sáng tạo · Theo dõi hiệu quả" },
+        year: { en: "2021 – 2022", vi: "2021 – 2022" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Creative briefs for seasonal and holiday promotions", vi: "Brief sáng tạo cho khuyến mãi theo mùa và dịp lễ" },
+        { en: "Social posts for buy-one-get-one, free delivery and new menu deals", vi: "Bài đăng cho mua 1 tặng 1, miễn phí giao hàng và món mới" },
+        { en: "Campaign performance tracking", vi: "Theo dõi hiệu quả chiến dịch" }
+      ],
+      how: { en: "", vi: "" },
+      impact: { en: "", vi: "" },
       learned: { en: "", vi: "" }
     }
   ],
@@ -409,6 +451,7 @@ window.SITE = {
   education: [
     { label: { en: "Education", vi: "Học vấn" }, title: { en: "Bachelor of Business Administration, Marketing", vi: "Cử nhân Quản trị Kinh doanh, chuyên ngành Marketing" }, text: { en: "Ton Duc Thang University", vi: "Đại học Tôn Đức Thắng" } },
     { label: { en: "Certification", vi: "Chứng chỉ" }, title: { en: "SMEI Certified Professional Marketer (SCPM™)", vi: "SMEI Certified Professional Marketer (SCPM™)" }, text: { en: "Sales & Marketing Executives International", vi: "Sales & Marketing Executives International" } },
+    { label: { en: "Tools", vi: "Công cụ" }, title: { en: "Illustrator · Photoshop · Canva", vi: "Illustrator · Photoshop · Canva" }, text: { en: "Microsoft Office (Excel, Word, PowerPoint)", vi: "Microsoft Office (Excel, Word, PowerPoint)" } },
     { label: { en: "Languages", vi: "Ngoại ngữ" }, title: { en: "English: Advanced (IELTS 6.0)", vi: "Tiếng Anh: Nâng cao (IELTS 6.0)" }, text: { en: "French: Basic", vi: "Tiếng Pháp: Cơ bản" } }
   ],
 

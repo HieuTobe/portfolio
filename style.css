@@ -101,7 +101,7 @@ em{font-style:italic;color:var(--accent)}
 .xp__role{font-size:16px;align-self:center}
 .xp__date{font-size:14px;color:var(--muted);text-align:right;align-self:center}
 .xp li p{grid-column:1/-1;font-size:15px;color:var(--muted)}
-.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;margin-top:64px}
 .edu h3{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.25;margin-bottom:6px}
 .edu p:not(.eyebrow){color:var(--muted);font-size:15px}
 
