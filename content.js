@@ -7,7 +7,7 @@
    - Mỗi đoạn chữ có 2 bản:  { en: "Tiếng Anh", vi: "Tiếng Việt" }
      Chỉ sửa phần chữ nằm giữa 2 dấu ngoặc kép " ".
    - Muốn tô màu vàng nghiêng một cụm từ: bọc nó trong *dấu sao*.
-     Ví dụ: "Mình biến *kế hoạch* thành kết quả"
+     Ví dụ: "Tôi biến *kế hoạch* thành kết quả"
    - Để trống "" (ví dụ { en: "", vi: "" }) thì mục đó tự ẩn khỏi web.
    - Ảnh: đặt file vào thư mục assets/ rồi ghi đường dẫn, ví dụ
      "assets/work/getfit/cover.jpg". Để trống "" thì web hiện khung chờ ảnh.
@@ -46,7 +46,7 @@ window.SITE = {
     year: { en: "Year", vi: "Năm" },
     problem: { en: "The problem", vi: "Vấn đề" },
     solution: { en: "The solution", vi: "Giải pháp" },
-    how: { en: "How I did it", vi: "Cách mình làm" },
+    how: { en: "How I did it", vi: "Cách tôi làm" },
     impact: { en: "Impact", vi: "Tác động" },
     learned: { en: "What I learned", vi: "Bài học" },
     learnedAlt: { en: "Lessons & what I'm proudest of", vi: "Bài học & điều tôi tự hào nhất" },
@@ -62,13 +62,13 @@ window.SITE = {
     eyebrow: { en: "Brand Marketing Specialist · Ho Chi Minh City", vi: "Brand Marketing Specialist · TP. Hồ Chí Minh" },
     title: {
       en: "Hi, I'm Hiếu. I turn *brand plans* into *in-store results.*",
-      vi: "Xin chào, mình là Hiếu. Mình biến *kế hoạch thương hiệu* thành *kết quả tại cửa hàng.*"
+      vi: "Xin chào, tôi là Hiếu. Tôi biến *kế hoạch thương hiệu* thành *kết quả tại cửa hàng.*"
     },
     sub: {
       en: "4+ years planning campaigns, activations and promotions across Jewelry, Convenience Retail, Real Estate, B2B, F&B and Services.",
       vi: "Hơn 4 năm lên kế hoạch và triển khai campaign, activation và khuyến mãi trong các ngành Trang sức, Bán lẻ tiện lợi, Bất động sản, B2B, F&B và Dịch vụ."
     },
-    ctaPrimary: { en: "Let's talk", vi: "Trò chuyện cùng mình" },
+    ctaPrimary: { en: "Let's talk", vi: "Trò chuyện cùng tôi" },
     ctaSecondary: { en: "See my work ↓", vi: "Xem dự án ↓" }
   },
 
@@ -104,7 +104,7 @@ window.SITE = {
       },
       intro: {
         en: "I designed and built a secure webapp that turns long promotion notices into clear, searchable cards that store teams can check in seconds.",
-        vi: "Mình thiết kế và xây dựng một webapp bảo mật, biến các thông báo khuyến mãi dài thành những thẻ nội dung rõ ràng, dễ tra cứu, để đội ngũ cửa hàng kiểm tra trong vài giây."
+        vi: "Tôi thiết kế và xây dựng một webapp bảo mật, biến các thông báo khuyến mãi dài thành những thẻ nội dung rõ ràng, dễ tra cứu, để đội ngũ cửa hàng kiểm tra trong vài giây."
       },
       facts: {
         role: { en: "Owner: idea, design, build, rollout", vi: "Phụ trách: ý tưởng, thiết kế, xây dựng, triển khai" },
@@ -128,7 +128,7 @@ window.SITE = {
       ],
       how: {
         en: "As a marketer rather than a developer, I worked in a low-code way with AI as my pair programmer. Google Sheets holds the data, Apps Script handles sign-in, GitHub keeps the code and Cloudflare Pages publishes each update in about two minutes.",
-        vi: "Là người làm marketing chứ không phải lập trình viên, mình làm theo hướng low-code với AI như một người cùng lập trình. Google Sheets lưu dữ liệu, Apps Script xử lý đăng nhập, GitHub giữ mã nguồn và Cloudflare Pages phát hành mỗi bản cập nhật trong khoảng hai phút."
+        vi: "Là người làm marketing chứ không phải lập trình viên, tôi làm theo hướng low-code với AI như một người cùng lập trình. Google Sheets lưu dữ liệu, Apps Script xử lý đăng nhập, GitHub giữ mã nguồn và Cloudflare Pages phát hành mỗi bản cập nhật trong khoảng hai phút."
       },
       impact: { en: "", vi: "" },
       learned: {
@@ -217,7 +217,7 @@ window.SITE = {
       },
       intro: {
         en: "As Display & Promotion Specialist, I coordinated nationwide in-store promotions and POSM across offline and e-commerce channels.",
-        vi: "Ở vị trí Display & Promotion Specialist, mình điều phối khuyến mãi tại điểm bán và POSM trên toàn quốc, cả kênh cửa hàng và thương mại điện tử."
+        vi: "Ở vị trí Display & Promotion Specialist, tôi điều phối khuyến mãi tại điểm bán và POSM trên toàn quốc, cả kênh cửa hàng và thương mại điện tử."
       },
       facts: {
         role: { en: "Display & Promotion Specialist", vi: "Display & Promotion Specialist" },
@@ -258,7 +258,7 @@ window.SITE = {
       },
       intro: {
         en: "I owned end-to-end integrated campaigns online and offline, from communication strategy and media budget to agency and vendor management.",
-        vi: "Mình phụ trách trọn vẹn các chiến dịch tích hợp online và offline, từ chiến lược truyền thông, ngân sách media đến quản lý agency và nhà cung cấp."
+        vi: "Tôi phụ trách trọn vẹn các chiến dịch tích hợp online và offline, từ chiến lược truyền thông, ngân sách media đến quản lý agency và nhà cung cấp."
       },
       facts: {
         role: { en: "Marketing Specialist", vi: "Marketing Specialist" },
@@ -299,7 +299,7 @@ window.SITE = {
       },
       intro: {
         en: "I developed digital content strategies, sales materials and events to drive awareness and leads for a business center and a commercial real estate advisory.",
-        vi: "Mình xây dựng chiến lược nội dung số, tài liệu bán hàng và sự kiện để tăng nhận biết và khách hàng tiềm năng cho một trung tâm dịch vụ văn phòng và một đơn vị tư vấn bất động sản thương mại."
+        vi: "Tôi xây dựng chiến lược nội dung số, tài liệu bán hàng và sự kiện để tăng nhận biết và khách hàng tiềm năng cho một trung tâm dịch vụ văn phòng và một đơn vị tư vấn bất động sản thương mại."
       },
       facts: {
         role: { en: "Marketing Executive", vi: "Marketing Executive" },
@@ -342,7 +342,7 @@ window.SITE = {
       },
       intro: {
         en: "I managed the website and fanpage, led the rebranding with external agencies and produced multimedia content for property sales and leasing.",
-        vi: "Mình quản lý website và fanpage, dẫn dắt dự án làm mới thương hiệu cùng agency và sản xuất nội dung đa phương tiện cho hoạt động bán và cho thuê."
+        vi: "Tôi quản lý website và fanpage, dẫn dắt dự án làm mới thương hiệu cùng agency và sản xuất nội dung đa phương tiện cho hoạt động bán và cho thuê."
       },
       facts: {
         role: { en: "Marketing Executive", vi: "Marketing Executive" },
@@ -385,7 +385,7 @@ window.SITE = {
       },
       intro: {
         en: "As a Marketing Intern, I wrote creative briefs, produced social content for promotions and tracked campaign performance.",
-        vi: "Ở vị trí Marketing Intern, mình viết brief sáng tạo, sản xuất nội dung mạng xã hội cho các chương trình khuyến mãi và theo dõi hiệu quả chiến dịch."
+        vi: "Ở vị trí Marketing Intern, tôi viết brief sáng tạo, sản xuất nội dung mạng xã hội cho các chương trình khuyến mãi và theo dõi hiệu quả chiến dịch."
       },
       facts: {
         role: { en: "Marketing Intern", vi: "Marketing Intern" },
@@ -407,7 +407,7 @@ window.SITE = {
   ],
 
   /* ---------- 4. DẢI THƯƠNG HIỆU ---------- */
-  brandsLabel: { en: "Brands I've worked with", vi: "Các thương hiệu mình đã đồng hành" },
+  brandsLabel: { en: "Brands I've worked with", vi: "Các thương hiệu tôi đã đồng hành" },
   // logo: đường dẫn ảnh logo (nền trong suốt). Để trống "" thì hiện tên bằng chữ.
   brands: [
     // h = chiều cao logo (px) để các logo cân nhau; logo trống thì hiện tên dạng chữ
@@ -422,7 +422,7 @@ window.SITE = {
   ],
 
   /* ---------- 5. WHAT I DO ---------- */
-  servicesTitle: { en: "What I do", vi: "Mình làm gì" },
+  servicesTitle: { en: "What I do", vi: "Tôi làm gì" },
   services: [
     { title: { en: "Campaigns & Activation", vi: "Campaign & Activation" },
       text: { en: "Plan and run key brand and commercial campaigns, events and on-ground activations, from brief to post-event measurement.", vi: "Lên kế hoạch và triển khai chương trình thương hiệu, thương mại trọng điểm, sự kiện và activation, từ brief đến đo lường sau sự kiện." } },
@@ -435,15 +435,15 @@ window.SITE = {
   ],
 
   /* ---------- 6. ABOUT ---------- */
-  aboutTitle: { en: "About me", vi: "Về mình" },
+  aboutTitle: { en: "About me", vi: "Về tôi" },
   aboutPhotos: [],   // tối đa 3 ảnh đời thường, ví dụ ["assets/about/1.jpg"]
   about: [
     { en: "I started in marketing running a fanpage and paid ads for a small coffee shop serving a student neighborhood. Since then I have worked across eight brands and five industries, from pizza and gyms to real estate, convenience retail and fine jewelry.",
-      vi: "Mình bắt đầu làm marketing bằng việc quản lý fanpage và chạy quảng cáo cho một quán cà phê nhỏ ở khu vực sinh viên. Từ đó đến nay, mình đã đi qua tám thương hiệu và năm ngành hàng, từ pizza, phòng gym đến bất động sản, bán lẻ tiện lợi và trang sức cao cấp." },
+      vi: "Tôi bắt đầu làm marketing bằng việc quản lý fanpage và chạy quảng cáo cho một quán cà phê nhỏ ở khu vực sinh viên. Từ đó đến nay, tôi đã đi qua tám thương hiệu và năm ngành hàng, từ pizza, phòng gym đến bất động sản, bán lẻ tiện lợi và trang sức cao cấp." },
     { en: "What ties it together is one question: does this activity actually move the business? I like working where brand meets sales, aligning brand teams, store operations and partners so a campaign looks consistent and also delivers measurable results.",
-      vi: "Điều xuyên suốt là một câu hỏi: hoạt động này có thực sự giúp kinh doanh tốt hơn không? Mình thích làm việc ở điểm giao giữa thương hiệu và bán hàng, kết nối đội brand, vận hành cửa hàng và đối tác để chương trình vừa nhất quán, vừa mang lại kết quả đo lường được." },
+      vi: "Điều xuyên suốt là một câu hỏi: hoạt động này có thực sự giúp kinh doanh tốt hơn không? Tôi thích làm việc ở điểm giao giữa thương hiệu và bán hàng, kết nối đội brand, vận hành cửa hàng và đối tác để chương trình vừa nhất quán, vừa mang lại kết quả đo lường được." },
     { en: "I am proactive, self-disciplined and always willing to learn. When I find a repetitive problem, I try to build a tool for it.",
-      vi: "Mình chủ động, kỷ luật và luôn sẵn sàng học hỏi. Khi gặp một vấn đề lặp đi lặp lại, mình thử xây công cụ để giải quyết nó." }
+      vi: "Tôi chủ động, kỷ luật và luôn sẵn sàng học hỏi. Khi gặp một vấn đề lặp đi lặp lại, tôi thử xây công cụ để giải quyết nó." }
   ],
 
   /* ---------- 7. KINH NGHIỆM ---------- */
