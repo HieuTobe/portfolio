@@ -84,9 +84,8 @@
       var groups = c.groups.map(function (g) {
         var items = g.items.map(byId).filter(Boolean);
         return '<div class="cgroup"><p class="cgroup__label">' + esc(t(g.label)) + '<span>' + items.length + '</span></p>' +
-          '<div class="grid' + (c.lead ? '' : ' grid--sm') + (items.length === 1 && c.lead ? ' grid--one' : '') + '">' + items.map(function (w) { return cardHTML(w, n++); }).join('') + '</div></div>';
+          '<div class="grid' + (c.lead ? '' : ' grid--sm') + (items.length === 1 ? ' grid--one' : '') + '">' + items.map(function (w) { return cardHTML(w, n++); }).join('') + '</div></div>';
       }).join('');
-      if (!c.lead) groups = '<div class="cblock__cols">' + groups + '</div>';
       return '<article class="cblock' + (c.lead ? ' cblock--lead' : '') + '">' +
         '<header class="cblock__head"><div class="cblock__logos">' + logos + '</div>' +
         '<div class="cblock__info"><h3>' + esc(c.company) + '</h3><p class="cblock__role">' + esc(t(c.role)) + ' · ' + esc(t(c.date)) + '</p>' +
