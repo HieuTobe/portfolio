@@ -21,16 +21,18 @@
   function $(id) { return document.getElementById(id); }
   function set(id, html) { var el = $(id); if (el) el.innerHTML = html; }
   var root = document.body.getAttribute('data-root') || '';
+  var isHome = document.body.getAttribute('data-page') !== 'case';
+  var home = isHome ? '' : root + './';
 
   /* ---------- Phần dùng chung ---------- */
   function renderChrome() {
     set('nav', [
-      '<a href="' + root + 'index.html" class="nav__name">' + esc(S.name) + ' <span>(' + esc(S.nickname) + ')</span></a>',
+      '<a href="' + (isHome ? '#top' : root + './') + '" class="nav__name">' + esc(S.name) + ' <span>(' + esc(S.nickname) + ')</span></a>',
       '<nav class="nav__links">',
-      '<a href="' + root + 'index.html#work">' + esc(t(S.ui.work)) + '</a>',
-      '<a href="' + root + 'index.html#about">' + esc(t(S.ui.about)) + '</a>',
-      '<a href="' + root + 'index.html#experience">' + esc(t(S.ui.experience)) + '</a>',
-      '<a href="' + root + 'index.html#contact">' + esc(t(S.ui.contact)) + '</a>',
+      '<a href="' + home + '#work">' + esc(t(S.ui.work)) + '</a>',
+      '<a href="' + home + '#about">' + esc(t(S.ui.about)) + '</a>',
+      '<a href="' + home + '#experience">' + esc(t(S.ui.experience)) + '</a>',
+      '<a href="' + home + '#contact">' + esc(t(S.ui.contact)) + '</a>',
       '</nav>',
       '<div class="nav__actions">',
       '<button class="burger" id="burger" aria-label="' + esc(t(S.ui.menu)) + '" aria-expanded="false"><span></span><span></span></button>',
@@ -40,6 +42,15 @@
     ].join(''));
     $('langToggle').onclick = function () { setLang(lang === 'vi' ? 'en' : 'vi'); };
     var navEl = $('nav'), burger = $('burger');
+    if (isHome) document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+      var id = a.getAttribute('href').slice(1);
+      var el = id === 'top' ? document.body : document.getElementById(id); if (!el) return;
+      e.preventDefault(); navEl.classList.remove('open'); burger.setAttribute('aria-expanded', false);
+      var y = id === 'top' ? 0 : el.getBoundingClientRect().top + window.pageYOffset - navEl.offsetHeight - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      if (history.replaceState) history.replaceState(null, '', id === 'top' ? location.pathname : '#' + id);
+    });
     burger.onclick = function () { var o = navEl.classList.toggle('open'); burger.setAttribute('aria-expanded', o); };
     navEl.querySelectorAll('.nav__links a').forEach(function (a) { a.addEventListener('click', function () { navEl.classList.remove('open'); burger.setAttribute('aria-expanded', false); }); });
     set('footer', '<span>© ' + new Date().getFullYear() + ' ' + esc(S.name) + ' (' + esc(S.nickname) + ')</span><span>' + esc(t(S.ui.footer)) + '</span>');
@@ -115,7 +126,7 @@
       return '<section class="chapter"><h2>' + esc(t(label)) + '</h2><div class="body">' + body + '</div></section>';
     }
     set('case', [
-      '<section class="case-hero"><a class="back" href="index.html#work">' + esc(t(S.ui.allWork)) + '</a>',
+      '<section class="case-hero"><a class="back" href="./#work">' + esc(t(S.ui.allWork)) + '</a>',
       '<p class="eyebrow">' + esc(w.company) + ' · ' + esc(w.tags.join(' · ')) + '</p>',
       '<h1>' + rich(w.headline) + '</h1><p class="hero__sub">' + esc(t(w.intro)) + '</p></section>',
       '<dl class="facts">',
@@ -157,6 +168,10 @@
   var start = new URLSearchParams(location.search).get('lang');
   if (!start) { try { start = localStorage.getItem('lang'); } catch (e) {} }
   setLang(start || 'en');
+  if (isHome && location.hash.length > 1) {
+    var jump = function () { var el = document.getElementById(location.hash.slice(1)); var n = $('nav'); if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - (n ? n.offsetHeight : 0) - 12), behavior: 'auto' }); };
+    requestAnimationFrame(jump); window.addEventListener('load', jump);
+  }
 
   window.addEventListener('hashchange', function () { if (document.body.getAttribute('data-page') === 'case') { setLang(lang); window.scrollTo(0, 0); } });
   var nav = $('nav');
