@@ -107,7 +107,9 @@
     var w = S.work[idx], nx = S.work[(idx + 1) % S.work.length];
     document.title = t(w.title) + ' · ' + S.name + ' (' + S.nickname + ')';
     var f = w.facts;
-    function has(x) { return t(x).trim() !== ''; }
+    function has(x) { return !!x && t(x).trim() !== ''; }
+    function li(p) { return '<li>' + (p.b ? '<strong>' + esc(t(p.b)) + ':</strong> ' : '') + esc(t(p)) + '</li>'; }
+    function list(arr, tag) { arr = (arr || []).filter(has); return arr.length ? '<' + tag + '>' + arr.map(li).join('') + '</' + tag + '>' : ''; }
     function chapter(label, body) {
       if (!body) return '';
       return '<section class="chapter"><h2>' + esc(t(label)) + '</h2><div class="body">' + body + '</div></section>';
@@ -121,10 +123,10 @@
         return '<div><dt>' + esc(t(k[1])) + '</dt><dd>' + esc(t(f[k[0]])) + '</dd></div>'; }).join('') + '</dl>',
       '<div class="shot">' + img(w.hero, t(w.title), w.color, w.company, w.logo) + '</div>',
       chapter(S.ui.problem, has(w.problem) ? '<p>' + esc(t(w.problem)) + '</p>' : ''),
-      chapter(S.ui.solution, (has(w.solution) ? '<p>' + esc(t(w.solution)) + '</p>' : '') + (w.points.filter(has).length ? '<ul>' + w.points.filter(has).map(function (p) { return '<li>' + esc(t(p)) + '</li>'; }).join('') + '</ul>' : '')),
-      chapter(S.ui.how, has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : ''),
-      chapter(S.ui.impact, has(w.impact) ? '<p class="impact">' + esc(t(w.impact)) + '</p>' : ''),
-      chapter(S.ui.learned, has(w.learned) ? '<p>' + esc(t(w.learned)) + '</p>' : ''),
+      chapter(S.ui.solution, (has(w.solution) ? '<p>' + esc(t(w.solution)) + '</p>' : '') + list(w.points, 'ul')),
+      chapter(S.ui.how, (has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : '') + list(w.steps, 'ol')),
+      chapter(S.ui.impact, (has(w.impact) ? '<p class="impact">' + esc(t(w.impact)) + '</p>' : '') + list(w.impactPoints, 'ul')),
+      chapter(w.steps ? S.ui.learnedAlt : S.ui.learned, has(w.learned) ? '<p>' + esc(t(w.learned)) + '</p>' : ''),
       w.gallery.length ? '<section class="gallery"><h2>' + esc(t(S.ui.gallery)) + '</h2><div class="gallery__grid">' + w.gallery.map(function (g) { return '<div>' + img(g, '', w.color, '') + '</div>'; }).join('') + '</div></section>' : '',
       '<div class="next"><span class="eyebrow">' + esc(t(S.ui.nextProject)) + '</span><a href="case.html#' + esc(nx.id) + '">' + esc(t(nx.title)) + ' →</a></div>',
       '<section class="contact" id="contact">' + contactHTML() + '</section>'

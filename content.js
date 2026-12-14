@@ -49,6 +49,7 @@ window.SITE = {
     how: { en: "How I did it", vi: "Cách mình làm" },
     impact: { en: "Impact", vi: "Tác động" },
     learned: { en: "What I learned", vi: "Bài học" },
+    learnedAlt: { en: "Lessons & what I'm proudest of", vi: "Bài học & điều tôi tự hào nhất" },
     gallery: { en: "Gallery", vi: "Hình ảnh" },
     imagePending: { en: "Image coming soon", vi: "Ảnh sẽ được cập nhật" },
     footer: { en: "Designed & built in Ho Chi Minh City", vi: "Thiết kế và xây dựng tại TP. Hồ Chí Minh" },
@@ -142,45 +143,60 @@ window.SITE = {
       color: "#6B3A1F",
       cover: "", hero: "", gallery: [],
       tags: ["Jewelry Retail", "Internal Tool"],
-      title: { en: "Customer Transfer Tracker", vi: "Theo dõi đơn chuyển khách hàng" },
+      title: { en: "Order Transfer Tracker", vi: "Ứng dụng Theo dõi Đơn chuyển" },
       summary: {
-        en: "A webapp for area managers to register, approve and track customer transfers between stores.",
-        vi: "Webapp để ASM đăng ký, duyệt và theo dõi đơn chuyển khách hàng giữa các cửa hàng."
+        en: "A lightweight web app that turns a scattered, chat-and-spreadsheet approval process into one trackable workflow.",
+        vi: "Webapp gọn nhẹ biến quy trình duyệt đơn rải rác qua chat và bảng tính thành một luồng theo dõi duy nhất."
       },
       headline: {
-        en: "Moving customers between stores, *fairly and visibly.*",
-        vi: "Chuyển khách hàng giữa các cửa hàng, *công bằng và minh bạch.*"
+        en: "From scattered chats to *one trackable workflow.*",
+        vi: "Từ tin nhắn rời rạc đến *một luồng theo dõi duy nhất.*"
       },
       intro: {
-        en: "A webapp where managers register customer transfers between stores, approve them by level and see how each transfer affects every store's buy-back obligation target.",
-        vi: "Webapp giúp quản lý đăng ký đơn chuyển khách hàng giữa các cửa hàng, duyệt theo nhiều mức và thấy ngay mỗi đơn chuyển ảnh hưởng thế nào đến chỉ tiêu Nghĩa vụ mua lại của từng cửa hàng."
+        en: "A lightweight web app that turns a scattered, chat-and-spreadsheet approval process into one trackable workflow for a jewelry retail network.",
+        vi: "Một webapp gọn nhẹ biến quy trình duyệt đơn rải rác qua chat và bảng tính thành một luồng theo dõi duy nhất cho hệ thống bán lẻ trang sức."
       },
       facts: {
-        role: { en: "Owner: end to end", vi: "Phụ trách toàn bộ" },
-        audience: { en: "Area managers, store managers, consultants", vi: "ASM, quản lý cửa hàng, tư vấn viên" },
-        tools: { en: "Google Sheets · Apps Script · GitHub · Cloudflare Pages", vi: "Google Sheets · Apps Script · GitHub · Cloudflare Pages" },
-        year: { en: "2026", vi: "2026" }
+        role: { en: "Product owner & builder: defined requirements, designed the workflow, built and shipped with AI assistance", vi: "Chủ sản phẩm kiêm người xây dựng: xác định yêu cầu, thiết kế quy trình, xây dựng và triển khai cùng trợ lý AI" },
+        audience: { en: "Store-cluster managers, regional managers, marketing and core-team staff across the Ho Chi Minh City region", vi: "Quản lý cụm cửa hàng, quản lý khu vực, nhân sự marketing và nhóm vận hành trung tâm tại khu vực TP.HCM" },
+        tools: { en: "Google Sheets · Apps Script · HTML/JavaScript · GitHub · Cloudflare Pages · one-time-code login · Claude", vi: "Google Sheets · Apps Script · HTML/JavaScript · GitHub · Cloudflare Pages · đăng nhập mã dùng một lần · Claude" },
+        year: { en: "", vi: "" }
       },
       problem: {
-        en: "When a customer moves from one store to another, both stores' buy-back obligation results change. Without one shared record, managers struggled to see who transferred what, whether it was approved, and what it did to each target.",
-        vi: "Khi một khách hàng được chuyển từ cửa hàng này sang cửa hàng khác, kết quả Nghĩa vụ mua lại của cả hai cửa hàng đều thay đổi. Khi chưa có nơi ghi nhận chung, quản lý khó biết ai đã chuyển gì, đã duyệt chưa và ảnh hưởng ra sao đến chỉ tiêu."
+        en: "Staff transfer requests tied to a loyalty-benefit conversion program were handled through spreadsheets, chat messages and email. Cluster managers, regional managers and the central team each held a different version of the truth. Nobody could quickly answer \"where is this request now?\", status updates depended on people chasing each other, and consolidating the data for reporting was manual and error-prone.",
+        vi: "Các yêu cầu chuyển đơn của nhân viên gắn với chương trình chuyển đổi quyền lợi được xử lý qua bảng tính, tin nhắn chat và email. Quản lý cụm, quản lý khu vực và nhóm trung tâm mỗi bên giữ một phiên bản dữ liệu khác nhau. Không ai trả lời nhanh được câu hỏi \"đơn này đang ở bước nào?\", việc cập nhật trạng thái phụ thuộc vào việc nhắn hỏi nhau, và tổng hợp dữ liệu để báo cáo vừa thủ công vừa dễ sai sót."
       },
       solution: {
-        en: "One shared app for the whole transfer flow, from request to approval to reporting.",
-        vi: "Một app dùng chung cho toàn bộ luồng chuyển khách, từ đăng ký, duyệt đến báo cáo."
+        en: "One web app, one source of truth, with access matched to each role.",
+        vi: "Một webapp, một nguồn dữ liệu chuẩn, phân quyền theo vai trò."
       },
       points: [
-        { en: "Register a transfer in one form, with approval in up to three levels", vi: "Đăng ký đơn chuyển bằng một biểu mẫu, duyệt tối đa ba mức" },
-        { en: "Each store's result against target, with and without transfers", vi: "Kết quả so với chỉ tiêu của từng cửa hàng, có và không tính đơn chuyển" },
-        { en: "\"Waiting for me\" queue, filters, full action log and Excel export", vi: "Danh sách \"Việc chờ tôi xử lý\", bộ lọc, nhật ký thao tác và xuất Excel" },
-        { en: "Role-based access and one-time code sign-in", vi: "Phân quyền theo vai trò, đăng nhập bằng mã một lần" }
+        { b: { en: "Role-based access", vi: "Phân quyền theo vai trò" }, en: "each user only sees and does what their role allows (create, approve, view region-wide).", vi: "mỗi người chỉ thấy và làm đúng phần việc của mình (tạo đơn, duyệt, xem toàn khu vực)." },
+        { b: { en: "End-to-end order tracking", vi: "Theo dõi đơn từ đầu đến cuối" }, en: "every request has a clear status from creation to completion.", vi: "mỗi yêu cầu có trạng thái rõ ràng từ lúc tạo đến khi hoàn tất." },
+        { b: { en: "Progress dashboard by cluster", vi: "Bảng theo dõi tiến độ theo cụm" }, en: "managers see how each cluster is doing against its plan at a glance.", vi: "quản lý nắm nhanh từng cụm đang tiến triển ra sao so với kế hoạch." },
+        { b: { en: "Secure one-time-code login", vi: "Đăng nhập bằng mã dùng một lần" }, en: "no shared passwords, and a login activity log for the admin team.", vi: "không dùng chung mật khẩu, kèm nhật ký đăng nhập cho nhóm quản trị." },
+        { b: { en: "Always-in-sync data", vi: "Dữ liệu luôn đồng bộ" }, en: "everything is stored in a spreadsheet the team already knows, so reporting and auditing stay simple.", vi: "lưu trên bảng tính mà đội ngũ đã quen, giúp báo cáo và đối soát đơn giản." }
       ],
-      how: {
-        en: "I mapped the real approval flow with area managers first, then built the app on the same low-code stack as my Promotion Handbook, with a sample-data preview mode for training and demos.",
-        vi: "Mình làm rõ luồng duyệt thực tế cùng các ASM trước, sau đó xây app trên cùng nền tảng low-code với Sổ tay CTKM, kèm chế độ xem thử với dữ liệu mẫu để đào tạo và demo."
-      },
+      how: { en: "", vi: "" },
+      steps: [
+        { b: { en: "Discover", vi: "Khảo sát" }, en: "I mapped the existing process with the people who ran it, and listed who needs to see or do what.", vi: "Tôi vẽ lại quy trình hiện tại cùng những người đang vận hành, liệt kê ai cần xem gì, làm gì." },
+        { b: { en: "Define", vi: "Định nghĩa" }, en: "I turned that into a role and permission matrix and a short list of must-have screens.", vi: "Chuyển thành ma trận vai trò – quyền hạn và danh sách các màn hình bắt buộc." },
+        { b: { en: "Build", vi: "Xây dựng" }, en: "I used Claude as a pair-builder to draft the backend, interface and data structure, while I reviewed every change for business logic and wording.", vi: "Tôi dùng Claude như một cộng sự để soạn backend, giao diện và cấu trúc dữ liệu, còn tôi kiểm tra từng thay đổi về logic nghiệp vụ và cách diễn đạt." },
+        { b: { en: "Review gates", vi: "Cổng duyệt" }, en: "I set a two-step approval rule for myself: agree on the proposal first, then review a demo, and only then publish. Nothing went live without sign-off.", vi: "Tôi tự đặt quy tắc hai bước: chốt đề xuất trước, duyệt bản demo sau, rồi mới phát hành. Không có gì lên chính thức khi chưa được duyệt." },
+        { b: { en: "Deploy", vi: "Triển khai" }, en: "Code lives in GitHub; the interface auto-deploys through Cloudflare Pages; the backend runs on Apps Script with versioned releases, so the shared link never changes for users.", vi: "Mã nguồn lưu trên GitHub; giao diện tự triển khai qua Cloudflare Pages; backend chạy trên Apps Script theo từng phiên bản, nên đường link người dùng quen thuộc không đổi." },
+        { b: { en: "Iterate", vi: "Cải tiến" }, en: "I ran short fix-and-release cycles based on real feedback, such as clearer activity logs and tidier labels.", vi: "Tôi chạy các vòng sửa – phát hành ngắn dựa trên phản hồi thực tế, như nhật ký rõ ràng hơn và nhãn hiển thị gọn hơn." }
+      ],
       impact: { en: "", vi: "" },
-      learned: { en: "", vi: "" }
+      impactPoints: [
+        { b: { en: "Saves time", vi: "Tiết kiệm thời gian" }, en: "status checks and manual data consolidation no longer need rounds of messages.", vi: "không còn phải nhắn qua lại để hỏi trạng thái hay tổng hợp dữ liệu thủ công." },
+        { b: { en: "Fewer errors", vi: "Giảm sai sót" }, en: "one shared dataset replaces multiple copies that drifted apart.", vi: "một bộ dữ liệu chung thay cho nhiều bản sao lệch nhau." },
+        { b: { en: "Transparency", vi: "Minh bạch" }, en: "every stakeholder sees the same status, and the login log adds accountability.", vi: "mọi bên cùng thấy một trạng thái, nhật ký đăng nhập tăng thêm trách nhiệm giải trình." },
+        { b: { en: "Easy lookup", vi: "Dễ tra cứu" }, en: "requests can be found and filtered by cluster and status in seconds, instead of searching through chat history.", vi: "tìm và lọc đơn theo cụm, theo trạng thái trong vài giây thay vì lục lại lịch sử chat." }
+      ],
+      learned: {
+        en: "As a marketer, I proved I can take an operational pain point all the way to a working product without a dedicated dev team. What I'm proudest of is the discipline: clear approval gates, versioned releases and respect for data sensitivity. The key lesson is that AI speeds up building, but good requirements and careful review still decide whether people actually adopt the tool.",
+        vi: "Là người làm marketing, tôi chứng minh được mình có thể đưa một điểm nghẽn vận hành thành sản phẩm chạy thật mà không cần đội lập trình riêng. Điều tôi tự hào nhất là tính kỷ luật: cổng duyệt rõ ràng, phát hành theo phiên bản và tôn trọng độ nhạy cảm của dữ liệu. Bài học lớn: AI giúp xây nhanh hơn, nhưng yêu cầu rõ ràng và khâu rà soát cẩn thận mới quyết định người dùng có thực sự dùng công cụ hay không."
+      }
     },
     {
       id: "circle-k",
