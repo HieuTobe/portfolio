@@ -51,7 +51,7 @@ window.SITE = {
     how: { en: "How I did it", vi: "Cách tôi làm" },
     impact: { en: "Impact", vi: "Tác động" },
     learned: { en: "What I learned", vi: "Bài học" },
-    learnedAlt: { en: "Lessons & what I'm proudest of", vi: "Bài học & điều tôi tự hào nhất" },
+    learnedAlt: { en: "Lessons learned and what I'm proudest of", vi: "Bài học & điều tôi tự hào nhất" },
     gallery: { en: "Gallery", vi: "Hình ảnh" },
     imagePending: { en: "Image coming soon", vi: "Ảnh sẽ được cập nhật" },
     footer: { en: "Designed & built in Ho Chi Minh City", vi: "Thiết kế và xây dựng tại TP. Hồ Chí Minh" },
@@ -67,7 +67,7 @@ window.SITE = {
       vi: "Xin chào, tôi là Hiếu. Tôi biến *kế hoạch thương hiệu* thành *kết quả tại cửa hàng.*"
     },
     sub: {
-      en: "4+ years planning campaigns, activations and promotions across Jewelry, Convenience Retail, Real Estate, B2B, F&B and Services.",
+      en: "4+ years planning campaigns, activations and promotions across jewelry, convenience retail, real estate, B2B, F&B and services.",
       vi: "Hơn 4 năm lên kế hoạch và triển khai campaign, activation và khuyến mãi trong các ngành Trang sức, Bán lẻ tiện lợi, Bất động sản, B2B, F&B và Dịch vụ."
     },
     ctaPrimary: { en: "Let's talk", vi: "Trò chuyện cùng tôi" },
@@ -209,7 +209,7 @@ window.SITE = {
         { b: { en: "Easy lookup", vi: "Dễ tra cứu" }, en: "requests can be found and filtered by cluster and status in seconds, instead of searching through chat history.", vi: "tìm và lọc đơn theo cụm, theo trạng thái trong vài giây thay vì lục lại lịch sử chat." }
       ],
       learned: {
-        en: "As a marketer, I proved I can take an operational pain point all the way to a working product without a dedicated dev team. What I'm proudest of is the discipline: clear approval gates, versioned releases and respect for data sensitivity. The key lesson is that AI speeds up building, but good requirements and careful review still decide whether people actually adopt the tool.",
+        en: "As a marketer, I showed that I can take an operational pain point all the way to a working product without a dedicated dev team. What I'm proudest of is the discipline: clear approval gates, versioned releases and respect for data sensitivity. The key lesson is that AI speeds up building, but good requirements and careful review still decide whether people actually adopt the tool.",
         vi: "Là người làm marketing, tôi chứng minh được mình có thể đưa một điểm nghẽn vận hành thành sản phẩm chạy thật mà không cần đội lập trình riêng. Điều tôi tự hào nhất là tính kỷ luật: cổng duyệt rõ ràng, phát hành theo phiên bản và tôn trọng độ nhạy cảm của dữ liệu. Bài học lớn: AI giúp xây nhanh hơn, nhưng yêu cầu rõ ràng và khâu rà soát cẩn thận mới quyết định người dùng có thực sự dùng công cụ hay không."
       }
     },
@@ -222,10 +222,10 @@ window.SITE = {
       gallery: [],
       sections: [
         { label: { en: "Diamond Plaza · 10/2026", vi: "Diamond Plaza · 10/2026" },
-          text: { en: "LCD screens across the mall carried the October campaign \"Chọn điều mình thích\", co-branded with Diamond Plaza.", vi: "Hệ thống màn hình LCD khắp TTTM mang key visual chương trình tháng 10 \"Chọn điều mình thích\", đồng thương hiệu với Diamond Plaza." },
+          text: { en: "LCD screens across the mall carried the October campaign \"Chọn điều mình thích\" (Choose what you love), co-branded with Diamond Plaza.", vi: "Hệ thống màn hình LCD khắp TTTM mang key visual chương trình tháng 10 \"Chọn điều mình thích\", đồng thương hiệu với Diamond Plaza." },
           images: ["m2","m1","m3","m4","m5"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) },
         { label: { en: "Crescent Mall · 11/2026", vi: "Crescent Mall · 11/2026" },
-          text: { en: "Vertical LCD standees carried the November campaign \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (1–30/11/2026), with premium watches and multi-tier offers, leading shoppers to the PNJ Jewelry Center on level 2.", vi: "Màn hình LCD đứng dọc mang chương trình tháng 11 \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (01–30/11/2026) với đồng hồ đẳng cấp và ưu đãi đa tầng, dẫn khách về Trung tâm Kim hoàn PNJ tầng 2." },
+          text: { en: "Vertical LCD standees carried the November campaign \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (1–30 November 2026), featuring premium watches and tiered offers and directing shoppers to the PNJ Jewelry Center on level 2.", vi: "Màn hình LCD đứng dọc mang chương trình tháng 11 \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (01–30/11/2026) với đồng hồ đẳng cấp và ưu đãi đa tầng, dẫn khách về Trung tâm Kim hoàn PNJ tầng 2." },
           images: ["k1","k2","k3","k4","k6"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) }
       ],
       tags: ["Jewelry Retail", "In-mall Activation"],
@@ -239,7 +239,7 @@ window.SITE = {
         vi: "Gặp khách hàng *ở mọi tầng*, rồi dẫn họ về cửa hàng."
       },
       intro: {
-        en: "Each month I take PNJ's campaign key visual onto the LCD screens of the malls where we have a Jewelry Center: Diamond Plaza in October 2026 and Crescent Mall in November 2026, co-branded with each mall, to lift brand visibility and drive traffic to level 2.",
+        en: "Each month, I adapt PNJ's campaign key visual for the LCD screens of malls that house a PNJ Jewelry Center: Diamond Plaza in October 2026 and Crescent Mall in November 2026. Co-branded with each mall, the screens lift brand visibility and drive traffic to level 2.",
         vi: "Mỗi tháng, tôi đưa key visual chương trình khuyến mãi lên màn hình LCD tại các TTTM có Trung tâm Kim hoàn PNJ: Diamond Plaza (10/2026) và Crescent Mall (11/2026), đồng thương hiệu với từng TTTM, nhằm tăng độ nhận diện và dẫn khách về tầng 2."
       },
       facts: {
@@ -251,9 +251,9 @@ window.SITE = {
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
-        { en: "Screens placed at high-traffic spots: escalators, entrances and main walkways on several floors", vi: "Màn hình đặt tại các điểm đông khách: đầu thang cuốn, lối vào và lối đi chính ở nhiều tầng" },
+        { en: "Placed screens at high-traffic spots: escalators, entrances and main walkways on several floors", vi: "Màn hình đặt tại các điểm đông khách: đầu thang cuốn, lối vào và lối đi chính ở nhiều tầng" },
         { en: "Adapted the monthly campaign key visual to the vertical LCD format, co-branded with each mall", vi: "Chuyển thể key visual chương trình tháng sang định dạng LCD dọc, đồng thương hiệu với từng TTTM" },
-        { en: "A clear wayfinding line on every screen: PNJ Jewelry Center, level 2", vi: "Thông điệp chỉ đường rõ ràng trên mọi màn hình: Trung tâm Kim hoàn PNJ, tầng 2" }
+        { en: "Added a clear wayfinding line to every screen: PNJ Jewelry Center, level 2", vi: "Thông điệp chỉ đường rõ ràng trên mọi màn hình: Trung tâm Kim hoàn PNJ, tầng 2" }
       ],
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
@@ -273,11 +273,11 @@ window.SITE = {
         vi: "Gian hàng trang sức PNJ trong diễn đàn doanh nhân, đưa thương hiệu và ưu đãi tháng đến nhóm khách hàng doanh nhân, lãnh đạo."
       },
       headline: {
-        en: "Bring the jewelry counter *to where leaders gather*.",
+        en: "Bringing the jewelry counter *to where leaders gather*.",
         vi: "Mang quầy trang sức PNJ *đến nơi các nhà lãnh đạo gặp nhau*."
       },
       intro: {
-        en: "At Hawee Leader Forum 2026, I planned the product assortment for PNJ's sales booth and was the point of contact with the organizers, while PNJ consultants welcomed guests at the display counters and the November offer was shown right at the counter.",
+        en: "At Hawee Leader Forum 2026, I planned the product assortment for PNJ's sales booth and acted as the point of contact with the organizers. PNJ consultants welcomed guests at the display counters, and the November offer was presented right at the counter.",
         vi: "Tại Hawee Leader Forum 2026, tôi lên kế hoạch hàng hóa cho gian hàng bán hàng của PNJ và là đầu mối làm việc với Ban Tổ Chức, trong khi tư vấn viên PNJ đón khách tại các tủ trưng bày và ưu đãi tháng 11 được truyền thông ngay tại quầy."
       },
       facts: {
@@ -289,9 +289,9 @@ window.SITE = {
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
-        { en: "Merchandise planning for the booth: a curated selection for a business audience", vi: "Lên kế hoạch hàng hóa cho gian hàng: tuyển chọn sản phẩm phù hợp nhóm khách doanh nhân" },
-        { en: "Single point of contact with the organizers on booth requirements and logistics", vi: "Đầu mối làm việc với Ban Tổ Chức về yêu cầu và hậu cần gian hàng" },
-        { en: "PNJ consultants on hand for one-to-one advice, with the November offer (1–30/11/2026) shown on a standee", vi: "Tư vấn viên PNJ tư vấn trực tiếp từng khách, kèm standee ưu đãi chương trình tháng 11 (01–30/11/2026)" }
+        { en: "Planned the booth's merchandise, with a curated selection for a business audience", vi: "Lên kế hoạch hàng hóa cho gian hàng: tuyển chọn sản phẩm phù hợp nhóm khách doanh nhân" },
+        { en: "Acted as the single point of contact with the organizers on booth requirements and logistics", vi: "Đầu mối làm việc với Ban Tổ Chức về yêu cầu và hậu cần gian hàng" },
+        { en: "PNJ consultants gave one-to-one advice, with the November offer (1–30 November 2026) shown on a standee", vi: "Tư vấn viên PNJ tư vấn trực tiếp từng khách, kèm standee ưu đãi chương trình tháng 11 (01–30/11/2026)" }
       ],
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
@@ -315,7 +315,7 @@ window.SITE = {
         vi: "Gặp thế hệ khách hàng trang sức kế tiếp *ngay tại trường.*"
       },
       intro: {
-        en: "I planned and led UNI Tour, a series of activations and job fairs across Ho Chi Minh City campuses, to build PNJ's brand with young customers, collect new member sign-ups and lead people to nearby stores.",
+        en: "I planned and led UNI Tour, a series of activations and job fairs across Ho Chi Minh City campuses, to build the PNJ brand among young customers, collect new member sign-ups and direct visitors to nearby stores.",
         vi: "Tôi lên kế hoạch và dẫn dắt UNI Tour, chuỗi activation và jobfair tại các trường ở TP.HCM, nhằm xây dựng thương hiệu PNJ với khách hàng trẻ, thu đăng ký thành viên mới và dẫn khách về cửa hàng gần trường."
       },
       facts: {
@@ -335,7 +335,7 @@ window.SITE = {
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
       learned: {
-        en: "Booths near the gate or the stage draw the biggest crowds, and consulting first, scanning the QR code second turns more visitors into customers.",
+        en: "Booths near the gate or the stage draw the biggest crowds, and consulting first and asking for the QR scan second converts more visitors into customers.",
         vi: "Gian hàng gần cổng hoặc sân khấu thu hút đông nhất, và tư vấn trước, quét QR sau giúp nhiều khách hơn trở thành khách hàng."
       }
     },
@@ -349,7 +349,7 @@ window.SITE = {
       tags: ["Convenience Retail", "Promotion"],
       title: { en: "CK Club & CK Go app promotions", vi: "Khuyến mãi trên app CK Club & CK Go" },
       summary: {
-        en: "100% on-time monthly promotions nationwide; +1.6% incremental sales via CK Club scheme optimization.",
+        en: "All monthly promotions delivered on time nationwide, with +1.6% incremental sales from optimizing CK Club schemes.",
         vi: "100% chương trình khuyến mãi hằng tháng đúng hạn trên toàn quốc; tăng thêm 1,6% doanh số nhờ tối ưu cơ chế CK Club."
       },
       headline: {
@@ -370,7 +370,7 @@ window.SITE = {
       solution: { en: "", vi: "" },
       points: [
         { en: "Cross-functional coordination of monthly CK Club / CK Go promotions and POSM", vi: "Điều phối liên phòng ban cho khuyến mãi CK Club / CK Go và POSM hằng tháng" },
-        { en: "Setting up and monitoring promotion schemes on the CK Club app and CK Go: concert-ticket code (June), summer deals (June), CK Go deal bundles with freeship (August, October, December), monthly gift-with-purchase campaigns (September, November)", vi: "Thiết lập và theo dõi cơ chế khuyến mãi trên app CK Club và CK Go: mã vé concert (tháng 6), deal hè (tháng 6), các gói deal CK Go kèm freeship (tháng 8, 10, 12), quà tặng kèm theo tháng (tháng 9, 11)" },
+        { en: "Set up and monitored promotion schemes on the CK Club app and CK Go: a concert-ticket code and summer deals (June), CK Go deal bundles with free shipping (August, October, December) and monthly gift-with-purchase campaigns (September, November)", vi: "Thiết lập và theo dõi cơ chế khuyến mãi trên app CK Club và CK Go: mã vé concert (tháng 6), deal hè (tháng 6), các gói deal CK Go kèm freeship (tháng 8, 10, 12), quà tặng kèm theo tháng (tháng 9, 11)" },
         { en: "Streamlined coordination and reporting workflows", vi: "Tinh gọn quy trình phối hợp và báo cáo" }
       ],
       how: { en: "", vi: "" },
@@ -390,7 +390,7 @@ window.SITE = {
       tags: ["Service", "Integrated Campaign"],
       title: { en: "Integrated growth campaigns", vi: "Chiến dịch tăng trưởng tích hợp" },
       summary: {
-        en: "Conversion rate above 32% at ROAS above 2.0; marketing-driven revenue share raised to over 70%.",
+        en: "Conversion above 32% at a ROAS above 2.0, and a marketing-driven revenue share above 70%.",
         vi: "Tỷ lệ chuyển đổi trên 32% với ROAS trên 2.0; nâng tỷ trọng doanh thu từ marketing lên trên 70%."
       },
       headline: {
@@ -403,8 +403,8 @@ window.SITE = {
       },
       facts: {
         role: { en: "Marketing Specialist", vi: "Marketing Specialist" },
-        audience: { en: "Gym & yoga members in HCMC", vi: "Hội viên gym và yoga tại TP.HCM" },
-        tools: { en: "Paid social · Digital agency · On-ground", vi: "Quảng cáo mạng xã hội · Agency digital · Hoạt động tại chỗ" },
+        audience: { en: "Gym and yoga members in HCMC", vi: "Hội viên gym và yoga tại TP.HCM" },
+        tools: { en: "Paid social · Digital agency · On-ground activation", vi: "Quảng cáo mạng xã hội · Agency digital · Hoạt động tại chỗ" },
         year: { en: "02/2025 – 06/2025", vi: "02/2025 – 06/2025" }
       },
       problem: { en: "", vi: "" },
@@ -412,7 +412,7 @@ window.SITE = {
       points: [
         { en: "Communication strategy and media budget aligned with growth goals", vi: "Chiến lược truyền thông và ngân sách media theo mục tiêu tăng trưởng" },
         { en: "Digital media agency management and ad content optimization", vi: "Quản lý agency digital và tối ưu nội dung quảng cáo" },
-        { en: "One workflow from target setting to marketing, sales and operations", vi: "Một quy trình xuyên suốt từ đặt mục tiêu đến marketing, sales và vận hành" }
+        { en: "A single workflow linking target setting, marketing, sales and operations", vi: "Một quy trình xuyên suốt từ đặt mục tiêu đến marketing, sales và vận hành" }
       ],
       how: { en: "", vi: "" },
       impact: {
@@ -431,7 +431,7 @@ window.SITE = {
       tags: ["B2B", "Social & Content"],
       title: { en: "LinkedIn as a lead-nurturing channel", vi: "LinkedIn thành kênh nuôi dưỡng khách hàng" },
       summary: {
-        en: "Reach +154% and engagement +74%, supporting long-term B2B pipeline.",
+        en: "LinkedIn reach +154% and engagement +74%, supporting a long-term B2B pipeline.",
         vi: "Lượt tiếp cận tăng 154%, tương tác tăng 74%, hỗ trợ pipeline B2B dài hạn."
       },
       headline: {
@@ -458,7 +458,7 @@ window.SITE = {
       ],
       how: { en: "", vi: "" },
       impact: {
-        en: "LinkedIn reach +154% and engagement +74%, with sales teams better equipped with clearer messaging.",
+        en: "LinkedIn reach +154% and engagement +74%, and sales teams equipped with clearer messaging.",
         vi: "Lượt tiếp cận LinkedIn tăng 154%, tương tác tăng 74%, đội sales có thông điệp và tài liệu rõ ràng hơn."
       },
       learned: { en: "", vi: "" }
@@ -481,7 +481,7 @@ window.SITE = {
         vi: "Đưa cộng đồng doanh nghiệp *về chung một không gian.*"
       },
       intro: {
-        en: "Alongside digital content, I planned and ran on-ground events for W Business Center and NAI Vietnam, from workshops and seminars to year-end and team activities.",
+        en: "Alongside digital content, I planned and ran on-ground events for W Business Center and NAI Vietnam, from workshops and seminars to year-end parties and team-building activities.",
         vi: "Song song với nội dung số, tôi lên kế hoạch và tổ chức các sự kiện trực tiếp cho W Business Center và NAI Vietnam, từ workshop, hội thảo đến sự kiện cuối năm và hoạt động gắn kết đội ngũ."
       },
       facts: {
@@ -525,7 +525,7 @@ window.SITE = {
       facts: {
         role: { en: "Marketing Executive", vi: "Marketing Executive" },
         audience: { en: "Buyers, tenants, residents, agents", vi: "Người mua, người thuê, cư dân, môi giới" },
-        tools: { en: "Brand identity · Website · Photo, 3D, drone", vi: "Nhận diện thương hiệu · Website · Ảnh, 3D, flycam" },
+        tools: { en: "Brand identity · Website · Photography, 3D, drone", vi: "Nhận diện thương hiệu · Website · Ảnh, 3D, flycam" },
         year: { en: "2022 – 2023", vi: "2022 – 2023" }
       },
       problem: { en: "", vi: "" },
@@ -554,7 +554,7 @@ window.SITE = {
       tags: ["F&B", "Social Content"],
       title: { en: "Social content for promotions", vi: "Nội dung mạng xã hội cho khuyến mãi" },
       summary: {
-        en: "Creative briefs and social posts for seasonal deals, from Father's Day to the 30/4 holiday.",
+        en: "Creative briefs and social posts for seasonal deals, from Father's Day to the 30 April holiday.",
         vi: "Brief sáng tạo và bài đăng mạng xã hội cho các ưu đãi theo mùa, từ Ngày của Cha đến lễ 30/4."
       },
       headline: {
@@ -653,9 +653,9 @@ window.SITE = {
   about: [
     { en: "I started in marketing running a fanpage and paid ads for a small coffee shop serving a student neighborhood. Since then I have worked across eight brands and five industries, from pizza and gyms to real estate, convenience retail and fine jewelry.",
       vi: "Tôi bắt đầu làm marketing bằng việc quản lý fanpage và chạy quảng cáo cho một quán cà phê nhỏ ở khu vực sinh viên. Từ đó đến nay, tôi đã đi qua tám thương hiệu và năm ngành hàng, từ pizza, phòng gym đến bất động sản, bán lẻ tiện lợi và trang sức cao cấp." },
-    { en: "What ties it together is one question: does this activity actually move the business? I like working where brand meets sales, aligning brand teams, store operations and partners so a campaign looks consistent and also delivers measurable results.",
+    { en: "What ties it together is one question: does this activity actually move the business? I like working where brand meets sales, aligning brand teams, store operations and partners so campaigns stay consistent and deliver measurable results.",
       vi: "Điều xuyên suốt là một câu hỏi: hoạt động này có thực sự giúp kinh doanh tốt hơn không? Tôi thích làm việc ở điểm giao giữa thương hiệu và bán hàng, kết nối đội brand, vận hành cửa hàng và đối tác để chương trình vừa nhất quán, vừa mang lại kết quả đo lường được." },
-    { en: "I am proactive, self-disciplined and always willing to learn. When I find a repetitive problem, I try to build a tool for it.",
+    { en: "I am proactive, self-disciplined and always willing to learn. When I run into a repetitive problem, I try to build a tool to solve it.",
       vi: "Tôi chủ động, kỷ luật và luôn sẵn sàng học hỏi. Khi gặp một vấn đề lặp đi lặp lại, tôi thử xây công cụ để giải quyết nó." }
   ],
 
@@ -665,14 +665,14 @@ window.SITE = {
   kind: [
     { name: "Tsvyatko Kabahchiyski", lang: "en",
       role: { en: "COO, W Business Center", vi: "COO, W Business Center" },
-      relation: { en: "Managed Hieu directly · Feb 2025", vi: "Quản lý trực tiếp · 02/2025" },
+      relation: { en: "Managed Hiếu directly · Feb 2025", vi: "Quản lý trực tiếp · 02/2025" },
       quote: {
         en: "He consistently demonstrated strong communication skills in both English and Vietnamese, excellent problem-solving abilities, and a keen sense of creativity. His dedication to customer service, proactive mindset, and ability to bring ideas to life made a significant impact on our team.",
         vi: "Hiếu luôn thể hiện khả năng giao tiếp tốt cả tiếng Anh lẫn tiếng Việt, giải quyết vấn đề xuất sắc và óc sáng tạo nhạy bén. Sự tận tâm với khách hàng, tư duy chủ động và khả năng biến ý tưởng thành hiện thực của Hiếu đã tạo ảnh hưởng đáng kể cho đội ngũ của chúng tôi."
       } },
     { name: "Ngoc M. Le", lang: "en",
       role: { en: "Director, Head of Strategy & Marketing, Real Estate", vi: "Director, Head of Strategy & Marketing, Bất động sản" },
-      relation: { en: "Managed Hieu directly · Jan 2025", vi: "Quản lý trực tiếp · 01/2025" },
+      relation: { en: "Managed Hiếu directly · Jan 2025", vi: "Quản lý trực tiếp · 01/2025" },
       quote: {
         en: "Hieu impressed me with his ability to manage app and CRM development, oversee social media channels, and consistently come up with creative, impactful campaign ideas. What truly stands out about Hieu is his dedication to learning and teamwork.",
         vi: "Hiếu gây ấn tượng với tôi ở khả năng quản lý việc phát triển ứng dụng và CRM, phụ trách các kênh mạng xã hội, và liên tục đưa ra những ý tưởng chiến dịch sáng tạo, hiệu quả. Điều thực sự nổi bật ở Hiếu là tinh thần ham học hỏi và làm việc nhóm."
@@ -686,7 +686,7 @@ window.SITE = {
       } },
     { name: "Huyen (Eden) Tran", lang: "en",
       role: { en: "Senior Leasing Consultant", vi: "Senior Leasing Consultant" },
-      relation: { en: "Worked with Hieu on a different team · Jan 2025", vi: "Đồng nghiệp khác nhóm · 01/2025" },
+      relation: { en: "Worked with Hiếu on a different team · Jan 2025", vi: "Đồng nghiệp khác nhóm · 01/2025" },
       quote: {
         en: "…a collaborative and supportive team player, making him an asset to any group. I highly recommend him to any team seeking a talented marketing professional with a passion for visual storytelling.",
         vi: "…một đồng đội biết hợp tác và luôn hỗ trợ mọi người, là tài sản quý của bất kỳ tập thể nào. Tôi đánh giá cao và giới thiệu Hiếu cho bất kỳ đội ngũ nào đang tìm một người làm marketing tài năng, đam mê kể chuyện bằng hình ảnh."

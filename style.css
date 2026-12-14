@@ -417,3 +417,18 @@ body.leaving{opacity:0;transition:opacity .22s ease}
 
 @media(min-width:861px){.past__grid>:last-child:nth-child(odd){grid-column:1/-1}}
 @media(min-width:821px){.kind__grid>:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* ===== Thiết bị cảm ứng: không dùng hiệu ứng hover (tránh khung trắng dính mép) ===== */
+a,button,.card,.pcard,.clink,.xp li{-webkit-tap-highlight-color:transparent}
+@media (hover:none),(pointer:coarse){
+  .card:hover,.cblock--lead .card:hover{background:none;box-shadow:none;transform:none}
+  .card:hover .card__img,.card .card__img,.pcard .pcard__img{transform:none}
+  .card:hover .card__img img,.pcard:hover .pcard__img img{transform:none}
+  .card:hover .card__more{background:transparent;border-color:var(--line);color:var(--accent)}
+  .pcard:hover{transform:none;box-shadow:none;border-color:var(--line)}
+  .clink:hover{background:rgba(255,255,255,.04);color:inherit;transform:none;border-color:#6A5444}
+  .clink:hover .clink__n{color:#D9B98A}
+  .clink:hover .clink__a{transform:none}
+  .xp li.xp--c:hover{background:none}
+  .cursor{display:none}
+}
