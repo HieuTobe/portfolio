@@ -33,11 +33,15 @@
       '<a href="' + root + 'index.html#contact">' + esc(t(S.ui.contact)) + '</a>',
       '</nav>',
       '<div class="nav__actions">',
+      '<button class="burger" id="burger" aria-label="' + esc(t(S.ui.menu)) + '" aria-expanded="false"><span></span><span></span></button>',
       '<button class="lang" id="langToggle" aria-label="Switch language"><span class="' + (lang === 'en' ? 'on' : '') + '">EN</span> / <span class="' + (lang === 'vi' ? 'on' : '') + '">VI</span></button>',
       '<a class="btn btn--small" href="' + root + esc(S.cv) + '" target="_blank" rel="noopener">' + esc(t(S.ui.downloadCv)) + '</a>',
       '</div>'
     ].join(''));
     $('langToggle').onclick = function () { setLang(lang === 'vi' ? 'en' : 'vi'); };
+    var navEl = $('nav'), burger = $('burger');
+    burger.onclick = function () { var o = navEl.classList.toggle('open'); burger.setAttribute('aria-expanded', o); };
+    navEl.querySelectorAll('.nav__links a').forEach(function (a) { a.addEventListener('click', function () { navEl.classList.remove('open'); burger.setAttribute('aria-expanded', false); }); });
     set('footer', '<span>© ' + new Date().getFullYear() + ' ' + esc(S.name) + ' (' + esc(S.nickname) + ')</span><span>' + esc(t(S.ui.footer)) + '</span>');
   }
 
@@ -51,8 +55,9 @@
       }).join('') + '<a href="' + root + esc(S.cv) + '" target="_blank" rel="noopener">' + esc(t(S.ui.downloadCv)) + '</a></div>';
   }
 
-  function cardHTML(w) {
+  function cardHTML(w, i) {
     return '<a class="card" href="' + root + 'case.html#' + esc(w.id) + '">' +
+      '<span class="card__no">' + (i < 9 ? '0' : '') + (i + 1) + ' · ' + esc(w.company) + '</span>' +
       '<div class="card__img">' + img(w.cover ? root + w.cover : '', t(w.title), w.color, w.company, w.logo) + '</div>' +
       '<div class="card__meta">' + w.tags.map(function (g) { return '<span class="tag">' + esc(g) + '</span>'; }).join('') + '</div>' +
       '<h3>' + esc(t(w.title)) + '</h3><p>' + esc(t(w.summary)) + '</p>' +
@@ -74,7 +79,7 @@
     set('workHead', '<h2>' + esc(t(S.ui.work)) + '</h2>');
     set('workGrid', S.work.map(cardHTML).join(''));
     set('brandsLabel', esc(t(S.brandsLabel)));
-    var row = '<div class="marquee__row">' + S.brands.map(function (b) { return b.logo ? '<span class="logo"><img src="' + esc(root + b.logo) + '" alt="' + esc(b.name) + '"></span>' : '<span>' + esc(b.name) + '</span>'; }).join('') + '</div>';
+    var row = '<div class="marquee__row">' + S.brands.map(function (b) { return b.logo ? '<span class="logo"><img src="' + esc(root + b.logo) + '" alt="' + esc(b.name) + '" style="--h:' + (b.h || 40) + 'px"></span>' : '<span class="logo logo--text">' + esc(b.name) + '</span>'; }).join('') + '</div>';
     set('brandsTrack', row + row.replace('class="marquee__row"', 'class="marquee__row" aria-hidden="true"'));
     set('servicesHead', '<h2>' + esc(t(S.servicesTitle)) + '</h2>');
     set('services', S.services.map(function (s, i) {
@@ -153,5 +158,22 @@
 
   window.addEventListener('hashchange', function () { if (document.body.getAttribute('data-page') === 'case') { setLang(lang); window.scrollTo(0, 0); } });
   var nav = $('nav');
-  window.addEventListener('scroll', function () { nav.classList.toggle('scrolled', window.scrollY > 10); }, { passive: true });
+  var topBtn = document.createElement('button');
+  topBtn.className = 'totop'; topBtn.innerHTML = '↑'; topBtn.onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  document.body.appendChild(topBtn);
+  var bar = document.createElement('div'); bar.className = 'progress'; document.body.appendChild(bar);
+  function onScroll() {
+    var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+    nav.classList.toggle('scrolled', y > 10);
+    topBtn.classList.toggle('show', y > 900);
+    topBtn.setAttribute('aria-label', t(S.ui.backTop));
+    bar.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+    if (document.body.getAttribute('data-page') === 'home') {
+      var cur = '';
+      ['work', 'about', 'experience', 'contact'].forEach(function (id) { var el = $(id); if (el && el.getBoundingClientRect().top < window.innerHeight * 0.4) cur = id; });
+      nav.querySelectorAll('.nav__links a').forEach(function (a) { a.classList.toggle('active', !!cur && a.getAttribute('href').indexOf('#' + cur) > -1); });
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 })();

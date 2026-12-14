@@ -51,7 +51,9 @@ window.SITE = {
     learned: { en: "What I learned", vi: "Bài học" },
     gallery: { en: "Gallery", vi: "Hình ảnh" },
     imagePending: { en: "Image coming soon", vi: "Ảnh sẽ được cập nhật" },
-    footer: { en: "Designed & built in Ho Chi Minh City", vi: "Thiết kế và xây dựng tại TP. Hồ Chí Minh" }
+    footer: { en: "Designed & built in Ho Chi Minh City", vi: "Thiết kế và xây dựng tại TP. Hồ Chí Minh" },
+    menu: { en: "Menu", vi: "Menu" },
+    backTop: { en: "Back to top", vi: "Lên đầu trang" }
   },
 
   /* ---------- 1. HERO ---------- */
@@ -137,7 +139,7 @@ window.SITE = {
       id: "transfer-tracker",
       logo: "assets/logos/pnj.png",
       company: "PNJ",
-      color: "#1f2a3a",
+      color: "#6B3A1F",
       cover: "", hero: "", gallery: [],
       tags: ["Jewelry Retail", "Internal Tool"],
       title: { en: "Customer Transfer Tracker", vi: "Theo dõi đơn chuyển khách hàng" },
@@ -225,7 +227,7 @@ window.SITE = {
       id: "getfit",
       logo: "assets/logos/getfit.png",
       company: "GetFit Gym & Yoga",
-      color: "#2c3d31",
+      color: "#8A4A22",
       cover: "assets/work/getfit/cover.jpg", hero: "assets/work/getfit/g1.jpg",
       gallery: ["assets/work/getfit/g1.jpg", "assets/work/getfit/g2.jpg", "assets/work/getfit/g3.jpg", "assets/work/getfit/g4.jpg"],
       tags: ["Service", "Integrated Campaign"],
@@ -266,7 +268,7 @@ window.SITE = {
       id: "nai-linkedin",
       logo: "assets/logos/nai.png",
       company: "W Business Center · NAI Vietnam",
-      color: "#26364d",
+      color: "#5A3B2A",
       cover: "assets/work/nai-linkedin/w2.jpg", hero: "assets/work/nai-linkedin/w3.jpg",
       gallery: ["assets/work/nai-linkedin/w1.jpg", "assets/work/nai-linkedin/w2.jpg", "assets/work/nai-linkedin/w3.jpg"],
       tags: ["B2B", "LinkedIn"],
@@ -350,13 +352,14 @@ window.SITE = {
   brandsLabel: { en: "Brands I've worked with", vi: "Các thương hiệu mình đã đồng hành" },
   // logo: đường dẫn ảnh logo (nền trong suốt). Để trống "" thì hiện tên bằng chữ.
   brands: [
-    { name: "PNJ", logo: "assets/logos/pnj.png" },
-    { name: "Circle K Vietnam", logo: "assets/logos/circlek.png" },
-    { name: "GetFit Gym & Yoga", logo: "assets/logos/getfit.png" },
-    { name: "W Business Center", logo: "assets/logos/wbc.png" },
-    { name: "NAI Vietnam", logo: "assets/logos/nai.png" },
-    { name: "Refico Group", logo: "assets/logos/refico.png" },
-    { name: "Domino's Pizza", logo: "assets/logos/dominos.png" },
+    // h = chiều cao logo (px) để các logo cân nhau; logo trống thì hiện tên dạng chữ
+    { name: "PNJ", logo: "assets/logos/pnj.png", h: 46 },
+    { name: "Circle K Vietnam", logo: "assets/logos/circlek.png", h: 40 },
+    { name: "GetFit Gym & Yoga", logo: "assets/logos/getfit.png", h: 56 },
+    { name: "W Business Center", logo: "assets/logos/wbc.png", h: 46 },
+    { name: "NAI Vietnam", logo: "assets/logos/nai.png", h: 32 },
+    { name: "Refico Group", logo: "assets/logos/refico.png", h: 34 },
+    { name: "Domino's Pizza", logo: "assets/logos/dominos.png", h: 40 },
     { name: "Comma Coffee", logo: "" }
   ],
 
