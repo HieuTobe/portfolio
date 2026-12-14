@@ -336,9 +336,9 @@ window.SITE = {
       logo: "assets/logos/nai.png",
       company: "W Business Center · NAI Vietnam",
       color: "#5A3B2A",
-      cover: "assets/work/nai-linkedin/ev1.jpg", hero: "assets/work/nai-linkedin/w2.jpg",
-      gallery: ["assets/work/nai-linkedin/ev1.jpg", "assets/work/nai-linkedin/ev2.jpg", "assets/work/nai-linkedin/sv1.jpg", "assets/work/nai-linkedin/h1.jpg", "assets/work/nai-linkedin/b1.jpg", "assets/work/nai-linkedin/b2.jpg", "assets/work/nai-linkedin/b3.jpg", "assets/work/nai-linkedin/n1.jpg", "assets/work/nai-linkedin/n2.jpg", "assets/work/nai-linkedin/n3.jpg", "assets/work/nai-linkedin/p1.jpg", "assets/work/nai-linkedin/p2.jpg", "assets/work/nai-linkedin/p3.jpg", "assets/work/nai-linkedin/wc1.jpg", "assets/work/nai-linkedin/wc2.jpg", "assets/work/nai-linkedin/nl1.jpg", "assets/work/nai-linkedin/nl2.jpg"],
-      tags: ["B2B", "LinkedIn"],
+      cover: "assets/work/nai-linkedin/social-cover.jpg", hero: "assets/work/nai-linkedin/social-hero.jpg",
+      gallery: ["assets/work/nai-linkedin/b1.jpg", "assets/work/nai-linkedin/b2.jpg", "assets/work/nai-linkedin/b3.jpg", "assets/work/nai-linkedin/h1.jpg", "assets/work/nai-linkedin/sv1.jpg", "assets/work/nai-linkedin/p1.jpg", "assets/work/nai-linkedin/p2.jpg", "assets/work/nai-linkedin/n1.jpg", "assets/work/nai-linkedin/n2.jpg", "assets/work/nai-linkedin/n3.jpg", "assets/work/nai-linkedin/wc1.jpg", "assets/work/nai-linkedin/wc2.jpg", "assets/work/nai-linkedin/nl1.jpg", "assets/work/nai-linkedin/nl2.jpg"],
+      tags: ["B2B", "Social & Content"],
       title: { en: "LinkedIn as a lead-nurturing channel", vi: "LinkedIn thành kênh nuôi dưỡng khách hàng" },
       summary: {
         en: "Reach +154% and engagement +74%, supporting long-term B2B pipeline.",
@@ -355,7 +355,7 @@ window.SITE = {
       facts: {
         role: { en: "Marketing Executive", vi: "Marketing Executive" },
         audience: { en: "B2B decision makers", vi: "Người ra quyết định trong doanh nghiệp" },
-        tools: { en: "LinkedIn · Sales decks · Events", vi: "LinkedIn · Tài liệu bán hàng · Sự kiện" },
+        tools: { en: "LinkedIn · Fanpage · Website · Newsletter · Sales decks", vi: "LinkedIn · Fanpage · Website · Newsletter · Tài liệu bán hàng" },
         year: { en: "2023 – 2025", vi: "2023 – 2025" }
       },
       problem: { en: "", vi: "" },
@@ -363,7 +363,6 @@ window.SITE = {
       points: [
         { en: "Content strategy for brand awareness and lead generation", vi: "Chiến lược nội dung cho nhận biết thương hiệu và tìm khách hàng" },
         { en: "Clearer messaging and sales materials for the sales team", vi: "Thông điệp và tài liệu bán hàng rõ ràng hơn cho đội sales" },
-        { en: "Internal and client-facing events", vi: "Sự kiện nội bộ và sự kiện khách hàng" },
         { en: "Holiday posts, blogs and service promotions for W Business Center", vi: "Bài dịp lễ, blog và bài quảng bá dịch vụ cho W Business Center" },
         { en: "Market snapshots, website articles, newsletters and event photography for NAI Vietnam", vi: "Báo cáo thị trường (snapshot), bài viết website, newsletter và chụp ảnh sự kiện cho NAI Vietnam" }
       ],
@@ -372,6 +371,44 @@ window.SITE = {
         en: "LinkedIn reach +154% and engagement +74%, with sales teams better equipped with clearer messaging.",
         vi: "Lượt tiếp cận LinkedIn tăng 154%, tương tác tăng 74%, đội sales có thông điệp và tài liệu rõ ràng hơn."
       },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "wbc-events",
+      logo: "assets/logos/wbc.png",
+      company: "W Business Center · NAI Vietnam",
+      color: "#5A3B2A",
+      cover: "assets/work/nai-linkedin/w2.jpg", hero: "assets/work/nai-linkedin/w3.jpg",
+      gallery: ["assets/work/nai-linkedin/ev1.jpg", "assets/work/nai-linkedin/ev2.jpg", "assets/work/nai-linkedin/w1.jpg", "assets/work/nai-linkedin/w2.jpg", "assets/work/nai-linkedin/w3.jpg", "assets/work/nai-linkedin/p3.jpg"],
+      tags: ["B2B", "Events"],
+      title: { en: "Events for a business community", vi: "Sự kiện cho cộng đồng doanh nghiệp" },
+      summary: {
+        en: "Workshops, client gatherings and internal events that brought members, partners and teams together.",
+        vi: "Workshop, sự kiện khách hàng và sự kiện nội bộ, kết nối khách thuê, đối tác và đội ngũ."
+      },
+      headline: {
+        en: "Bringing a business community *into one room.*",
+        vi: "Đưa cộng đồng doanh nghiệp *về chung một không gian.*"
+      },
+      intro: {
+        en: "Alongside digital content, I planned and ran on-ground events for W Business Center and NAI Vietnam, from workshops and seminars to year-end and team activities.",
+        vi: "Song song với nội dung số, tôi lên kế hoạch và tổ chức các sự kiện trực tiếp cho W Business Center và NAI Vietnam, từ workshop, hội thảo đến sự kiện cuối năm và hoạt động gắn kết đội ngũ."
+      },
+      facts: {
+        role: { en: "Marketing Executive", vi: "Marketing Executive" },
+        audience: { en: "Tenants, B2B clients, partners and internal teams", vi: "Khách thuê, khách hàng doanh nghiệp, đối tác và đội ngũ nội bộ" },
+        tools: { en: "Event planning · On-site coordination · Event photography", vi: "Lên kế hoạch sự kiện · Điều phối tại chỗ · Chụp ảnh sự kiện" },
+        year: { en: "2023 – 2025", vi: "2023 – 2025" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Workshops and seminars for members and clients at the business center", vi: "Workshop và hội thảo cho khách thuê và khách hàng tại trung tâm" },
+        { en: "Internal and team-building events for the company", vi: "Sự kiện nội bộ và hoạt động gắn kết cho công ty" },
+        { en: "Event photography and recap content for social channels", vi: "Chụp ảnh sự kiện và làm nội dung tổng kết cho mạng xã hội" }
+      ],
+      how: { en: "", vi: "" },
+      impact: { en: "", vi: "" },
       learned: { en: "", vi: "" }
     },
     {
@@ -460,6 +497,33 @@ window.SITE = {
   /* ---------- 4. DẢI THƯƠNG HIỆU ---------- */
   brandsLabel: { en: "Brands I've worked with", vi: "Các thương hiệu tôi đã đồng hành" },
   // logo: đường dẫn ảnh logo (nền trong suốt). Để trống "" thì hiện tên bằng chữ.
+  /* ---------- Cấu trúc mục Work (gom theo công ty) ---------- */
+  workGroups: {
+    featured: [
+      { company: "PNJ", logo: "assets/logos/pnj.png", logoH: 46, lead: true,
+        role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" }, date: { en: "03/2026 – Present", vi: "03/2026 – Hiện tại" },
+        intro: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." },
+        groups: [
+          { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker"] },
+          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall"] }
+        ] },
+      { company: "W Business Center & NAI Vietnam", logos: [{ src: "assets/logos/wbc.png", h: 40 }, { src: "assets/logos/nai.png", h: 28 }],
+        role: { en: "Marketing Executive", vi: "Marketing Executive" }, date: { en: "05/2023 – 02/2025", vi: "05/2023 – 02/2025" },
+        intro: { en: "B2B content, LinkedIn, sales materials, market research and events.", vi: "Nội dung B2B, LinkedIn, tài liệu bán hàng, nghiên cứu thị trường và sự kiện." },
+        groups: [
+          { label: { en: "Social & Content", vi: "Social & Content" }, items: ["nai-linkedin"] },
+          { label: { en: "Events", vi: "Sự kiện" }, items: ["wbc-events"] }
+        ] }
+    ],
+    pastTitle: { en: "Previous experience", vi: "Kinh nghiệm trước đây" },
+    past: [
+      { id: "circle-k", role: { en: "Display & Promotion Specialist", vi: "Display & Promotion Specialist" }, date: { en: "06/2025 – 12/2025", vi: "06/2025 – 12/2025" } },
+      { id: "getfit", role: { en: "Marketing Specialist", vi: "Marketing Specialist" }, date: { en: "02/2025 – 06/2025", vi: "02/2025 – 06/2025" } },
+      { id: "refico", role: { en: "Marketing Executive", vi: "Marketing Executive" }, date: { en: "08/2022 – 05/2023", vi: "08/2022 – 05/2023" } },
+      { id: "dominos", role: { en: "Marketing Intern", vi: "Marketing Intern" }, date: { en: "12/2021 – 04/2022", vi: "12/2021 – 04/2022" } }
+    ]
+  },
+
   brands: [
     // h = chiều cao logo (px) để các logo cân nhau; logo trống thì hiện tên dạng chữ
     { name: "PNJ", logo: "assets/logos/pnj.png", h: 46 },

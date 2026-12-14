@@ -75,6 +75,35 @@
       '<span class="card__more">' + esc(t(S.ui.readCase)) + '</span></a>';
   }
 
+  function byId(id) { for (var i = 0; i < S.work.length; i++) if (S.work[i].id === id) return S.work[i]; return null; }
+  function workGroupsHTML() {
+    var G = S.workGroups, n = 0;
+    var blocks = G.featured.map(function (c) {
+      var logos = (c.logos || [{ src: c.logo, h: c.logoH }]).map(function (l) { return '<img src="' + esc(root + l.src) + '" alt="" style="--h:' + (l.h || 40) + 'px">'; }).join('');
+      var groups = c.groups.map(function (g) {
+        var items = g.items.map(byId).filter(Boolean);
+        return '<div class="cgroup"><p class="cgroup__label">' + esc(t(g.label)) + '<span>' + items.length + '</span></p>' +
+          '<div class="grid' + (c.lead ? '' : ' grid--sm') + (items.length === 1 && c.lead ? ' grid--one' : '') + '">' + items.map(function (w) { return cardHTML(w, n++); }).join('') + '</div></div>';
+      }).join('');
+      if (!c.lead) groups = '<div class="cblock__cols">' + groups + '</div>';
+      return '<article class="cblock' + (c.lead ? ' cblock--lead' : '') + '">' +
+        '<header class="cblock__head"><div class="cblock__logos">' + logos + '</div>' +
+        '<div class="cblock__info"><h3>' + esc(c.company) + '</h3><p class="cblock__role">' + esc(t(c.role)) + ' · ' + esc(t(c.date)) + '</p>' +
+        '<p class="cblock__intro">' + esc(t(c.intro)) + '</p></div></header>' + groups + '</article>';
+    }).join('');
+    var past = '<div class="past"><p class="cgroup__label past__title">' + esc(t(G.pastTitle)) + '</p><div class="past__grid">' +
+      G.past.map(function (p) {
+        var w = byId(p.id); if (!w) return '';
+        return '<a class="pcard" href="' + root + 'case.html#' + esc(w.id) + '">' +
+          '<div class="pcard__img">' + img(w.cover ? root + w.cover : '', t(w.title), w.color, w.company) + '</div>' +
+          '<div class="pcard__body"><div class="pcard__top">' + (w.logo ? '<img class="pcard__logo" src="' + esc(root + w.logo) + '" alt="' + esc(w.company) + '">' : '') +
+          '<span class="pcard__date">' + esc(t(p.date)) + '</span></div>' +
+          '<h4>' + esc(w.company) + '</h4><p class="pcard__role">' + esc(t(p.role)) + '</p>' +
+          '<p class="pcard__sum">' + esc(t(w.summary)) + '</p><span class="pcard__more">' + esc(t(S.ui.readCase)) + '</span></div></a>';
+      }).join('') + '</div></div>';
+    return blocks + past;
+  }
+
   /* ---------- Trang chủ ---------- */
   function renderHome() {
     var h = S.hero;
@@ -88,7 +117,8 @@
       return '<div><strong>' + esc(s.value) + '</strong><span>' + esc(t(s.label)) + '</span></div>';
     }).join(''));
     set('workHead', '<h2>' + esc(t(S.ui.work)) + '</h2>');
-    set('workGrid', S.work.map(cardHTML).join(''));
+    set('workGrid', S.workGroups ? workGroupsHTML() : S.work.map(cardHTML).join(''));
+    var wg = $('workGrid'); if (wg && S.workGroups) wg.className = 'wgroups';
     set('brandsLabel', esc(t(S.brandsLabel)));
     var row = '<div class="marquee__row">' + S.brands.map(function (b) { return b.logo ? '<span class="logo"><img src="' + esc(root + b.logo) + '" alt="' + esc(b.name) + '" style="--h:' + (b.h || 40) + 'px"></span>' : '<span class="logo logo--text">' + esc(b.name) + '</span>'; }).join('') + '</div>';
     set('brandsTrack', row + row.replace('class="marquee__row"', 'class="marquee__row" aria-hidden="true"'));
