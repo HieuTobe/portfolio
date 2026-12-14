@@ -38,6 +38,8 @@ window.SITE = {
     contact: { en: "Contact", vi: "Liên hệ" },
     downloadCv: { en: "Download CV", vi: "Tải CV" },
     readCase: { en: "Read case study →", vi: "Xem case study →" },
+    translated: { en: "Translated from Vietnamese", vi: "Dịch từ tiếng Anh" },
+    original: { en: "Original", vi: "Nguyên văn" },
     allWork: { en: "← All work", vi: "← Tất cả dự án" },
     nextProject: { en: "Next project", vi: "Dự án tiếp theo" },
     role: { en: "Role", vi: "Vai trò" },
@@ -559,6 +561,40 @@ window.SITE = {
       vi: "Điều xuyên suốt là một câu hỏi: hoạt động này có thực sự giúp kinh doanh tốt hơn không? Tôi thích làm việc ở điểm giao giữa thương hiệu và bán hàng, kết nối đội brand, vận hành cửa hàng và đối tác để chương trình vừa nhất quán, vừa mang lại kết quả đo lường được." },
     { en: "I am proactive, self-disciplined and always willing to learn. When I find a repetitive problem, I try to build a tool for it.",
       vi: "Tôi chủ động, kỷ luật và luôn sẵn sàng học hỏi. Khi gặp một vấn đề lặp đi lặp lại, tôi thử xây công cụ để giải quyết nó." }
+  ],
+
+  /* ---------- LỜI NHẬN XÉT (trích từ đề xuất LinkedIn) ---------- */
+  kindTitle: { en: "Kind words", vi: "Lời nhận xét" },
+  kindNote: { en: "Excerpts from recommendations on LinkedIn.", vi: "Trích từ các lời đề xuất trên LinkedIn." },
+  kind: [
+    { name: "Tsvyatko Kabahchiyski", lang: "en",
+      role: { en: "COO, W Business Center", vi: "COO, W Business Center" },
+      relation: { en: "Managed Hieu directly · Feb 2025", vi: "Quản lý trực tiếp · 02/2025" },
+      quote: {
+        en: "He consistently demonstrated strong communication skills in both English and Vietnamese, excellent problem-solving abilities, and a keen sense of creativity. His dedication to customer service, proactive mindset, and ability to bring ideas to life made a significant impact on our team.",
+        vi: "Hiếu luôn thể hiện khả năng giao tiếp tốt cả tiếng Anh lẫn tiếng Việt, giải quyết vấn đề xuất sắc và óc sáng tạo nhạy bén. Sự tận tâm với khách hàng, tư duy chủ động và khả năng biến ý tưởng thành hiện thực của Hiếu đã tạo ảnh hưởng đáng kể cho đội ngũ của chúng tôi."
+      } },
+    { name: "Ngoc M. Le", lang: "en",
+      role: { en: "Director, Head of Strategy & Marketing, Real Estate", vi: "Director, Head of Strategy & Marketing, Bất động sản" },
+      relation: { en: "Managed Hieu directly · Jan 2025", vi: "Quản lý trực tiếp · 01/2025" },
+      quote: {
+        en: "Hieu impressed me with his ability to manage app and CRM development, oversee social media channels, and consistently come up with creative, impactful campaign ideas. What truly stands out about Hieu is his dedication to learning and teamwork.",
+        vi: "Hiếu gây ấn tượng với tôi ở khả năng quản lý việc phát triển ứng dụng và CRM, phụ trách các kênh mạng xã hội, và liên tục đưa ra những ý tưởng chiến dịch sáng tạo, hiệu quả. Điều thực sự nổi bật ở Hiếu là tinh thần ham học hỏi và làm việc nhóm."
+      } },
+    { name: "Chau Nguyen", lang: "vi",
+      role: { en: "Mentor, UAN Mentorship Season 5 · 15+ years in Account/Sales/BD", vi: "Mentor, UAN Mentorship mùa 5 · 15+ năm Account/Sales/BD" },
+      relation: { en: "Mentor · Mar 2025", vi: "Mentor · 03/2025" },
+      quote: {
+        en: "To describe Hieu, I have three words: eager to learn, adaptable and open-minded. Hieu's effort shows clearly in action and in progress at work. When you need a companion who dares to think and dares to act, Hieu is a bright face.",
+        vi: "Để nhắc về Hiếu thì mình có 03 từ sau: học hỏi, linh hoạt và cầu thị. Sự nỗ lực của Hiếu thể hiện một cách rõ ràng bằng hành động và tiến bộ trong công việc. Khi bạn cần một người đồng hành dám nghĩ, dám làm thì Hiếu là một gương mặt sáng."
+      } },
+    { name: "Huyen (Eden) Tran", lang: "en",
+      role: { en: "Senior Leasing Consultant", vi: "Senior Leasing Consultant" },
+      relation: { en: "Worked with Hieu on a different team · Jan 2025", vi: "Đồng nghiệp khác nhóm · 01/2025" },
+      quote: {
+        en: "…a collaborative and supportive team player, making him an asset to any group. I highly recommend him to any team seeking a talented marketing professional with a passion for visual storytelling.",
+        vi: "…một đồng đội biết hợp tác và luôn hỗ trợ mọi người, là tài sản quý của bất kỳ tập thể nào. Tôi đánh giá cao và giới thiệu Hiếu cho bất kỳ đội ngũ nào đang tìm một người làm marketing tài năng, đam mê kể chuyện bằng hình ảnh."
+      } }
   ],
 
   /* ---------- 7. KINH NGHIỆM ---------- */

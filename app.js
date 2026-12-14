@@ -137,6 +137,16 @@
     set('edu', S.education.map(function (e) {
       return '<div><p class="eyebrow">' + esc(t(e.label)) + '</p><h3>' + esc(t(e.title)) + '</h3><p>' + esc(t(e.text)) + '</p></div>';
     }).join(''));
+    if (S.kind && S.kind.length) {
+      set('kindHead', '<h2>' + esc(t(S.kindTitle)) + '</h2><p class="kind__note">' + esc(t(S.kindNote)) + '</p>');
+      set('kindGrid', S.kind.map(function (k) {
+        var ini = k.name.replace(/\(.*?\)/g, '').trim().split(/\s+/); ini = (ini[0][0] + ini[ini.length - 1][0]).toUpperCase();
+        var tr = k.lang !== lang;
+        return '<figure class="kq"><span class="kq__mark" aria-hidden="true">“</span><blockquote>' + esc(k.quote[lang]) + '</blockquote>' +
+          (tr ? '<details class="kq__orig"><summary>' + esc(S.ui.translated[k.lang === 'vi' ? 'en' : 'vi']) + ' · ' + esc(t(S.ui.original)) + '</summary><p lang="' + k.lang + '">' + esc(k.quote[k.lang]) + '</p></details>' : '') +
+          '<figcaption><span class="kq__ini">' + esc(ini) + '</span><span><b>' + esc(k.name) + '</b><small>' + esc(t(k.role)) + '</small><small class="kq__rel">' + esc(t(k.relation)) + '</small></span></figcaption></figure>';
+      }).join(''));
+    }
     set('contact', contactHTML());
   }
 
