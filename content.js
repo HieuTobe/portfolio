@@ -277,8 +277,8 @@ window.SITE = {
         vi: "Mang quầy trang sức PNJ *đến nơi các nhà lãnh đạo gặp nhau*."
       },
       intro: {
-        en: "At Hawee Leader Forum 2026, I planned and coordinated PNJ's sales booth: a display counter under the backdrop \"Tôn vinh vẻ đẹp con người và cuộc sống\", PNJ consultants welcoming guests, and the November offer shown right at the counter.",
-        vi: "Tại Hawee Leader Forum 2026, tôi lên kế hoạch và điều phối gian hàng bán hàng của PNJ: quầy trưng bày dưới backdrop \"Tôn vinh vẻ đẹp con người và cuộc sống\", tư vấn viên PNJ đón khách và ưu đãi tháng 11 được truyền thông ngay tại quầy."
+        en: "At Hawee Leader Forum 2026, I planned the product assortment for PNJ's sales booth and was the point of contact with the organizers, while PNJ consultants welcomed guests at the display counters and the November offer was shown right at the counter.",
+        vi: "Tại Hawee Leader Forum 2026, tôi lên kế hoạch hàng hóa cho gian hàng bán hàng của PNJ và là đầu mối làm việc với Ban Tổ Chức, trong khi tư vấn viên PNJ đón khách tại các tủ trưng bày và ưu đãi tháng 11 được truyền thông ngay tại quầy."
       },
       facts: {
         role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" },
@@ -289,8 +289,8 @@ window.SITE = {
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
-        { en: "A booth built around the brand message \"Tôn vinh vẻ đẹp con người và cuộc sống\", easy to spot in a busy exhibition hall", vi: "Gian hàng xoay quanh thông điệp \"Tôn vinh vẻ đẹp con người và cuộc sống\", dễ nhận ra giữa không gian triển lãm đông người" },
-        { en: "Lit display counters with a curated selection for a business audience", vi: "Tủ trưng bày có đèn, tuyển chọn sản phẩm phù hợp với nhóm khách doanh nhân" },
+        { en: "Merchandise planning for the booth: a curated selection for a business audience", vi: "Lên kế hoạch hàng hóa cho gian hàng: tuyển chọn sản phẩm phù hợp nhóm khách doanh nhân" },
+        { en: "Single point of contact with the organizers on booth requirements and logistics", vi: "Đầu mối làm việc với Ban Tổ Chức về yêu cầu và hậu cần gian hàng" },
         { en: "PNJ consultants on hand for one-to-one advice, with the November offer (1–30/11/2026) shown on a standee", vi: "Tư vấn viên PNJ tư vấn trực tiếp từng khách, kèm standee ưu đãi chương trình tháng 11 (01–30/11/2026)" }
       ],
       how: { en: "", vi: "" },
@@ -345,9 +345,9 @@ window.SITE = {
       company: "Circle K",
       color: "#9b3324",
       cover: "assets/work/circle-k/cover.jpg", hero: "assets/work/circle-k/hero.jpg",
-      gallery: ["assets/work/circle-k/c4.jpg", "assets/work/circle-k/c3.jpg", "assets/work/circle-k/c2.jpg"],
+      gallery: ["assets/work/circle-k/c4.jpg"],
       tags: ["Convenience Retail", "Promotion"],
-      title: { en: "Nationwide in-store promotions", vi: "Khuyến mãi tại điểm bán toàn quốc" },
+      title: { en: "CK Club & CK Go app promotions", vi: "Khuyến mãi trên app CK Club & CK Go" },
       summary: {
         en: "100% on-time monthly promotions nationwide; +1.6% incremental sales via CK Club scheme optimization.",
         vi: "100% chương trình khuyến mãi hằng tháng đúng hạn trên toàn quốc; tăng thêm 1,6% doanh số nhờ tối ưu cơ chế CK Club."
@@ -357,8 +357,8 @@ window.SITE = {
         vi: "Mọi chương trình khuyến mãi, *đúng hạn*, ở mọi cửa hàng."
       },
       intro: {
-        en: "As Display & Promotion Specialist, I coordinated nationwide in-store promotions and POSM across offline and e-commerce channels.",
-        vi: "Ở vị trí Display & Promotion Specialist, tôi điều phối khuyến mãi tại điểm bán và POSM trên toàn quốc, cả kênh cửa hàng và thương mại điện tử."
+        en: "As Display & Promotion Specialist, I coordinated the monthly promotions on the CK Club loyalty app and the CK Go delivery service, together with in-store POSM, across offline and e-commerce channels.",
+        vi: "Ở vị trí Display & Promotion Specialist, tôi điều phối các chương trình khuyến mãi hằng tháng trên app CK Club và dịch vụ giao hàng CK Go, cùng POSM tại cửa hàng, cả kênh cửa hàng và thương mại điện tử."
       },
       facts: {
         role: { en: "Display & Promotion Specialist", vi: "Display & Promotion Specialist" },
@@ -369,8 +369,8 @@ window.SITE = {
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
-        { en: "Cross-functional coordination of monthly promotions and POSM", vi: "Điều phối liên phòng ban cho khuyến mãi và POSM hằng tháng" },
-        { en: "Monitoring promotion schemes on the CK Club app", vi: "Theo dõi cơ chế khuyến mãi trên app CK Club" },
+        { en: "Cross-functional coordination of monthly CK Club / CK Go promotions and POSM", vi: "Điều phối liên phòng ban cho khuyến mãi CK Club / CK Go và POSM hằng tháng" },
+        { en: "Setting up and monitoring promotion schemes on the CK Club app and CK Go (e.g. the August 2025 freeship offer)", vi: "Thiết lập và theo dõi cơ chế khuyến mãi trên app CK Club và CK Go (vd ưu đãi freeship tháng 8/2025)" },
         { en: "Streamlined coordination and reporting workflows", vi: "Tinh gọn quy trình phối hợp và báo cáo" }
       ],
       how: { en: "", vi: "" },
