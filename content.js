@@ -43,7 +43,7 @@ window.SITE = {
     role: { en: "Role", vi: "Vai trò" },
     audience: { en: "Users / Audience", vi: "Người dùng / Đối tượng" },
     tools: { en: "Tools / Channels", vi: "Công cụ / Kênh" },
-    year: { en: "Year", vi: "Năm" },
+    year: { en: "Timeline", vi: "Thời gian" },
     problem: { en: "The problem", vi: "Vấn đề" },
     solution: { en: "The solution", vi: "Giải pháp" },
     how: { en: "How I did it", vi: "Cách tôi làm" },
@@ -93,47 +93,58 @@ window.SITE = {
       color: "#2a2620",
       cover: "", hero: "", gallery: [],
       tags: ["Jewelry Retail", "Internal Tool"],
-      title: { en: "Promotion Handbook webapp", vi: "Webapp Sổ tay CTKM" },
+      title: { en: "Promotion Handbook web app", vi: "Webapp Sổ tay CTKM" },
       summary: {
-        en: "A secure webapp that brings every HCMC promotion into one place for store teams.",
-        vi: "Webapp bảo mật tập hợp toàn bộ chương trình khuyến mãi tại TP.HCM vào một nơi cho đội ngũ cửa hàng."
+        en: "A lightweight web app that turns dense monthly promotion notices into a searchable, always-current handbook for frontline sales consultants.",
+        vi: "Webapp gọn nhẹ biến các thông báo khuyến mãi dày đặc mỗi tháng thành một cuốn sổ tay tra cứu nhanh, luôn cập nhật cho tư vấn viên tại cửa hàng."
       },
       headline: {
-        en: "One place for *every promotion*, in every store.",
-        vi: "Một nơi cho *mọi chương trình khuyến mãi*, ở mọi cửa hàng."
+        en: "The right promotion, *in one glance.*",
+        vi: "Đúng chương trình khuyến mãi, *chỉ trong một lần nhìn.*"
       },
       intro: {
-        en: "I designed and built a secure webapp that turns long promotion notices into clear, searchable cards that store teams can check in seconds.",
-        vi: "Tôi thiết kế và xây dựng một webapp bảo mật, biến các thông báo khuyến mãi dài thành những thẻ nội dung rõ ràng, dễ tra cứu, để đội ngũ cửa hàng kiểm tra trong vài giây."
+        en: "A lightweight web app that turns dense monthly promotion notices into a searchable, always-current handbook for frontline sales consultants.",
+        vi: "Webapp gọn nhẹ biến các thông báo khuyến mãi dày đặc mỗi tháng thành một cuốn sổ tay tra cứu nhanh, luôn cập nhật cho tư vấn viên tại cửa hàng."
       },
       facts: {
-        role: { en: "Owner: idea, design, build, rollout", vi: "Phụ trách: ý tưởng, thiết kế, xây dựng, triển khai" },
-        audience: { en: "Store teams, PNJ HCMC branch", vi: "Đội ngũ cửa hàng, PNJ Chi nhánh HCM" },
-        tools: { en: "Google Sheets · Apps Script · GitHub · Cloudflare Pages", vi: "Google Sheets · Apps Script · GitHub · Cloudflare Pages" },
-        year: { en: "2026", vi: "2026" }
+        role: { en: "Product Owner & Project Lead (Brand Marketing), built with an AI coding assistant", vi: "Product Owner & Trưởng dự án (Brand Marketing), tự xây cùng trợ lý AI" },
+        audience: { en: "Sales consultants and store managers across the entire Ho Chi Minh City store network of a leading Vietnamese jewelry brand", vi: "Tư vấn viên và quản lý cửa hàng thuộc toàn bộ hệ thống cửa hàng khu vực TP.HCM của một thương hiệu trang sức hàng đầu Việt Nam" },
+        tools: { en: "Claude · HTML/CSS/JavaScript (single-file app) · Python build script · Google Sheets · Apps Script · GitHub · Cloudflare Pages", vi: "Claude · HTML/CSS/JavaScript (app một file) · Script build Python · Google Sheets · Apps Script · GitHub · Cloudflare Pages" },
+        year: { en: "Q4 2026 (Nov 2026 to present), live and updated monthly", vi: "Q4/2026 (11/2026 đến nay), đang vận hành và cập nhật hằng tháng" }
       },
       problem: {
-        en: "Each month brings many promotion programs, each explained in a long official notice. Store staff had to search through documents and messages to answer simple questions at the counter: which program applies, to which product, until when.",
-        vi: "Mỗi tháng có nhiều chương trình khuyến mãi, mỗi chương trình được diễn giải trong một văn bản thông báo dài. Nhân viên cửa hàng phải tìm trong tài liệu và tin nhắn để trả lời những câu hỏi đơn giản tại quầy: chương trình nào áp dụng, cho sản phẩm nào, đến khi nào."
+        en: "Every month, stores receive several promotion notices as long PDF documents, each with its own dates, product lines, conditions and exclusions. Sales consultants had to dig through these files, chat groups and emails while a customer was waiting at the counter. Promotions overlap in time, so it was hard to tell which ones were running today and whether they could be combined. The result was slow answers, inconsistent explanations between stores, and a steady stream of repeated questions to the marketing team.",
+        vi: "Mỗi tháng, cửa hàng nhận nhiều thông báo khuyến mãi dưới dạng file PDF dài, mỗi chương trình có thời gian, dòng hàng, điều kiện và loại trừ riêng. Tư vấn viên phải lục lại file, nhóm chat và email ngay khi khách đang đứng chờ ở quầy. Các chương trình chồng lấn thời gian nên khó biết CT nào đang chạy hôm nay và có được áp dụng cùng nhau không. Hệ quả là trả lời khách chậm, mỗi cửa hàng giải thích một kiểu, và team marketing liên tục nhận lại cùng một câu hỏi."
       },
       solution: {
-        en: "A mobile-first handbook where every active program becomes a short card, with the original notice one tap away.",
-        vi: "Một cuốn sổ tay ưu tiên điện thoại, mỗi chương trình đang chạy là một thẻ ngắn, văn bản gốc chỉ cách một lần chạm."
+        en: "A mobile-first web app that consultants open on their phone to find the right promotion in seconds.",
+        vi: "Webapp ưu tiên điện thoại, tư vấn viên mở ra là tìm đúng chương trình trong vài giây."
       },
       points: [
-        { en: "Search and filter programs by month and category", vi: "Tìm kiếm và lọc chương trình theo tháng, theo nhóm" },
-        { en: "Quick quizzes so staff can check their understanding", vi: "Bài kiểm tra nhanh để nhân viên tự kiểm tra mức hiểu" },
-        { en: "Sign-in with a one-time code sent to the company account", vi: "Đăng nhập bằng mã một lần gửi về tài khoản công ty" },
-        { en: "Encrypted content and an update log", vi: "Nội dung được mã hóa và có nhật ký cập nhật" }
+        { b: { en: "Search by date and product line", vi: "Tra cứu theo ngày và dòng hàng" }, en: "with filters and quick picks (today, tomorrow, the weekend, major sale days).", vi: "có bộ lọc và chọn nhanh (hôm nay, ngày mai, cuối tuần, các ngày sale lớn)." },
+        { b: { en: "Promotion timeline", vi: "Dòng thời gian CTKM" }, en: "showing at a glance which programs are running, upcoming or ended.", vi: "cho thấy ngay CT nào đang chạy, sắp chạy hay đã kết thúc." },
+        { b: { en: "Three reading levels per program", vi: "Ba lớp nội dung cho mỗi CT" }, en: "a one-screen summary, full details, and a Q&A tab, plus one-tap copy of promo codes and ready-to-send customer messages. The original notice is always one tap away.", vi: "tóm tắt một màn hình, chi tiết đầy đủ và tab Q&A, kèm sao chép mã và tin nhắn gửi khách chỉ với một chạm. Văn bản gốc luôn mở được ngay." },
+        { b: { en: "Knowledge quizzes", vi: "Bài test kiến thức" }, en: "so consultants can check their understanding of each month's programs; results sync to Google Sheets for managers.", vi: "để tư vấn viên tự kiểm tra mức hiểu CT trong tháng; kết quả đổ về Google Sheets cho quản lý theo dõi." },
+        { b: { en: "Email OTP login and auto sign-out after inactivity", vi: "Đăng nhập bằng mã OTP qua email và tự đăng xuất khi không thao tác" }, en: "keeping internal information within the team.", vi: "giữ thông tin nội bộ trong phạm vi đội ngũ." }
       ],
-      how: {
-        en: "As a marketer rather than a developer, I worked in a low-code way with AI as my pair programmer. Google Sheets holds the data, Apps Script handles sign-in, GitHub keeps the code and Cloudflare Pages publishes each update in about two minutes.",
-        vi: "Là người làm marketing chứ không phải lập trình viên, tôi làm theo hướng low-code với AI như một người cùng lập trình. Google Sheets lưu dữ liệu, Apps Script xử lý đăng nhập, GitHub giữ mã nguồn và Cloudflare Pages phát hành mỗi bản cập nhật trong khoảng hai phút."
-      },
+      how: { en: "", vi: "" },
+      steps: [
+        { b: { en: "Define the problem", vi: "Xác định vấn đề" }, en: "I listened to the questions stores kept asking and mapped what a consultant needs to know in the first 30 seconds with a customer. This became the \"summary first, details on demand\" structure.", vi: "Tôi lắng nghe những câu hỏi cửa hàng hay hỏi lại và xác định tư vấn viên cần biết gì trong 30 giây đầu với khách. Từ đó ra cấu trúc \"tóm tắt trước, chi tiết khi cần\"." },
+        { b: { en: "Design the content model", vi: "Thiết kế cấu trúc nội dung" }, en: "I decided how each notice is broken down (period, product line, conditions, exclusions, sample messages) and how programs are grouped so they are easy to scan.", vi: "Tôi quyết định cách bóc tách mỗi thông báo (thời gian, dòng hàng, điều kiện, loại trừ, tin nhắn mẫu) và cách nhóm các CT để dễ lướt." },
+        { b: { en: "Build with an AI assistant", vi: "Xây cùng trợ lý AI" }, en: "I worked with Claude as my coding partner: I described the experience, reviewed every version on my phone and gave feedback; Claude wrote the code. Google Sheets serves as the data and results store, Apps Script as a light backend for login and quizzes, and Cloudflare Pages hosts the app.", vi: "Tôi làm việc với Claude như một cộng sự viết code: tôi mô tả trải nghiệm mong muốn, duyệt từng phiên bản trên điện thoại và góp ý; Claude viết code. Google Sheets lưu dữ liệu và kết quả, Apps Script làm máy chủ gọn nhẹ cho đăng nhập và bài test, Cloudflare Pages lưu trữ app." },
+        { b: { en: "Test with real users", vi: "Thử nghiệm với người dùng thật" }, en: "I piloted with consultants, collected feedback in the app (ratings and questions), and refined wording, layout and security settings.", vi: "Tôi cho tư vấn viên dùng thử, thu góp ý ngay trong app (chấm sao, đặt câu hỏi) và tinh chỉnh câu chữ, bố cục, thiết lập bảo mật." },
+        { b: { en: "Run a monthly update workflow", vi: "Vận hành quy trình cập nhật hằng tháng" }, en: "When new notices arrive, I send the PDF to the assistant, which drafts a structured table and proposes where each item belongs. I review and approve, then the app is rebuilt and published. My role stays on content accuracy; the repetitive formatting is automated.", vi: "Khi có thông báo mới, tôi gửi file PDF cho trợ lý AI; trợ lý lập bảng và đề xuất vị trí từng mục. Tôi duyệt, sau đó app được build và phát hành. Tôi tập trung vào độ chính xác của nội dung, phần định dạng lặp lại được tự động hóa." }
+      ],
       impact: { en: "", vi: "" },
+      impactPoints: [
+        { b: { en: "Faster answers at the counter", vi: "Trả lời khách nhanh hơn tại quầy" }, en: "consultants find the right program and its conditions in seconds instead of searching through files and chats.", vi: "tư vấn viên tìm đúng CT và điều kiện trong vài giây thay vì lục file, lục chat." },
+        { b: { en: "Fewer mistakes", vi: "Giảm sai sót" }, en: "one approved source of truth, with clear dates and exclusions, reduces misapplied promotions.", vi: "một nguồn thông tin chuẩn đã được duyệt, thời gian và loại trừ rõ ràng, hạn chế áp dụng sai CT." },
+        { b: { en: "Consistent message across stores", vi: "Thống nhất thông điệp giữa các cửa hàng" }, en: "every store reads the same summary and the same sample customer messages.", vi: "mọi cửa hàng đọc cùng một bản tóm tắt và cùng tin nhắn mẫu gửi khách." },
+        { b: { en: "Less repetitive support for marketing", vi: "Giảm hỗ trợ lặp lại cho team marketing" }, en: "in-app Q&A and quizzes answer common questions up front and show where training is needed.", vi: "Q&A và bài test trong app giải đáp trước các câu hỏi phổ biến và cho thấy chỗ cần đào tạo thêm." }
+      ],
       learned: {
-        en: "A marketer who understands the store floor can build the tool the store actually needs.",
-        vi: "Người làm marketing hiểu cửa hàng có thể xây đúng công cụ cửa hàng cần."
+        en: "I'm proudest of shipping a real tool that frontline teams use daily, without a dedicated dev team, by pairing my understanding of the business with an AI assistant. The biggest lesson: the hard part is not the code but deciding what to leave out, so a consultant can get the answer in one glance.",
+        vi: "Điều tôi tự hào nhất là đưa vào vận hành một công cụ thật mà đội ngũ cửa hàng dùng hằng ngày, không cần đội lập trình riêng, nhờ kết hợp hiểu biết kinh doanh của mình với trợ lý AI. Bài học lớn nhất: phần khó không nằm ở code mà ở việc chọn bỏ bớt gì, để tư vấn viên nhìn một lần là có câu trả lời."
       }
     },
     {
