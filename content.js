@@ -92,7 +92,7 @@ window.SITE = {
       company: "PNJ",
       color: "#2a2620",
       cover: "assets/work/promotion-handbook/cover.jpg", hero: "assets/work/promotion-handbook/hero.jpg",
-      gallery: ["assets/work/promotion-handbook/s1.jpg", "assets/work/promotion-handbook/s2.jpg", "assets/work/promotion-handbook/s3.jpg", "assets/work/promotion-handbook/s4.jpg", "assets/work/promotion-handbook/arch.jpg"],
+      gallery: ["assets/work/promotion-handbook/s1.jpg", "assets/work/promotion-handbook/s2.jpg", "assets/work/promotion-handbook/s3.jpg", "assets/work/promotion-handbook/s4.jpg", "assets/work/promotion-handbook/s5.jpg", "assets/work/promotion-handbook/arch.jpg"],
       tags: ["Jewelry Retail", "Internal Tool"],
       title: { en: "Promotion Handbook web app", vi: "Webapp Sổ tay CTKM" },
       summary: {
@@ -154,7 +154,7 @@ window.SITE = {
       company: "PNJ",
       color: "#6B3A1F",
       cover: "assets/work/transfer-tracker/cover.jpg", hero: "assets/work/transfer-tracker/hero.jpg",
-      gallery: ["assets/work/transfer-tracker/s1.jpg", "assets/work/transfer-tracker/s2.jpg", "assets/work/transfer-tracker/s3.jpg", "assets/work/transfer-tracker/s4.jpg", "assets/work/transfer-tracker/arch.jpg"],
+      gallery: ["assets/work/transfer-tracker/s1.jpg", "assets/work/transfer-tracker/s2.jpg", "assets/work/transfer-tracker/s3.jpg", "assets/work/transfer-tracker/s4.jpg", "assets/work/transfer-tracker/s5.jpg", "assets/work/transfer-tracker/arch.jpg"],
       tags: ["Jewelry Retail", "Internal Tool"],
       title: { en: "Order Transfer Tracker", vi: "Ứng dụng Theo dõi Đơn chuyển" },
       summary: {
@@ -210,6 +210,44 @@ window.SITE = {
         en: "As a marketer, I proved I can take an operational pain point all the way to a working product without a dedicated dev team. What I'm proudest of is the discipline: clear approval gates, versioned releases and respect for data sensitivity. The key lesson is that AI speeds up building, but good requirements and careful review still decide whether people actually adopt the tool.",
         vi: "Là người làm marketing, tôi chứng minh được mình có thể đưa một điểm nghẽn vận hành thành sản phẩm chạy thật mà không cần đội lập trình riêng. Điều tôi tự hào nhất là tính kỷ luật: cổng duyệt rõ ràng, phát hành theo phiên bản và tôn trọng độ nhạy cảm của dữ liệu. Bài học lớn: AI giúp xây nhanh hơn, nhưng yêu cầu rõ ràng và khâu rà soát cẩn thận mới quyết định người dùng có thực sự dùng công cụ hay không."
       }
+    },
+    {
+      id: "pnj-mall",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#8a5a2b",
+      cover: "assets/work/pnj-mall/cover.jpg", hero: "assets/work/pnj-mall/hero.jpg",
+      gallery: ["assets/work/pnj-mall/m2.jpg", "assets/work/pnj-mall/m1.jpg", "assets/work/pnj-mall/m3.jpg", "assets/work/pnj-mall/m4.jpg", "assets/work/pnj-mall/m5.jpg"],
+      tags: ["Jewelry Retail", "In-mall Activation"],
+      title: { en: "In-mall brand visibility at Diamond Plaza", vi: "Tăng cường nhận diện thương hiệu tại TTTM Diamond Plaza" },
+      summary: {
+        en: "LCD screens across Diamond Plaza promoting PNJ's monthly campaign and guiding shoppers to the PNJ Jewelry Center on level 2.",
+        vi: "Hệ thống màn hình LCD trải khắp TTTM Diamond Plaza, quảng bá chương trình khuyến mãi tháng và dẫn khách về Trung tâm Kim hoàn PNJ tầng 2."
+      },
+      headline: {
+        en: "Meet shoppers *on every floor*, then lead them to the store.",
+        vi: "Gặp khách hàng *ở mọi tầng*, rồi dẫn họ về cửa hàng."
+      },
+      intro: {
+        en: "For the October 2026 monthly campaign \"Chọn điều mình thích\" (Choose what you love), I rolled out PNJ's campaign key visual on LCD screens throughout Diamond Plaza, co-branded with the mall, to lift brand visibility and drive traffic to the PNJ Jewelry Center on level 2.",
+        vi: "Với chương trình khuyến mãi tháng 10/2026 \"Chọn điều mình thích\", tôi triển khai key visual của chương trình trên hệ thống màn hình LCD khắp TTTM Diamond Plaza, đồng thương hiệu với TTTM, nhằm tăng độ nhận diện và dẫn khách về Trung tâm Kim hoàn PNJ tầng 2."
+      },
+      facts: {
+        role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" },
+        audience: { en: "Shoppers at Diamond Plaza (HCMC)", vi: "Khách tham quan, mua sắm tại TTTM Diamond Plaza (TP.HCM)" },
+        tools: { en: "In-mall LCD · Campaign key visual · Mall partnership", vi: "Màn hình LCD trong TTTM · Key visual chương trình · Hợp tác TTTM" },
+        year: { en: "10/2026", vi: "10/2026" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Screens placed at high-traffic spots: escalators, entrances and main walkways on several floors", vi: "Màn hình đặt tại các điểm đông khách: đầu thang cuốn, lối vào và lối đi chính ở nhiều tầng" },
+        { en: "Adapted the monthly campaign key visual to the vertical LCD format, co-branded with Diamond Plaza", vi: "Chuyển thể key visual chương trình tháng sang định dạng LCD dọc, đồng thương hiệu với Diamond Plaza" },
+        { en: "A clear wayfinding line on every screen: PNJ Jewelry Center, level 2", vi: "Thông điệp chỉ đường rõ ràng trên mọi màn hình: Trung tâm Kim hoàn PNJ, tầng 2" }
+      ],
+      how: { en: "", vi: "" },
+      impact: { en: "", vi: "" },
+      learned: { en: "", vi: "" }
     },
     {
       id: "circle-k",
