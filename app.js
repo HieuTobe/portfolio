@@ -178,6 +178,7 @@
       chapter(S.ui.how, (has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : '') + list(w.steps, 'ol')),
       chapter(S.ui.impact, (has(w.impact) ? '<p class="impact">' + esc(t(w.impact)) + '</p>' : '') + list(w.impactPoints, 'ul')),
       chapter(w.steps ? S.ui.learnedAlt : S.ui.learned, has(w.learned) ? '<p>' + esc(t(w.learned)) + '</p>' : ''),
+      (w.sections || []).map(function (s) { return '<section class="gallery"><h2>' + esc(t(s.label)) + '</h2><p class="gallery__txt">' + esc(t(s.text)) + '</p><div class="gallery__grid">' + s.images.map(function (g) { return '<div>' + img(g, '', w.color, '') + '</div>'; }).join('') + '</div></section>'; }).join(''),
       w.gallery.length ? '<section class="gallery"><h2>' + esc(t(S.ui.gallery)) + '</h2><div class="gallery__grid">' + w.gallery.map(function (g) { return '<div>' + img(g, '', w.color, '') + '</div>'; }).join('') + '</div></section>' : '',
       '<div class="next"><span class="eyebrow">' + esc(t(S.ui.nextProject)) + '</span><a href="case.html#' + esc(nx.id) + '">' + esc(t(nx.title)) + ' →</a></div>',
       '<section class="contact" id="contact">' + contactHTML() + '</section>'

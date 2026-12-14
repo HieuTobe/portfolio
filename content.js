@@ -219,33 +219,79 @@ window.SITE = {
       company: "PNJ",
       color: "#8a5a2b",
       cover: "assets/work/pnj-mall/cover.jpg", hero: "assets/work/pnj-mall/hero.jpg",
-      gallery: ["assets/work/pnj-mall/m2.jpg", "assets/work/pnj-mall/m1.jpg", "assets/work/pnj-mall/m3.jpg", "assets/work/pnj-mall/m4.jpg", "assets/work/pnj-mall/m5.jpg"],
+      gallery: [],
+      sections: [
+        { label: { en: "Diamond Plaza · 10/2026", vi: "Diamond Plaza · 10/2026" },
+          text: { en: "LCD screens across the mall carried the October campaign \"Chọn điều mình thích\", co-branded with Diamond Plaza.", vi: "Hệ thống màn hình LCD khắp TTTM mang key visual chương trình tháng 10 \"Chọn điều mình thích\", đồng thương hiệu với Diamond Plaza." },
+          images: ["m2","m1","m3","m4","m5"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) },
+        { label: { en: "Crescent Mall · 11/2026", vi: "Crescent Mall · 11/2026" },
+          text: { en: "Vertical LCD standees carried the November campaign \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (1–30/11/2026), with premium watches and multi-tier offers, leading shoppers to the PNJ Jewelry Center on level 2.", vi: "Màn hình LCD đứng dọc mang chương trình tháng 11 \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (01–30/11/2026) với đồng hồ đẳng cấp và ưu đãi đa tầng, dẫn khách về Trung tâm Kim hoàn PNJ tầng 2." },
+          images: ["k1","k2","k3","k4","k6"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) }
+      ],
       tags: ["Jewelry Retail", "In-mall Activation"],
-      title: { en: "In-mall brand visibility at Diamond Plaza", vi: "Tăng cường nhận diện thương hiệu tại TTTM Diamond Plaza" },
+      title: { en: "In-mall brand visibility at shopping malls", vi: "Tăng cường nhận diện thương hiệu tại TTTM" },
       summary: {
-        en: "LCD screens across Diamond Plaza promoting PNJ's monthly campaign and guiding shoppers to the PNJ Jewelry Center on level 2.",
-        vi: "Hệ thống màn hình LCD trải khắp TTTM Diamond Plaza, quảng bá chương trình khuyến mãi tháng và dẫn khách về Trung tâm Kim hoàn PNJ tầng 2."
+        en: "LCD screens at Diamond Plaza and Crescent Mall promoting PNJ's monthly campaigns and guiding shoppers to the PNJ Jewelry Center on level 2.",
+        vi: "Màn hình LCD tại TTTM Diamond Plaza và Crescent Mall, quảng bá chương trình khuyến mãi tháng và dẫn khách về Trung tâm Kim hoàn PNJ tầng 2."
       },
       headline: {
         en: "Meet shoppers *on every floor*, then lead them to the store.",
         vi: "Gặp khách hàng *ở mọi tầng*, rồi dẫn họ về cửa hàng."
       },
       intro: {
-        en: "For the October 2026 monthly campaign \"Chọn điều mình thích\" (Choose what you love), I rolled out PNJ's campaign key visual on LCD screens throughout Diamond Plaza, co-branded with the mall, to lift brand visibility and drive traffic to the PNJ Jewelry Center on level 2.",
-        vi: "Với chương trình khuyến mãi tháng 10/2026 \"Chọn điều mình thích\", tôi triển khai key visual của chương trình trên hệ thống màn hình LCD khắp TTTM Diamond Plaza, đồng thương hiệu với TTTM, nhằm tăng độ nhận diện và dẫn khách về Trung tâm Kim hoàn PNJ tầng 2."
+        en: "Each month I take PNJ's campaign key visual onto the LCD screens of the malls where we have a Jewelry Center: Diamond Plaza in October 2026 and Crescent Mall in November 2026, co-branded with each mall, to lift brand visibility and drive traffic to level 2.",
+        vi: "Mỗi tháng, tôi đưa key visual chương trình khuyến mãi lên màn hình LCD tại các TTTM có Trung tâm Kim hoàn PNJ: Diamond Plaza (10/2026) và Crescent Mall (11/2026), đồng thương hiệu với từng TTTM, nhằm tăng độ nhận diện và dẫn khách về tầng 2."
       },
       facts: {
         role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" },
-        audience: { en: "Shoppers at Diamond Plaza (HCMC)", vi: "Khách tham quan, mua sắm tại TTTM Diamond Plaza (TP.HCM)" },
+        audience: { en: "Shoppers at Diamond Plaza and Crescent Mall (HCMC)", vi: "Khách tham quan, mua sắm tại TTTM Diamond Plaza và Crescent Mall (TP.HCM)" },
         tools: { en: "In-mall LCD · Campaign key visual · Mall partnership", vi: "Màn hình LCD trong TTTM · Key visual chương trình · Hợp tác TTTM" },
-        year: { en: "10/2026", vi: "10/2026" }
+        year: { en: "10/2026 – 11/2026", vi: "10/2026 – 11/2026" }
       },
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
         { en: "Screens placed at high-traffic spots: escalators, entrances and main walkways on several floors", vi: "Màn hình đặt tại các điểm đông khách: đầu thang cuốn, lối vào và lối đi chính ở nhiều tầng" },
-        { en: "Adapted the monthly campaign key visual to the vertical LCD format, co-branded with Diamond Plaza", vi: "Chuyển thể key visual chương trình tháng sang định dạng LCD dọc, đồng thương hiệu với Diamond Plaza" },
+        { en: "Adapted the monthly campaign key visual to the vertical LCD format, co-branded with each mall", vi: "Chuyển thể key visual chương trình tháng sang định dạng LCD dọc, đồng thương hiệu với từng TTTM" },
         { en: "A clear wayfinding line on every screen: PNJ Jewelry Center, level 2", vi: "Thông điệp chỉ đường rõ ràng trên mọi màn hình: Trung tâm Kim hoàn PNJ, tầng 2" }
+      ],
+      how: { en: "", vi: "" },
+      impact: { en: "", vi: "" },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "pnj-hawee",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#8a5a2b",
+      cover: "assets/work/hawee/cover.jpg", hero: "assets/work/hawee/hero.jpg",
+      gallery: ["h1","h2","h3","h4","h5","h6","h7"].map(function (n) { return "assets/work/hawee/" + n + ".jpg"; }),
+      tags: ["Jewelry Retail", "Event Sales"],
+      title: { en: "Event sales at Hawee Leader Forum 2026", vi: "Bán hàng sự kiện tại Hawee Leader Forum 2026" },
+      summary: {
+        en: "A PNJ jewelry booth inside a business leaders' forum, bringing the brand and the monthly offer to entrepreneurs and executives.",
+        vi: "Gian hàng trang sức PNJ trong diễn đàn doanh nhân, đưa thương hiệu và ưu đãi tháng đến nhóm khách hàng doanh nhân, lãnh đạo."
+      },
+      headline: {
+        en: "Bring the jewelry counter *to where leaders gather*.",
+        vi: "Mang quầy trang sức PNJ *đến nơi các nhà lãnh đạo gặp nhau*."
+      },
+      intro: {
+        en: "At Hawee Leader Forum 2026, I planned and coordinated PNJ's sales booth: a display counter under the backdrop \"Tôn vinh vẻ đẹp con người và cuộc sống\", PNJ consultants welcoming guests, and the November offer shown right at the counter.",
+        vi: "Tại Hawee Leader Forum 2026, tôi lên kế hoạch và điều phối gian hàng bán hàng của PNJ: quầy trưng bày dưới backdrop \"Tôn vinh vẻ đẹp con người và cuộc sống\", tư vấn viên PNJ đón khách và ưu đãi tháng 11 được truyền thông ngay tại quầy."
+      },
+      facts: {
+        role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" },
+        audience: { en: "Entrepreneurs and business leaders", vi: "Doanh nhân, lãnh đạo doanh nghiệp" },
+        tools: { en: "Event booth · Display counters · Offer standee", vi: "Gian hàng sự kiện · Tủ trưng bày · Standee ưu đãi" },
+        year: { en: "11/2026", vi: "11/2026" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "A booth built around the brand message \"Tôn vinh vẻ đẹp con người và cuộc sống\", easy to spot in a busy exhibition hall", vi: "Gian hàng xoay quanh thông điệp \"Tôn vinh vẻ đẹp con người và cuộc sống\", dễ nhận ra giữa không gian triển lãm đông người" },
+        { en: "Lit display counters with a curated selection for a business audience", vi: "Tủ trưng bày có đèn, tuyển chọn sản phẩm phù hợp với nhóm khách doanh nhân" },
+        { en: "PNJ consultants on hand for one-to-one advice, with the November offer (1–30/11/2026) shown on a standee", vi: "Tư vấn viên PNJ tư vấn trực tiếp từng khách, kèm standee ưu đãi chương trình tháng 11 (01–30/11/2026)" }
       ],
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
@@ -549,7 +595,7 @@ window.SITE = {
         intro: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." },
         groups: [
           { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker"] },
-          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour"] }
+          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour", "pnj-hawee"] }
         ] },
       { company: "W Business Center & NAI Vietnam", logos: [{ src: "assets/logos/wbc.png", h: 40 }, { src: "assets/logos/nai.png", h: 28 }],
         role: { en: "Marketing Executive", vi: "Marketing Executive" }, date: { en: "05/2023 – 02/2025", vi: "05/2023 – 02/2025" },
