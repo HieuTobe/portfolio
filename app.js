@@ -130,6 +130,7 @@
     set('aboutBody', S.about.map(function (p, i) {
       return '<p' + (i === 0 ? ' class="lead"' : '') + '>' + esc(t(p)) + '</p>';
     }).join('') + (S.aboutPhotos.length ? '<div class="about__photos">' + S.aboutPhotos.map(function (p) { return '<div>' + img(p, '', '#d8d2c6', '') + '</div>'; }).join('') + '</div>' : ''));
+    set('aboutRun', S.runPhotos ? '<div class="run__grid">' + S.runPhotos.map(function (p, i) { return '<figure class="run__f run__f--' + i + '">' + img(p.src, t(p.cap), '#d8d2c6', '') + '<figcaption>' + esc(t(p.cap)) + '</figcaption></figure>'; }).join('') + '</div><p class="run__t">' + esc(t(S.runTitle)) + ' <small>' + esc(t(S.runCredit)) + '</small></p>' : '');
     set('expHead', '<h2>' + esc(t(S.experienceTitle)) + '</h2>');
     set('xp', S.experience.map(function (x) {
       return '<li><span class="xp__co">' + esc(x.company) + '</span><span class="xp__role">' + esc(x.role) + '</span><span class="xp__date">' + esc(t(x.date)) + '</span><p>' + esc(t(x.text)) + '</p></li>';

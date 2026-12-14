@@ -641,7 +641,15 @@ window.SITE = {
 
   /* ---------- 6. ABOUT ---------- */
   aboutTitle: { en: "About me", vi: "Về tôi" },
-  aboutPhotos: [],   // tối đa 3 ảnh đời thường, ví dụ ["assets/about/1.jpg"]
+  aboutPhotos: [],
+  runTitle: { en: "Outside work, I run.", vi: "Ngoài giờ làm, tôi chạy bộ." },
+  runPhotos: [
+    { src: "assets/about/run4.jpg", cap: { en: "VPBank Đất Sen Hồng Music Marathon", vi: "VPBank Đất Sen Hồng Music Marathon" } },
+    { src: "assets/about/run3.jpg", cap: { en: "UpRace Day, night run", vi: "UpRace Day, chạy đêm" } },
+    { src: "assets/about/run1.jpg", cap: { en: "Race day, Music Marathon", vi: "Ngày hội chạy, Music Marathon" } },
+    { src: "assets/about/run2.jpg", cap: { en: "Running with a smile", vi: "Chạy bộ vui vẻ" } }
+  ],
+  runCredit: { en: "Photos: Phan Đại", vi: "Ảnh: Phan Đại" },   // tối đa 3 ảnh đời thường, ví dụ ["assets/about/1.jpg"]
   about: [
     { en: "I started in marketing running a fanpage and paid ads for a small coffee shop serving a student neighborhood. Since then I have worked across eight brands and five industries, from pizza and gyms to real estate, convenience retail and fine jewelry.",
       vi: "Tôi bắt đầu làm marketing bằng việc quản lý fanpage và chạy quảng cáo cho một quán cà phê nhỏ ở khu vực sinh viên. Từ đó đến nay, tôi đã đi qua tám thương hiệu và năm ngành hàng, từ pizza, phòng gym đến bất động sản, bán lẻ tiện lợi và trang sức cao cấp." },
