@@ -1,0 +1,157 @@
+/* Dựng giao diện từ content.js. Không cần sửa file này để đổi nội dung. */
+(function () {
+  var S = window.SITE;
+  var lang = 'en';
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function t(x) { return x == null ? '' : (typeof x === 'string' ? x : (x[lang] != null ? x[lang] : x.en || '')); }
+  function rich(x) { return esc(t(x)).replace(/\*([^*]+)\*/g, '<em>$1</em>'); }
+  function img(src, alt, color, label, logo) {
+    var ph = logo
+      ? '<div class="ph ph--logo"><img src="' + esc(root + logo) + '" alt="' + esc(label || '') + '"></div>'
+      : '<div class="ph" style="background:' + esc(color || '#2a2620') + '"><span>' + esc(label || '') + '</span><small>' + esc(t(S.ui.imagePending)) + '</small></div>';
+    if (!src) return ph;
+    return '<img src="' + esc(src) + '" alt="' + esc(alt || '') + '" loading="lazy" onerror="this.parentNode.innerHTML=this.nextElementSibling.innerHTML">' +
+      '<template>' + ph + '</template>';
+  }
+  function $(id) { return document.getElementById(id); }
+  function set(id, html) { var el = $(id); if (el) el.innerHTML = html; }
+  var root = document.body.getAttribute('data-root') || '';
+
+  /* ---------- Phần dùng chung ---------- */
+  function renderChrome() {
+    set('nav', [
+      '<a href="' + root + 'index.html" class="nav__name">' + esc(S.name) + ' <span>(' + esc(S.nickname) + ')</span></a>',
+      '<nav class="nav__links">',
+      '<a href="' + root + 'index.html#work">' + esc(t(S.ui.work)) + '</a>',
+      '<a href="' + root + 'index.html#about">' + esc(t(S.ui.about)) + '</a>',
+      '<a href="' + root + 'index.html#experience">' + esc(t(S.ui.experience)) + '</a>',
+      '<a href="' + root + 'index.html#contact">' + esc(t(S.ui.contact)) + '</a>',
+      '</nav>',
+      '<div class="nav__actions">',
+      '<button class="lang" id="langToggle" aria-label="Switch language"><span class="' + (lang === 'en' ? 'on' : '') + '">EN</span> / <span class="' + (lang === 'vi' ? 'on' : '') + '">VI</span></button>',
+      '<a class="btn btn--small" href="' + root + esc(S.cv) + '" target="_blank" rel="noopener">' + esc(t(S.ui.downloadCv)) + '</a>',
+      '</div>'
+    ].join(''));
+    $('langToggle').onclick = function () { setLang(lang === 'vi' ? 'en' : 'vi'); };
+    set('footer', '<span>© ' + new Date().getFullYear() + ' ' + esc(S.name) + ' (' + esc(S.nickname) + ')</span><span>' + esc(t(S.ui.footer)) + '</span>');
+  }
+
+  function contactHTML() {
+    return '<p class="eyebrow">' + esc(t(S.contact.eyebrow)) + '</p>' +
+      '<h2 class="contact__title">' + rich(S.contact.title) + '</h2>' +
+      '<a class="contact__mail" href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a>' +
+      '<a class="contact__phone" href="tel:' + esc(S.phoneLink) + '">' + esc(S.phone) + '</a>' +
+      '<div class="socials">' + S.socials.map(function (s) {
+        return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + ' ↗</a>';
+      }).join('') + '<a href="' + root + esc(S.cv) + '" target="_blank" rel="noopener">' + esc(t(S.ui.downloadCv)) + '</a></div>';
+  }
+
+  function cardHTML(w) {
+    return '<a class="card" href="' + root + 'case.html#' + esc(w.id) + '">' +
+      '<div class="card__img">' + img(w.cover ? root + w.cover : '', t(w.title), w.color, w.company, w.logo) + '</div>' +
+      '<div class="card__meta">' + w.tags.map(function (g) { return '<span class="tag">' + esc(g) + '</span>'; }).join('') + '</div>' +
+      '<h3>' + esc(t(w.title)) + '</h3><p>' + esc(t(w.summary)) + '</p>' +
+      '<span class="card__more">' + esc(t(S.ui.readCase)) + '</span></a>';
+  }
+
+  /* ---------- Trang chủ ---------- */
+  function renderHome() {
+    var h = S.hero;
+    set('hero', '<div class="hero__text"><p class="eyebrow">' + esc(t(h.eyebrow)) + '</p>' +
+      '<h1 class="hero__title">' + rich(h.title) + '</h1>' +
+      '<p class="hero__sub">' + esc(t(h.sub)) + '</p>' +
+      '<div class="hero__cta"><a class="btn" href="#contact">' + esc(t(h.ctaPrimary)) + '</a>' +
+      '<a class="btn btn--ghost" href="#work">' + esc(t(h.ctaSecondary)) + '</a></div></div>' +
+      '<figure class="hero__photo">' + img(S.portrait, S.name, '#d8d2c6', S.name) + '</figure>');
+    set('stats', S.stats.map(function (s) {
+      return '<div><strong>' + esc(s.value) + '</strong><span>' + esc(t(s.label)) + '</span></div>';
+    }).join(''));
+    set('workHead', '<h2>' + esc(t(S.ui.work)) + '</h2>');
+    set('workGrid', S.work.map(cardHTML).join(''));
+    set('brandsLabel', esc(t(S.brandsLabel)));
+    var row = '<div class="marquee__row">' + S.brands.map(function (b) { return b.logo ? '<span class="logo"><img src="' + esc(root + b.logo) + '" alt="' + esc(b.name) + '"></span>' : '<span>' + esc(b.name) + '</span>'; }).join('') + '</div>';
+    set('brandsTrack', row + row.replace('class="marquee__row"', 'class="marquee__row" aria-hidden="true"'));
+    set('servicesHead', '<h2>' + esc(t(S.servicesTitle)) + '</h2>');
+    set('services', S.services.map(function (s, i) {
+      return '<div class="service"><span class="service__n">' + 'ABCDEFG'[i] + '</span><h3>' + esc(t(s.title)) + '</h3><p>' + esc(t(s.text)) + '</p></div>';
+    }).join(''));
+    set('aboutHead', '<h2>' + esc(t(S.aboutTitle)) + '</h2>');
+    set('aboutBody', S.about.map(function (p, i) {
+      return '<p' + (i === 0 ? ' class="lead"' : '') + '>' + esc(t(p)) + '</p>';
+    }).join('') + (S.aboutPhotos.length ? '<div class="about__photos">' + S.aboutPhotos.map(function (p) { return '<div>' + img(p, '', '#d8d2c6', '') + '</div>'; }).join('') + '</div>' : ''));
+    set('expHead', '<h2>' + esc(t(S.experienceTitle)) + '</h2>');
+    set('xp', S.experience.map(function (x) {
+      return '<li><span class="xp__co">' + esc(x.company) + '</span><span class="xp__role">' + esc(x.role) + '</span><span class="xp__date">' + esc(t(x.date)) + '</span><p>' + esc(t(x.text)) + '</p></li>';
+    }).join(''));
+    set('edu', S.education.map(function (e) {
+      return '<div><p class="eyebrow">' + esc(t(e.label)) + '</p><h3>' + esc(t(e.title)) + '</h3><p>' + esc(t(e.text)) + '</p></div>';
+    }).join(''));
+    set('contact', contactHTML());
+  }
+
+  /* ---------- Trang case study ---------- */
+  function renderCase() {
+    var id = new URLSearchParams(location.search).get('p') || location.hash.slice(1);
+    var idx = 0;
+    S.work.forEach(function (w, i) { if (w.id === id) idx = i; });
+    var w = S.work[idx], nx = S.work[(idx + 1) % S.work.length];
+    document.title = t(w.title) + ' · ' + S.name + ' (' + S.nickname + ')';
+    var f = w.facts;
+    function has(x) { return t(x).trim() !== ''; }
+    function chapter(label, body) {
+      if (!body) return '';
+      return '<section class="chapter"><h2>' + esc(t(label)) + '</h2><div class="body">' + body + '</div></section>';
+    }
+    set('case', [
+      '<section class="case-hero"><a class="back" href="index.html#work">' + esc(t(S.ui.allWork)) + '</a>',
+      '<p class="eyebrow">' + esc(w.company) + ' · ' + esc(w.tags.join(' · ')) + '</p>',
+      '<h1>' + rich(w.headline) + '</h1><p class="hero__sub">' + esc(t(w.intro)) + '</p></section>',
+      '<dl class="facts">',
+      [['role', S.ui.role], ['audience', S.ui.audience], ['tools', S.ui.tools], ['year', S.ui.year]].filter(function (k) { return has(f[k[0]]); }).map(function (k) {
+        return '<div><dt>' + esc(t(k[1])) + '</dt><dd>' + esc(t(f[k[0]])) + '</dd></div>'; }).join('') + '</dl>',
+      '<div class="shot">' + img(w.hero, t(w.title), w.color, w.company, w.logo) + '</div>',
+      chapter(S.ui.problem, has(w.problem) ? '<p>' + esc(t(w.problem)) + '</p>' : ''),
+      chapter(S.ui.solution, (has(w.solution) ? '<p>' + esc(t(w.solution)) + '</p>' : '') + (w.points.filter(has).length ? '<ul>' + w.points.filter(has).map(function (p) { return '<li>' + esc(t(p)) + '</li>'; }).join('') + '</ul>' : '')),
+      chapter(S.ui.how, has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : ''),
+      chapter(S.ui.impact, has(w.impact) ? '<p class="impact">' + esc(t(w.impact)) + '</p>' : ''),
+      chapter(S.ui.learned, has(w.learned) ? '<p>' + esc(t(w.learned)) + '</p>' : ''),
+      w.gallery.length ? '<section class="gallery"><h2>' + esc(t(S.ui.gallery)) + '</h2><div class="gallery__grid">' + w.gallery.map(function (g) { return '<div>' + img(g, '', w.color, '') + '</div>'; }).join('') + '</div></section>' : '',
+      '<div class="next"><span class="eyebrow">' + esc(t(S.ui.nextProject)) + '</span><a href="case.html#' + esc(nx.id) + '">' + esc(t(nx.title)) + ' →</a></div>',
+      '<section class="contact" id="contact">' + contactHTML() + '</section>'
+    ].join(''));
+  }
+
+  /* ---------- Ngôn ngữ, hiệu ứng ---------- */
+  function setLang(l) {
+    lang = l === 'vi' ? 'vi' : 'en';
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+    renderChrome();
+    if (document.body.getAttribute('data-page') === 'case') renderCase(); else renderHome();
+    reveal();
+  }
+
+  var io = null;
+  function reveal() {
+    var els = document.querySelectorAll('.card, .service, .xp li, .edu > div, .chapter, .stats, .facts, .shot, .about__body p, .hero__text, .hero__photo, .section__head, .contact');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    if (io) io.disconnect();
+    io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    els.forEach(function (e) { e.classList.add('reveal'); io.observe(e); });
+  }
+
+  var start = new URLSearchParams(location.search).get('lang');
+  if (!start) { try { start = localStorage.getItem('lang'); } catch (e) {} }
+  setLang(start || 'en');
+
+  window.addEventListener('hashchange', function () { if (document.body.getAttribute('data-page') === 'case') { setLang(lang); window.scrollTo(0, 0); } });
+  var nav = $('nav');
+  window.addEventListener('scroll', function () { nav.classList.toggle('scrolled', window.scrollY > 10); }, { passive: true });
+})();

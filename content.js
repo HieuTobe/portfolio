@@ -1,0 +1,417 @@
+/* =====================================================================
+   NỘI DUNG WEBSITE PORTFOLIO – HIẾU LÊ (TOBE)
+   ---------------------------------------------------------------------
+   Đây là file DUY NHẤT cần sửa để đổi chữ và ảnh trên toàn bộ website.
+
+   Cách sửa:
+   - Mỗi đoạn chữ có 2 bản:  { en: "Tiếng Anh", vi: "Tiếng Việt" }
+     Chỉ sửa phần chữ nằm giữa 2 dấu ngoặc kép " ".
+   - Muốn tô màu vàng nghiêng một cụm từ: bọc nó trong *dấu sao*.
+     Ví dụ: "Mình biến *kế hoạch* thành kết quả"
+   - Để trống "" (ví dụ { en: "", vi: "" }) thì mục đó tự ẩn khỏi web.
+   - Ảnh: đặt file vào thư mục assets/ rồi ghi đường dẫn, ví dụ
+     "assets/work/getfit/cover.jpg". Để trống "" thì web hiện khung chờ ảnh.
+   - Không xóa dấu phẩy , ở cuối dòng, dấu { } [ ].
+   - Thêm dự án mới: copy nguyên một khối { id: ... } trong mục "work".
+   ===================================================================== */
+
+window.SITE = {
+
+  /* ---------- THÔNG TIN CHUNG ---------- */
+  name: "Hiếu Lê",
+  nickname: "Tobe",
+  email: "hieu.tobe.le@gmail.com",
+  phone: "(+84) 343 709 077",
+  phoneLink: "+84343709077",
+  cv: "assets/CV-Hieu-Le.pdf",
+  portrait: "assets/portrait.jpg",
+  socials: [
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/hieutobe99/" },
+    { label: "Instagram", url: "https://www.instagram.com/tobele_0899" }
+  ],
+
+  /* ---------- NHÃN DÙNG CHUNG (menu, nút) ---------- */
+  ui: {
+    work: { en: "Work", vi: "Dự án" },
+    about: { en: "About", vi: "Giới thiệu" },
+    experience: { en: "Experience", vi: "Kinh nghiệm" },
+    contact: { en: "Contact", vi: "Liên hệ" },
+    downloadCv: { en: "Download CV", vi: "Tải CV" },
+    readCase: { en: "Read case study →", vi: "Xem case study →" },
+    allWork: { en: "← All work", vi: "← Tất cả dự án" },
+    nextProject: { en: "Next project", vi: "Dự án tiếp theo" },
+    role: { en: "Role", vi: "Vai trò" },
+    audience: { en: "Users / Audience", vi: "Người dùng / Đối tượng" },
+    tools: { en: "Tools / Channels", vi: "Công cụ / Kênh" },
+    year: { en: "Year", vi: "Năm" },
+    problem: { en: "The problem", vi: "Vấn đề" },
+    solution: { en: "The solution", vi: "Giải pháp" },
+    how: { en: "How I did it", vi: "Cách mình làm" },
+    impact: { en: "Impact", vi: "Tác động" },
+    learned: { en: "What I learned", vi: "Bài học" },
+    gallery: { en: "Gallery", vi: "Hình ảnh" },
+    imagePending: { en: "Image coming soon", vi: "Ảnh sẽ được cập nhật" },
+    footer: { en: "Designed & built in Ho Chi Minh City", vi: "Thiết kế và xây dựng tại TP. Hồ Chí Minh" }
+  },
+
+  /* ---------- 1. HERO ---------- */
+  hero: {
+    eyebrow: { en: "Brand Marketing Specialist · Ho Chi Minh City", vi: "Brand Marketing Specialist · TP. Hồ Chí Minh" },
+    title: {
+      en: "Hi, I'm Hiếu. I turn *brand plans* into *in-store results.*",
+      vi: "Xin chào, mình là Hiếu. Mình biến *kế hoạch thương hiệu* thành *kết quả tại cửa hàng.*"
+    },
+    sub: {
+      en: "4+ years planning campaigns, activations and promotions across Jewelry, Convenience Retail, Real Estate, B2B, F&B and Services.",
+      vi: "Hơn 4 năm lên kế hoạch và triển khai campaign, activation và khuyến mãi trong các ngành Trang sức, Bán lẻ tiện lợi, Bất động sản, B2B, F&B và Dịch vụ."
+    },
+    ctaPrimary: { en: "Let's talk", vi: "Trò chuyện cùng mình" },
+    ctaSecondary: { en: "See my work ↓", vi: "Xem dự án ↓" }
+  },
+
+  /* ---------- 2. DẢI SỐ LIỆU ---------- */
+  stats: [
+    { value: "4+", label: { en: "years in marketing", vi: "năm làm marketing" } },
+    { value: "8", label: { en: "brands", vi: "thương hiệu" } },
+    { value: "5", label: { en: "industries", vi: "ngành hàng" } },
+    { value: "100+", label: { en: "stores supported in HCMC", vi: "cửa hàng được hỗ trợ tại TP.HCM" } }
+  ],
+
+  /* ---------- 3. DỰ ÁN (thẻ trên trang chủ + trang case study) ----------
+     cover: ảnh bìa tỷ lệ 16:10 · hero: ảnh lớn đầu trang case study 16:9
+     gallery: danh sách ảnh phụ (có thể để trống [])
+     logo: logo công ty, hiện trên khung chờ khi chưa có ảnh bìa
+     color: màu khung chờ ảnh khi chưa có ảnh                                  */
+  work: [
+    {
+      id: "promotion-handbook",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#2a2620",
+      cover: "", hero: "", gallery: [],
+      tags: ["Jewelry Retail", "Internal Tool"],
+      title: { en: "Promotion Handbook webapp", vi: "Webapp Sổ tay CTKM" },
+      summary: {
+        en: "A secure webapp that brings every HCMC promotion into one place for store teams.",
+        vi: "Webapp bảo mật tập hợp toàn bộ chương trình khuyến mãi tại TP.HCM vào một nơi cho đội ngũ cửa hàng."
+      },
+      headline: {
+        en: "One place for *every promotion*, in every store.",
+        vi: "Một nơi cho *mọi chương trình khuyến mãi*, ở mọi cửa hàng."
+      },
+      intro: {
+        en: "I designed and built a secure webapp that turns long promotion notices into clear, searchable cards that store teams can check in seconds.",
+        vi: "Mình thiết kế và xây dựng một webapp bảo mật, biến các thông báo khuyến mãi dài thành những thẻ nội dung rõ ràng, dễ tra cứu, để đội ngũ cửa hàng kiểm tra trong vài giây."
+      },
+      facts: {
+        role: { en: "Owner: idea, design, build, rollout", vi: "Phụ trách: ý tưởng, thiết kế, xây dựng, triển khai" },
+        audience: { en: "Store teams, PNJ HCMC branch", vi: "Đội ngũ cửa hàng, PNJ Chi nhánh HCM" },
+        tools: { en: "Google Sheets · Apps Script · GitHub · Cloudflare Pages", vi: "Google Sheets · Apps Script · GitHub · Cloudflare Pages" },
+        year: { en: "2026", vi: "2026" }
+      },
+      problem: {
+        en: "Each month brings many promotion programs, each explained in a long official notice. Store staff had to search through documents and messages to answer simple questions at the counter: which program applies, to which product, until when.",
+        vi: "Mỗi tháng có nhiều chương trình khuyến mãi, mỗi chương trình được diễn giải trong một văn bản thông báo dài. Nhân viên cửa hàng phải tìm trong tài liệu và tin nhắn để trả lời những câu hỏi đơn giản tại quầy: chương trình nào áp dụng, cho sản phẩm nào, đến khi nào."
+      },
+      solution: {
+        en: "A mobile-first handbook where every active program becomes a short card, with the original notice one tap away.",
+        vi: "Một cuốn sổ tay ưu tiên điện thoại, mỗi chương trình đang chạy là một thẻ ngắn, văn bản gốc chỉ cách một lần chạm."
+      },
+      points: [
+        { en: "Search and filter programs by month and category", vi: "Tìm kiếm và lọc chương trình theo tháng, theo nhóm" },
+        { en: "Quick quizzes so staff can check their understanding", vi: "Bài kiểm tra nhanh để nhân viên tự kiểm tra mức hiểu" },
+        { en: "Sign-in with a one-time code sent to the company account", vi: "Đăng nhập bằng mã một lần gửi về tài khoản công ty" },
+        { en: "Encrypted content and an update log", vi: "Nội dung được mã hóa và có nhật ký cập nhật" }
+      ],
+      how: {
+        en: "As a marketer rather than a developer, I worked in a low-code way with AI as my pair programmer. Google Sheets holds the data, Apps Script handles sign-in, GitHub keeps the code and Cloudflare Pages publishes each update in about two minutes.",
+        vi: "Là người làm marketing chứ không phải lập trình viên, mình làm theo hướng low-code với AI như một người cùng lập trình. Google Sheets lưu dữ liệu, Apps Script xử lý đăng nhập, GitHub giữ mã nguồn và Cloudflare Pages phát hành mỗi bản cập nhật trong khoảng hai phút."
+      },
+      impact: { en: "", vi: "" },
+      learned: {
+        en: "A marketer who understands the store floor can build the tool the store actually needs.",
+        vi: "Người làm marketing hiểu cửa hàng có thể xây đúng công cụ cửa hàng cần."
+      }
+    },
+    {
+      id: "transfer-tracker",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#1f2a3a",
+      cover: "", hero: "", gallery: [],
+      tags: ["Jewelry Retail", "Internal Tool"],
+      title: { en: "Customer Transfer Tracker", vi: "Theo dõi đơn chuyển khách hàng" },
+      summary: {
+        en: "A webapp for area managers to register, approve and track customer transfers between stores.",
+        vi: "Webapp để ASM đăng ký, duyệt và theo dõi đơn chuyển khách hàng giữa các cửa hàng."
+      },
+      headline: {
+        en: "Moving customers between stores, *fairly and visibly.*",
+        vi: "Chuyển khách hàng giữa các cửa hàng, *công bằng và minh bạch.*"
+      },
+      intro: {
+        en: "A webapp where managers register customer transfers between stores, approve them by level and see how each transfer affects every store's buy-back obligation target.",
+        vi: "Webapp giúp quản lý đăng ký đơn chuyển khách hàng giữa các cửa hàng, duyệt theo nhiều mức và thấy ngay mỗi đơn chuyển ảnh hưởng thế nào đến chỉ tiêu Nghĩa vụ mua lại của từng cửa hàng."
+      },
+      facts: {
+        role: { en: "Owner: end to end", vi: "Phụ trách toàn bộ" },
+        audience: { en: "Area managers, store managers, consultants", vi: "ASM, quản lý cửa hàng, tư vấn viên" },
+        tools: { en: "Google Sheets · Apps Script · GitHub · Cloudflare Pages", vi: "Google Sheets · Apps Script · GitHub · Cloudflare Pages" },
+        year: { en: "2026", vi: "2026" }
+      },
+      problem: {
+        en: "When a customer moves from one store to another, both stores' buy-back obligation results change. Without one shared record, managers struggled to see who transferred what, whether it was approved, and what it did to each target.",
+        vi: "Khi một khách hàng được chuyển từ cửa hàng này sang cửa hàng khác, kết quả Nghĩa vụ mua lại của cả hai cửa hàng đều thay đổi. Khi chưa có nơi ghi nhận chung, quản lý khó biết ai đã chuyển gì, đã duyệt chưa và ảnh hưởng ra sao đến chỉ tiêu."
+      },
+      solution: {
+        en: "One shared app for the whole transfer flow, from request to approval to reporting.",
+        vi: "Một app dùng chung cho toàn bộ luồng chuyển khách, từ đăng ký, duyệt đến báo cáo."
+      },
+      points: [
+        { en: "Register a transfer in one form, with approval in up to three levels", vi: "Đăng ký đơn chuyển bằng một biểu mẫu, duyệt tối đa ba mức" },
+        { en: "Each store's result against target, with and without transfers", vi: "Kết quả so với chỉ tiêu của từng cửa hàng, có và không tính đơn chuyển" },
+        { en: "\"Waiting for me\" queue, filters, full action log and Excel export", vi: "Danh sách \"Việc chờ tôi xử lý\", bộ lọc, nhật ký thao tác và xuất Excel" },
+        { en: "Role-based access and one-time code sign-in", vi: "Phân quyền theo vai trò, đăng nhập bằng mã một lần" }
+      ],
+      how: {
+        en: "I mapped the real approval flow with area managers first, then built the app on the same low-code stack as my Promotion Handbook, with a sample-data preview mode for training and demos.",
+        vi: "Mình làm rõ luồng duyệt thực tế cùng các ASM trước, sau đó xây app trên cùng nền tảng low-code với Sổ tay CTKM, kèm chế độ xem thử với dữ liệu mẫu để đào tạo và demo."
+      },
+      impact: { en: "", vi: "" },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "circle-k",
+      logo: "assets/logos/circlek.png",
+      company: "Circle K",
+      color: "#9b3324",
+      cover: "assets/work/circle-k/cover.jpg", hero: "assets/work/circle-k/hero.jpg",
+      gallery: ["assets/work/circle-k/c1.jpg", "assets/work/circle-k/c2.jpg", "assets/work/circle-k/c3.jpg", "assets/work/circle-k/c4.jpg"],
+      tags: ["Convenience Retail", "Promotion"],
+      title: { en: "Nationwide in-store promotions", vi: "Khuyến mãi tại điểm bán toàn quốc" },
+      summary: {
+        en: "100% on-time monthly promotions nationwide; +1.6% incremental sales via CK Club scheme optimization.",
+        vi: "100% chương trình khuyến mãi hằng tháng đúng hạn trên toàn quốc; tăng thêm 1,6% doanh số nhờ tối ưu cơ chế CK Club."
+      },
+      headline: {
+        en: "Every promotion, *on time*, in every store.",
+        vi: "Mọi chương trình khuyến mãi, *đúng hạn*, ở mọi cửa hàng."
+      },
+      intro: {
+        en: "As Display & Promotion Specialist, I coordinated nationwide in-store promotions and POSM across offline and e-commerce channels.",
+        vi: "Ở vị trí Display & Promotion Specialist, mình điều phối khuyến mãi tại điểm bán và POSM trên toàn quốc, cả kênh cửa hàng và thương mại điện tử."
+      },
+      facts: {
+        role: { en: "Display & Promotion Specialist", vi: "Display & Promotion Specialist" },
+        audience: { en: "Shoppers nationwide, CK Club members", vi: "Khách hàng toàn quốc, thành viên CK Club" },
+        tools: { en: "In-store POSM · CK Club app · E-commerce", vi: "POSM tại cửa hàng · App CK Club · Thương mại điện tử" },
+        year: { en: "2025", vi: "2025" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Cross-functional coordination of monthly promotions and POSM", vi: "Điều phối liên phòng ban cho khuyến mãi và POSM hằng tháng" },
+        { en: "Monitoring promotion schemes on the CK Club app", vi: "Theo dõi cơ chế khuyến mãi trên app CK Club" },
+        { en: "Streamlined coordination and reporting workflows", vi: "Tinh gọn quy trình phối hợp và báo cáo" }
+      ],
+      how: { en: "", vi: "" },
+      impact: {
+        en: "100% on-time execution of monthly promotion campaigns nationwide, and 1.6% incremental sales growth through CK Club scheme optimization.",
+        vi: "100% chương trình khuyến mãi hằng tháng triển khai đúng hạn trên toàn quốc, tăng thêm 1,6% doanh số nhờ tối ưu cơ chế khuyến mãi CK Club."
+      },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "getfit",
+      logo: "assets/logos/getfit.png",
+      company: "GetFit Gym & Yoga",
+      color: "#2c3d31",
+      cover: "assets/work/getfit/cover.jpg", hero: "assets/work/getfit/g1.jpg",
+      gallery: ["assets/work/getfit/g1.jpg", "assets/work/getfit/g2.jpg", "assets/work/getfit/g3.jpg", "assets/work/getfit/g4.jpg"],
+      tags: ["Service", "Integrated Campaign"],
+      title: { en: "Integrated growth campaigns", vi: "Chiến dịch tăng trưởng tích hợp" },
+      summary: {
+        en: "Conversion rate above 32% at ROAS above 2.0; marketing-driven revenue share raised to over 70%.",
+        vi: "Tỷ lệ chuyển đổi trên 32% với ROAS trên 2.0; nâng tỷ trọng doanh thu từ marketing lên trên 70%."
+      },
+      headline: {
+        en: "Making marketing the *engine of revenue.*",
+        vi: "Đưa marketing thành *động cơ doanh thu.*"
+      },
+      intro: {
+        en: "I owned end-to-end integrated campaigns online and offline, from communication strategy and media budget to agency and vendor management.",
+        vi: "Mình phụ trách trọn vẹn các chiến dịch tích hợp online và offline, từ chiến lược truyền thông, ngân sách media đến quản lý agency và nhà cung cấp."
+      },
+      facts: {
+        role: { en: "Marketing Specialist", vi: "Marketing Specialist" },
+        audience: { en: "Gym & yoga members in HCMC", vi: "Hội viên gym và yoga tại TP.HCM" },
+        tools: { en: "Paid social · Digital agency · On-ground", vi: "Quảng cáo mạng xã hội · Agency digital · Hoạt động tại chỗ" },
+        year: { en: "2025", vi: "2025" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Communication strategy and media budget aligned with growth goals", vi: "Chiến lược truyền thông và ngân sách media theo mục tiêu tăng trưởng" },
+        { en: "Digital media agency management and ad content optimization", vi: "Quản lý agency digital và tối ưu nội dung quảng cáo" },
+        { en: "One workflow from target setting to marketing, sales and operations", vi: "Một quy trình xuyên suốt từ đặt mục tiêu đến marketing, sales và vận hành" }
+      ],
+      how: { en: "", vi: "" },
+      impact: {
+        en: "Conversion rate above 32% while keeping ROAS above 2.0, and marketing-driven revenue contribution above 70%.",
+        vi: "Tỷ lệ chuyển đổi trên 32% trong khi giữ ROAS trên 2.0, tỷ trọng doanh thu đến từ marketing trên 70%."
+      },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "nai-linkedin",
+      logo: "assets/logos/nai.png",
+      company: "W Business Center · NAI Vietnam",
+      color: "#26364d",
+      cover: "assets/work/nai-linkedin/w2.jpg", hero: "assets/work/nai-linkedin/w3.jpg",
+      gallery: ["assets/work/nai-linkedin/w1.jpg", "assets/work/nai-linkedin/w2.jpg", "assets/work/nai-linkedin/w3.jpg"],
+      tags: ["B2B", "LinkedIn"],
+      title: { en: "LinkedIn as a lead-nurturing channel", vi: "LinkedIn thành kênh nuôi dưỡng khách hàng" },
+      summary: {
+        en: "Reach +154% and engagement +74%, supporting long-term B2B pipeline.",
+        vi: "Lượt tiếp cận tăng 154%, tương tác tăng 74%, hỗ trợ pipeline B2B dài hạn."
+      },
+      headline: {
+        en: "Turning LinkedIn into a *B2B pipeline.*",
+        vi: "Biến LinkedIn thành *pipeline B2B.*"
+      },
+      intro: {
+        en: "I developed digital content strategies, sales materials and events to drive awareness and leads for a business center and a commercial real estate advisory.",
+        vi: "Mình xây dựng chiến lược nội dung số, tài liệu bán hàng và sự kiện để tăng nhận biết và khách hàng tiềm năng cho một trung tâm dịch vụ văn phòng và một đơn vị tư vấn bất động sản thương mại."
+      },
+      facts: {
+        role: { en: "Marketing Executive", vi: "Marketing Executive" },
+        audience: { en: "B2B decision makers", vi: "Người ra quyết định trong doanh nghiệp" },
+        tools: { en: "LinkedIn · Sales decks · Events", vi: "LinkedIn · Tài liệu bán hàng · Sự kiện" },
+        year: { en: "2023 – 2025", vi: "2023 – 2025" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Content strategy for brand awareness and lead generation", vi: "Chiến lược nội dung cho nhận biết thương hiệu và tìm khách hàng" },
+        { en: "Clearer messaging and sales materials for the sales team", vi: "Thông điệp và tài liệu bán hàng rõ ràng hơn cho đội sales" },
+        { en: "Internal and client-facing events", vi: "Sự kiện nội bộ và sự kiện khách hàng" }
+      ],
+      how: { en: "", vi: "" },
+      impact: {
+        en: "LinkedIn reach +154% and engagement +74%, with sales teams better equipped with clearer messaging.",
+        vi: "Lượt tiếp cận LinkedIn tăng 154%, tương tác tăng 74%, đội sales có thông điệp và tài liệu rõ ràng hơn."
+      },
+      learned: { en: "", vi: "" }
+    },
+    {
+      id: "refico",
+      logo: "assets/logos/refico.png",
+      company: "Refico Group",
+      color: "#5e4c39",
+      cover: "assets/work/refico/r1.jpg", hero: "assets/work/refico/r1.jpg",
+      gallery: ["assets/work/refico/r1.jpg", "assets/work/refico/r2.jpg", "assets/work/refico/r3.jpg"],
+      tags: ["Real Estate", "Rebrand"],
+      title: { en: "Brand identity refresh", vi: "Làm mới nhận diện thương hiệu" },
+      summary: {
+        en: "Led the rebrand from concept to agency execution, plus resident, buyer and agent events.",
+        vi: "Dẫn dắt dự án làm mới thương hiệu từ ý tưởng đến triển khai cùng agency, cùng các sự kiện cho cư dân, người mua và môi giới."
+      },
+      headline: {
+        en: "A *fresh identity* for a real estate brand.",
+        vi: "Một *diện mạo mới* cho thương hiệu bất động sản."
+      },
+      intro: {
+        en: "I managed the website and fanpage, led the rebranding with external agencies and produced multimedia content for property sales and leasing.",
+        vi: "Mình quản lý website và fanpage, dẫn dắt dự án làm mới thương hiệu cùng agency và sản xuất nội dung đa phương tiện cho hoạt động bán và cho thuê."
+      },
+      facts: {
+        role: { en: "Marketing Executive", vi: "Marketing Executive" },
+        audience: { en: "Buyers, tenants, residents, agents", vi: "Người mua, người thuê, cư dân, môi giới" },
+        tools: { en: "Brand identity · Website · Photo, 3D, drone", vi: "Nhận diện thương hiệu · Website · Ảnh, 3D, flycam" },
+        year: { en: "2022 – 2023", vi: "2022 – 2023" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Brand identity refresh from concept to agency execution", vi: "Làm mới nhận diện từ ý tưởng đến triển khai cùng agency" },
+        { en: "Resident, buyer and agent events", vi: "Sự kiện cho cư dân, người mua và môi giới" },
+        { en: "Photography, 3D scans and drone footage for listings", vi: "Ảnh, quét 3D và quay flycam cho từng căn hộ" }
+      ],
+      how: { en: "", vi: "" },
+      impact: {
+        en: "Consistent brand application across touchpoints, and 100% of available apartments represented across owned and third-party channels.",
+        vi: "Thương hiệu được áp dụng nhất quán trên mọi điểm chạm, 100% căn hộ đang bán và cho thuê có mặt trên các kênh của công ty và bên thứ ba."
+      },
+      learned: { en: "", vi: "" }
+    }
+  ],
+
+  /* ---------- 4. DẢI THƯƠNG HIỆU ---------- */
+  brandsLabel: { en: "Brands I've worked with", vi: "Các thương hiệu mình đã đồng hành" },
+  // logo: đường dẫn ảnh logo (nền trong suốt). Để trống "" thì hiện tên bằng chữ.
+  brands: [
+    { name: "PNJ", logo: "assets/logos/pnj.png" },
+    { name: "Circle K Vietnam", logo: "assets/logos/circlek.png" },
+    { name: "GetFit Gym & Yoga", logo: "assets/logos/getfit.png" },
+    { name: "W Business Center", logo: "assets/logos/wbc.png" },
+    { name: "NAI Vietnam", logo: "assets/logos/nai.png" },
+    { name: "Refico Group", logo: "assets/logos/refico.png" },
+    { name: "Domino's Pizza", logo: "assets/logos/dominos.png" },
+    { name: "Comma Coffee", logo: "" }
+  ],
+
+  /* ---------- 5. WHAT I DO ---------- */
+  servicesTitle: { en: "What I do", vi: "Mình làm gì" },
+  services: [
+    { title: { en: "Campaigns & Activation", vi: "Campaign & Activation" },
+      text: { en: "Plan and run key brand and commercial campaigns, events and on-ground activations, from brief to post-event measurement.", vi: "Lên kế hoạch và triển khai chương trình thương hiệu, thương mại trọng điểm, sự kiện và activation, từ brief đến đo lường sau sự kiện." } },
+    { title: { en: "Retail & Trade Marketing", vi: "Retail & Trade Marketing" },
+      text: { en: "Bring campaigns into stores: promotions, POSM, displays and consistent messaging from ATL media to in-store touchpoints.", vi: "Đưa campaign vào cửa hàng: khuyến mãi, POSM, trưng bày và thông điệp nhất quán từ truyền thông ATL đến điểm chạm tại cửa hàng." } },
+    { title: { en: "Planning & Budgeting", vi: "Kế hoạch & Ngân sách" },
+      text: { en: "Build annual brand masterplans and allocate budgets by quarter, based on real sales and customer data.", vi: "Xây dựng masterplan thương hiệu theo năm và phân bổ ngân sách theo quý, dựa trên dữ liệu bán hàng và khách hàng thực tế." } },
+    { title: { en: "Research & Insight", vi: "Nghiên cứu & Insight" },
+      text: { en: "Read market, competitor and performance data, then turn it into clear recommendations for management.", vi: "Đọc dữ liệu thị trường, đối thủ và hiệu quả chương trình, rồi chuyển thành đề xuất rõ ràng cho cấp quản lý." } }
+  ],
+
+  /* ---------- 6. ABOUT ---------- */
+  aboutTitle: { en: "About me", vi: "Về mình" },
+  aboutPhotos: [],   // tối đa 3 ảnh đời thường, ví dụ ["assets/about/1.jpg"]
+  about: [
+    { en: "I started in marketing running a fanpage and paid ads for a small coffee shop serving a student neighborhood. Since then I have worked across eight brands and five industries, from pizza and gyms to real estate, convenience retail and fine jewelry.",
+      vi: "Mình bắt đầu làm marketing bằng việc quản lý fanpage và chạy quảng cáo cho một quán cà phê nhỏ ở khu vực sinh viên. Từ đó đến nay, mình đã đi qua tám thương hiệu và năm ngành hàng, từ pizza, phòng gym đến bất động sản, bán lẻ tiện lợi và trang sức cao cấp." },
+    { en: "What ties it together is one question: does this activity actually move the business? I like working where brand meets sales, aligning brand teams, store operations and partners so a campaign looks consistent and also delivers measurable results.",
+      vi: "Điều xuyên suốt là một câu hỏi: hoạt động này có thực sự giúp kinh doanh tốt hơn không? Mình thích làm việc ở điểm giao giữa thương hiệu và bán hàng, kết nối đội brand, vận hành cửa hàng và đối tác để chương trình vừa nhất quán, vừa mang lại kết quả đo lường được." },
+    { en: "I am proactive, self-disciplined and always willing to learn. When I find a repetitive problem, I try to build a tool for it.",
+      vi: "Mình chủ động, kỷ luật và luôn sẵn sàng học hỏi. Khi gặp một vấn đề lặp đi lặp lại, mình thử xây công cụ để giải quyết nó." }
+  ],
+
+  /* ---------- 7. KINH NGHIỆM ---------- */
+  experienceTitle: { en: "Experience", vi: "Kinh nghiệm" },
+  experience: [
+    { company: "PNJ (Phu Nhuan Jewelry)", role: "Brand Marketing Specialist", date: { en: "03/2026 – Present", vi: "03/2026 – Hiện tại" },
+      text: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." } },
+    { company: "Circle K Vietnam", role: "Display & Promotion Specialist", date: { en: "06/2025 – 12/2025", vi: "06/2025 – 12/2025" },
+      text: { en: "Nationwide in-store promotions, POSM and CK Club promotion schemes.", vi: "Khuyến mãi tại điểm bán, POSM và cơ chế khuyến mãi CK Club trên toàn quốc." } },
+    { company: "GetFit Gym & Yoga", role: "Marketing Specialist", date: { en: "02/2025 – 06/2025", vi: "02/2025 – 06/2025" },
+      text: { en: "End-to-end integrated campaigns, media budgets and agency management.", vi: "Chiến dịch tích hợp end-to-end, ngân sách media và quản lý agency." } },
+    { company: "W Business Center & NAI Vietnam", role: "Marketing Executive", date: { en: "05/2023 – 02/2025", vi: "05/2023 – 02/2025" },
+      text: { en: "B2B content, LinkedIn, sales materials, market research and events.", vi: "Nội dung B2B, LinkedIn, tài liệu bán hàng, nghiên cứu thị trường và sự kiện." } },
+    { company: "Refico Group", role: "Marketing Executive", date: { en: "08/2022 – 05/2023", vi: "08/2022 – 05/2023" },
+      text: { en: "Website, fanpage, rebranding, on-ground events and property multimedia.", vi: "Website, fanpage, tái định vị thương hiệu, sự kiện và nội dung đa phương tiện." } },
+    { company: "VFBS – Domino's Pizza", role: "Marketing Intern", date: { en: "12/2021 – 04/2022", vi: "12/2021 – 04/2022" },
+      text: { en: "Creative briefs, social content and campaign performance tracking.", vi: "Creative brief, nội dung mạng xã hội và theo dõi hiệu quả chiến dịch." } },
+    { company: "Comma Coffee", role: "Marketing Executive (part-time)", date: { en: "05/2020 – 02/2021", vi: "05/2020 – 02/2021" },
+      text: { en: "Fanpage and paid social ads with ROAS around 3.0 to 4.0.", vi: "Quản lý fanpage và quảng cáo trả phí với ROAS khoảng 3.0 đến 4.0." } }
+  ],
+  education: [
+    { label: { en: "Education", vi: "Học vấn" }, title: { en: "Bachelor of Business Administration, Marketing", vi: "Cử nhân Quản trị Kinh doanh, chuyên ngành Marketing" }, text: { en: "Ton Duc Thang University", vi: "Đại học Tôn Đức Thắng" } },
+    { label: { en: "Certification", vi: "Chứng chỉ" }, title: { en: "SMEI Certified Professional Marketer (SCPM™)", vi: "SMEI Certified Professional Marketer (SCPM™)" }, text: { en: "Sales & Marketing Executives International", vi: "Sales & Marketing Executives International" } },
+    { label: { en: "Languages", vi: "Ngoại ngữ" }, title: { en: "English: Advanced (IELTS 6.0)", vi: "Tiếng Anh: Nâng cao (IELTS 6.0)" }, text: { en: "French: Basic", vi: "Tiếng Pháp: Cơ bản" } }
+  ],
+
+  /* ---------- 8. LIÊN HỆ ---------- */
+  contact: {
+    eyebrow: { en: "Open to new opportunities", vi: "Sẵn sàng cho cơ hội mới" },
+    title: { en: "Let's build something *worth remembering.*", vi: "Cùng tạo nên điều *đáng nhớ.*" }
+  }
+};
