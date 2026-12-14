@@ -91,7 +91,8 @@ window.SITE = {
       logo: "assets/logos/pnj.png",
       company: "PNJ",
       color: "#2a2620",
-      cover: "", hero: "", gallery: [],
+      cover: "assets/work/promotion-handbook/cover.jpg", hero: "assets/work/promotion-handbook/hero.jpg",
+      gallery: ["assets/work/promotion-handbook/s1.jpg", "assets/work/promotion-handbook/s2.jpg", "assets/work/promotion-handbook/s3.jpg", "assets/work/promotion-handbook/s4.jpg", "assets/work/promotion-handbook/arch.jpg"],
       tags: ["Jewelry Retail", "Internal Tool"],
       title: { en: "Promotion Handbook web app", vi: "Webapp Sổ tay CTKM" },
       summary: {
@@ -152,7 +153,8 @@ window.SITE = {
       logo: "assets/logos/pnj.png",
       company: "PNJ",
       color: "#6B3A1F",
-      cover: "", hero: "", gallery: [],
+      cover: "assets/work/transfer-tracker/cover.jpg", hero: "assets/work/transfer-tracker/hero.jpg",
+      gallery: ["assets/work/transfer-tracker/s1.jpg", "assets/work/transfer-tracker/s2.jpg", "assets/work/transfer-tracker/s3.jpg", "assets/work/transfer-tracker/s4.jpg", "assets/work/transfer-tracker/arch.jpg"],
       tags: ["Jewelry Retail", "Internal Tool"],
       title: { en: "Order Transfer Tracker", vi: "Ứng dụng Theo dõi Đơn chuyển" },
       summary: {
