@@ -252,12 +252,54 @@ window.SITE = {
       learned: { en: "", vi: "" }
     },
     {
+      id: "pnj-unitour",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#8a5a2b",
+      cover: "assets/work/pnj-unitour/cover.jpg", hero: "assets/work/pnj-unitour/hero.jpg",
+      gallery: ["assets/work/pnj-unitour/u1.jpg", "assets/work/pnj-unitour/u2.jpg", "assets/work/pnj-unitour/u3.jpg", "assets/work/pnj-unitour/u4.jpg", "assets/work/pnj-unitour/u5.jpg", "assets/work/pnj-unitour/u6.jpg", "assets/work/pnj-unitour/u7.jpg", "assets/work/pnj-unitour/u8.jpg", "assets/work/pnj-unitour/u9.jpg"],
+      tags: ["Jewelry Retail", "Campus Activation"],
+      title: { en: "UNI Tour: campus activations and job fairs", vi: "UNI Tour: activation và jobfair tại các trường" },
+      summary: {
+        en: "A 10-event series at 9 universities and schools, bringing PNJ to students and graduates from April to June 2026.",
+        vi: "Chuỗi 10 sự kiện tại 9 trường đại học và trường học, đưa PNJ đến sinh viên và học sinh tốt nghiệp từ tháng 4 đến tháng 6/2026."
+      },
+      headline: {
+        en: "Meeting the next generation of jewelry lovers *on campus.*",
+        vi: "Gặp thế hệ khách hàng trang sức kế tiếp *ngay tại trường.*"
+      },
+      intro: {
+        en: "I planned and led UNI Tour, a series of activations and job fairs across Ho Chi Minh City campuses, to build PNJ's brand with young customers, collect new member sign-ups and lead people to nearby stores.",
+        vi: "Tôi lên kế hoạch và dẫn dắt UNI Tour, chuỗi activation và jobfair tại các trường ở TP.HCM, nhằm xây dựng thương hiệu PNJ với khách hàng trẻ, thu đăng ký thành viên mới và dẫn khách về cửa hàng gần trường."
+      },
+      facts: {
+        role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" },
+        audience: { en: "University students, graduates, parents and school staff", vi: "Sinh viên, học sinh tốt nghiệp, phụ huynh và cán bộ nhà trường" },
+        tools: { en: "Booths & mobility stands · QR sign-up · Minigames · Lucky draw", vi: "Gian hàng và xe lưu động · Đăng ký qua QR · Minigame · Bốc thăm" },
+        year: { en: "04/2026 – 06/2026", vi: "04/2026 – 06/2026" }
+      },
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [
+        { en: "Chose events and formats for each audience: job fairs, a graduation ceremony, a startup launch and a school concert sponsorship", vi: "Chọn sự kiện và hình thức phù hợp từng nhóm khách: jobfair, lễ tốt nghiệp, lễ phát động startup và tài trợ concert của trường" },
+        { en: "Designed booths and a mobile stand with a clear journey: consult, scan a QR code to join, play a minigame or lucky draw, then get a voucher", vi: "Thiết kế gian hàng và xe lưu động với hành trình rõ ràng: tư vấn, quét QR đăng ký, chơi minigame hoặc bốc thăm, rồi nhận voucher" },
+        { en: "Prepared a post-event report for each stop, with lessons on booth position and staffing for the next ones", vi: "Lập báo cáo sau sự kiện cho từng điểm, rút ra bài học về vị trí gian hàng và nhân sự cho các điểm sau" },
+        { en: "Passed new sign-ups to the nearest PNJ store to follow up", vi: "Chuyển danh sách đăng ký mới cho cửa hàng PNJ gần trường chăm sóc" }
+      ],
+      how: { en: "", vi: "" },
+      impact: { en: "", vi: "" },
+      learned: {
+        en: "Booths near the gate or the stage draw the biggest crowds, and consulting first, scanning the QR code second turns more visitors into customers.",
+        vi: "Gian hàng gần cổng hoặc sân khấu thu hút đông nhất, và tư vấn trước, quét QR sau giúp nhiều khách hơn trở thành khách hàng."
+      }
+    },
+    {
       id: "circle-k",
       logo: "assets/logos/circlek.png",
       company: "Circle K",
       color: "#9b3324",
       cover: "assets/work/circle-k/cover.jpg", hero: "assets/work/circle-k/hero.jpg",
-      gallery: ["assets/work/circle-k/c1.jpg", "assets/work/circle-k/c2.jpg", "assets/work/circle-k/c3.jpg", "assets/work/circle-k/c4.jpg"],
+      gallery: ["assets/work/circle-k/c4.jpg", "assets/work/circle-k/c3.jpg", "assets/work/circle-k/c2.jpg"],
       tags: ["Convenience Retail", "Promotion"],
       title: { en: "Nationwide in-store promotions", vi: "Khuyến mãi tại điểm bán toàn quốc" },
       summary: {
@@ -276,7 +318,7 @@ window.SITE = {
         role: { en: "Display & Promotion Specialist", vi: "Display & Promotion Specialist" },
         audience: { en: "Shoppers nationwide, CK Club members", vi: "Khách hàng toàn quốc, thành viên CK Club" },
         tools: { en: "In-store POSM · CK Club app · E-commerce", vi: "POSM tại cửa hàng · App CK Club · Thương mại điện tử" },
-        year: { en: "2025", vi: "2025" }
+        year: { en: "06/2025 – 12/2025", vi: "06/2025 – 12/2025" }
       },
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
@@ -317,7 +359,7 @@ window.SITE = {
         role: { en: "Marketing Specialist", vi: "Marketing Specialist" },
         audience: { en: "Gym & yoga members in HCMC", vi: "Hội viên gym và yoga tại TP.HCM" },
         tools: { en: "Paid social · Digital agency · On-ground", vi: "Quảng cáo mạng xã hội · Agency digital · Hoạt động tại chỗ" },
-        year: { en: "2025", vi: "2025" }
+        year: { en: "02/2025 – 06/2025", vi: "02/2025 – 06/2025" }
       },
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
@@ -507,7 +549,7 @@ window.SITE = {
         intro: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." },
         groups: [
           { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker"] },
-          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall"] }
+          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour"] }
         ] },
       { company: "W Business Center & NAI Vietnam", logos: [{ src: "assets/logos/wbc.png", h: 40 }, { src: "assets/logos/nai.png", h: 28 }],
         role: { en: "Marketing Executive", vi: "Marketing Executive" }, date: { en: "05/2023 – 02/2025", vi: "05/2023 – 02/2025" },
