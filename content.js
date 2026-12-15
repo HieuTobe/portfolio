@@ -387,7 +387,7 @@ window.SITE = {
             ["HUIT Startup Launch", "05", "142", "7", "–"],
             ["TDTU Job Fair", "05", "700", "4", "0.6%"],
             ["Greenwich Career Spotlight", "05", "~200", "9", "4.5%"],
-            ["UFM Job Fair", "23/05", "500", "7", "1.4%"],
+            ["UFM Job Fair", "05", "500", "7", "1.4%"],
             ["HOTEC Graduation", "05", "200", "7", "3.5%"],
             ["Victoria School Graduation", "06", "60", "2", "3.3%"]
           ],
