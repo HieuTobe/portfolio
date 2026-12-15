@@ -502,3 +502,10 @@ body{background:radial-gradient(60% 50% at 8% 0%,rgba(222,160,90,.35),transparen
 
 .about__body p{max-width:68ch}
 .about__body .lead{max-width:none}
+
+/* Justified text for multi-line paragraphs */
+.about__body p:not(.lead),.hero__sub,.card p,.pcard__sum,.cblock__intro,.service p,.xp li p,.chapter .body p,.chapter .body li,.kq blockquote,.kq__orig p,.gallery__txt,.sections__txt,.case-hero p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.about__body .lead,.impact{text-align:left}
+@media(max-width:480px){
+  .about__body p:not(.lead),.hero__sub,.card p,.pcard__sum,.cblock__intro,.service p,.xp li p,.chapter .body p,.chapter .body li,.kq blockquote,.kq__orig p,.gallery__txt,.sections__txt,.case-hero p{text-align:left;hyphens:none;-webkit-hyphens:none}
+}
