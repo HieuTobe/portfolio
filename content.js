@@ -54,6 +54,9 @@ window.SITE = {
     tools: { en: "Tools / Channels", vi: "Công cụ / Kênh" },
     year: { en: "Timeline", vi: "Thời gian" },
     problem: { en: "The problem", vi: "Vấn đề" },
+    overview: { en: "Overview", vi: "Tổng quan" },
+    results: { en: "Results", vi: "Kết quả" },
+    lessons: { en: "Lessons learned", vi: "Bài học rút ra" },
     solution: { en: "The solution", vi: "Giải pháp" },
     how: { en: "How I did it", vi: "Cách tôi làm" },
     impact: { en: "Impact", vi: "Tác động" },
@@ -338,20 +341,82 @@ window.SITE = {
         tools: { en: "Booths & mobility stands · QR sign-up · Minigames · Lucky draw", vi: "Gian hàng và xe lưu động · Đăng ký qua QR · Minigame · Bốc thăm" },
         year: { en: "04/2026 – 06/2026", vi: "04/2026 – 06/2026" }
       },
+      fields: [
+        { label: { en: "Objective", vi: "Mục tiêu" }, text: { en: "Build the PNJ brand among students and young graduates, collect new member sign-ups, and direct visitors to the nearest PNJ store.", vi: "Xây dựng thương hiệu PNJ với sinh viên và học sinh tốt nghiệp, thu đăng ký thành viên mới và dẫn khách về cửa hàng PNJ gần trường." } },
+        { label: { en: "Scope", vi: "Phạm vi" }, items: [
+          { en: "10 events at 9 universities and schools", vi: "10 sự kiện tại 9 trường đại học và trường học" },
+          { en: "Ho Chi Minh City, April to June 2026", vi: "TP.HCM, từ tháng 4 đến tháng 6/2026" }
+        ] },
+        { label: { en: "Event formats", vi: "Hình thức sự kiện" }, items: [
+          { en: "Job fairs and campus activations", vi: "Jobfair và activation tại trường" },
+          { en: "Graduation ceremonies", vi: "Lễ tốt nghiệp" },
+          { en: "Startup launch event", vi: "Lễ phát động startup" },
+          { en: "School concert sponsorship", vi: "Tài trợ concert của trường" }
+        ] },
+        { label: { en: "Booth journey", vi: "Hành trình tại gian hàng" }, items: [
+          { en: "Consult the visitor", vi: "Tư vấn khách" },
+          { en: "Scan a QR code to join as a member", vi: "Quét QR đăng ký thành viên" },
+          { en: "Play a minigame or lucky draw", vi: "Chơi minigame hoặc bốc thăm" },
+          { en: "Receive a voucher for the nearest store", vi: "Nhận voucher dùng tại cửa hàng gần trường" }
+        ] },
+        { label: { en: "My role", vi: "Vai trò của tôi" }, items: [
+          { en: "Planned the series and chose a format for each audience", vi: "Lên kế hoạch chuỗi sự kiện, chọn hình thức phù hợp từng nhóm khách" },
+          { en: "Designed the booths and the mobile stand", vi: "Thiết kế gian hàng và xe lưu động" },
+          { en: "Wrote a post-event report for every stop", vi: "Lập báo cáo sau sự kiện cho từng điểm" }
+        ] },
+        { label: { en: "Follow-up", vi: "Chăm sóc sau sự kiện" }, items: [
+          { en: "Sign-ups passed to the nearest store within 7 days", vi: "Chuyển danh sách đăng ký cho cửa hàng gần trường trong 7 ngày" },
+          { en: "Voucher redemption tracked over 45 days", vi: "Theo dõi lượt dùng voucher trong 45 ngày" }
+        ] }
+      ],
+      kpis: [
+        { v: "10", l: { en: "events at 9 schools", vi: "sự kiện tại 9 trường" } },
+        { v: "~3,400", l: { en: "member sign-ups collected", vi: "lượt đăng ký thành viên" } },
+        { v: "175%", l: { en: "of lead KPI at UEH (700 vs ~400)", vi: "KPI lead tại UEH (700 so với ~400)" } },
+        { v: "0.6–7%", l: { en: "lead-to-bill conversion across events", vi: "tỷ lệ lead thành bill giữa các sự kiện" } }
+      ],
+      tables: [
+        {
+          title: { en: "Results by event", vi: "Kết quả từng sự kiện" },
+          cols: [{ en: "Event", vi: "Sự kiện" }, { en: "Month", vi: "Tháng" }, { en: "Leads", vi: "Lead" }, { en: "Bills", vi: "Bill" }, { en: "Lead to bill", vi: "Lead thành bill" }],
+          rows: [
+            ["Hoa Sen Concert", "04", "300", "–", "–"],
+            ["UEH Job Fair", "04", "700", "–", "–"],
+            ["HOTEC Reading Culture Week", "04", "100", "7", "7%"],
+            ["IU Job Fair", "05", "475", "7", "1.5%"],
+            ["HUIT Startup Launch", "05", "142", "7", "–"],
+            ["TDTU Job Fair", "05", "700", "4", "0.6%"],
+            ["Greenwich Career Spotlight", "05", "~200", "9", "4.5%"],
+            ["UFM Job Fair", "05", "500", "7", "1.4%"],
+            ["HOTEC Graduation", "05", "200", "7", "3.5%"],
+            ["Victoria School Graduation", "06", "60", "2", "3.3%"]
+          ],
+          note: { en: "Leads are QR sign-ups; HOTEC 04 counts visitors interested in the membership program; HUIT counts scans from 3 QR codes, which may overlap.", vi: "Lead là lượt đăng ký qua QR; HOTEC tháng 4 tính khách quan tâm chương trình thành viên; HUIT tính tổng lượt quét 3 mã QR, có thể trùng." }
+        },
+        {
+          title: { en: "KPI achievement", vi: "Mức hoàn thành KPI" },
+          cols: [{ en: "Event", vi: "Sự kiện" }, { en: "Traffic", vi: "Traffic" }, { en: "Leads", vi: "Lead" }, { en: "Bills", vi: "Bill" }, { en: "New customers", vi: "Khách mới" }],
+          rows: [
+            ["UEH", "67%", "175%", "–", "–"],
+            ["IU", "50%", "59%", "23%", "29–33%"],
+            ["Greenwich", "–", "25%", "30%", "24%"],
+            ["UFM", "67%", "62.5%", "23%", "29%"]
+          ],
+          note: { en: "Share of the planned KPI reached on the event day. Events without a set KPI are not listed.", vi: "Tỷ lệ đạt so với KPI kế hoạch trong ngày sự kiện. Sự kiện chưa đặt KPI không được liệt kê." }
+        }
+      ],
+      lessons: [
+        { b: { en: "More leads do not always mean more bills", vi: "Nhiều lead chưa chắc ra nhiều bill" }, en: "TDTU collected 700 leads but only 4 buyers (0.6%), while HOTEC reached 7% from 100 interested visitors.", vi: "TDTU thu 700 lead nhưng chỉ có 4 khách mua (0,6%), trong khi HOTEC đạt 7% trên 100 khách quan tâm." },
+        { b: { en: "Consult first, scan second", vi: "Tư vấn trước, quét QR sau" }, en: "Talking to visitors before inviting a scan filters warmer leads and converts better.", vi: "Tư vấn trước rồi mới mời quét QR giúp lọc lead nóng và chuyển đổi tốt hơn." },
+        { b: { en: "Position and staffing decide the crowd", vi: "Vị trí và nhân sự quyết định lượng khách" }, en: "Booths near the gate or the stage draw the biggest crowds; a dedicated person for QR scanning keeps consulting smooth.", vi: "Gian hàng gần cổng hoặc sân khấu thu hút đông nhất; có người chuyên quét QR giúp phần tư vấn không bị nghẽn." },
+        { b: { en: "Reset the KPI to real levels", vi: "Đặt lại KPI theo mức thực tế" }, en: "Realistic targets are 200 to 500 leads and 7 to 9 bills per event, with the event-day KPI kept separate from the 45-day voucher KPI.", vi: "Mức thực tế là 200 đến 500 lead và 7 đến 9 bill mỗi sự kiện, tách KPI ngày sự kiện khỏi KPI dùng voucher trong 45 ngày." }
+      ],
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
-      points: [
-        { en: "Chose events and formats for each audience: job fairs, a graduation ceremony, a startup launch and a school concert sponsorship", vi: "Chọn sự kiện và hình thức phù hợp từng nhóm khách: jobfair, lễ tốt nghiệp, lễ phát động startup và tài trợ concert của trường" },
-        { en: "Designed booths and a mobile stand with a clear journey: consult, scan a QR code to join, play a minigame or lucky draw, then get a voucher", vi: "Thiết kế gian hàng và xe lưu động với hành trình rõ ràng: tư vấn, quét QR đăng ký, chơi minigame hoặc bốc thăm, rồi nhận voucher" },
-        { en: "Prepared a post-event report for each stop, with lessons on booth position and staffing for the next ones", vi: "Lập báo cáo sau sự kiện cho từng điểm, rút ra bài học về vị trí gian hàng và nhân sự cho các điểm sau" },
-        { en: "Passed new sign-ups to the nearest PNJ store to follow up", vi: "Chuyển danh sách đăng ký mới cho cửa hàng PNJ gần trường chăm sóc" }
-      ],
+      points: [],
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
-      learned: {
-        en: "Booths near the gate or the stage draw the biggest crowds, and consulting first and asking for the QR scan second converts more visitors into customers.",
-        vi: "Gian hàng gần cổng hoặc sân khấu thu hút đông nhất, và tư vấn trước, quét QR sau giúp nhiều khách hơn trở thành khách hàng."
-      }
+      learned: { en: "", vi: "" },
     },
     {
       id: "circle-k",

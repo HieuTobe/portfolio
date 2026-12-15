@@ -194,6 +194,9 @@
       if (!body) return '';
       return '<section class="chapter"><h2>' + esc(t(label)) + '</h2><div class="body">' + body + '</div></section>';
     }
+    function tbl(x) { return '<div class="dt"><h3>' + esc(t(x.title)) + '</h3><div class="dt__w"><table><thead><tr>' + x.cols.map(function (c) { return '<th>' + esc(t(c)) + '</th>'; }).join('') + '</tr></thead><tbody>' + x.rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' + (x.note ? '<p class="dt__note">' + esc(t(x.note)) + '</p>' : '') + '</div>'; }
+    function fgrid(a) { return a && a.length ? '<div class="fgrid">' + a.map(function (x) { return '<div class="fcard"><h3>' + esc(t(x.label)) + '</h3>' + (x.items ? '<ul>' + x.items.map(function (i) { return '<li>' + esc(t(i)) + '</li>'; }).join('') + '</ul>' : '<p>' + esc(t(x.text)) + '</p>') + '</div>'; }).join('') + '</div>' : ''; }
+    function ktiles(a) { return a && a.length ? '<div class="ktiles">' + a.map(function (k) { return '<div><strong>' + esc(k.v) + '</strong><span>' + esc(t(k.l)) + '</span></div>'; }).join('') + '</div>' : ''; }
     set('case', [
       '<section class="case-hero"><a class="back" href="./#work">' + esc(t(S.ui.allWork)) + '</a>',
       '<p class="eyebrow">' + esc(w.company) + ' · ' + esc(w.tags.join(' · ')) + '</p>',
@@ -202,6 +205,9 @@
       [['role', S.ui.role], ['audience', S.ui.audience], ['tools', S.ui.tools], ['year', S.ui.year]].filter(function (k) { return has(f[k[0]]); }).map(function (k) {
         return '<div><dt>' + esc(t(k[1])) + '</dt><dd>' + esc(t(f[k[0]])) + '</dd></div>'; }).join('') + '</dl>',
       '<div class="shot">' + img(w.hero, t(w.title), w.color, w.company, w.logo) + '</div>',
+      w.fields ? chapter(S.ui.overview, fgrid(w.fields)) : '',
+      w.kpis ? chapter(S.ui.results, ktiles(w.kpis) + (w.tables || []).map(tbl).join('')) : '',
+      w.lessons ? chapter(S.ui.lessons, list(w.lessons, 'ul')) : '',
       chapter(S.ui.problem, has(w.problem) ? '<p>' + esc(t(w.problem)) + '</p>' : ''),
       chapter(S.ui.solution, (has(w.solution) ? '<p>' + esc(t(w.solution)) + '</p>' : '') + list(w.points, 'ul')),
       chapter(S.ui.how, (has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : '') + list(w.steps, 'ol')),
