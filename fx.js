@@ -63,6 +63,17 @@
   }
   window.__fx = init; init();
 
+  /* phím tắt 1-5 */
+  document.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test((e.target.tagName || ''))) return;
+    if (document.querySelector('.lb.open')) return;
+    var ids = ['work', 'about', 'experience', 'kind', 'contact'], i = '12345'.indexOf(e.key);
+    if (i < 0) return;
+    var el = document.getElementById(ids[i]);
+    if (el) { window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 12), behavior: RM ? 'auto' : 'smooth' }); }
+    else if (document.body.getAttribute('data-page') === 'case') location.href = './#' + ids[i];
+  });
+
   /* nghiêng 3D nhẹ + con trỏ */
   if (FINE && !RM) {
     var cur = document.createElement('div'); cur.className = 'cursor'; document.body.appendChild(cur);

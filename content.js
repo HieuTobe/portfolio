@@ -32,6 +32,13 @@ window.SITE = {
 
   /* ---------- NHÃN DÙNG CHUNG (menu, nút) ---------- */
   ui: {
+    connect: { en: "Connect", vi: "Kết nối" },
+    explore: { en: "Explore", vi: "Khám phá" },
+    localCity: { en: "Ho Chi Minh City", vi: "TP. Hồ Chí Minh" },
+    jumpHint: { en: "Press 1–5 to jump", vi: "Nhấn 1–5 để chuyển mục" },
+    greetMorning: { en: "Good morning", vi: "Chào buổi sáng" },
+    greetAfternoon: { en: "Good afternoon", vi: "Chào buổi chiều" },
+    greetEvening: { en: "Good evening", vi: "Chào buổi tối" },
     work: { en: "Work", vi: "Dự án" },
     about: { en: "About", vi: "Giới thiệu" },
     experience: { en: "Experience", vi: "Kinh nghiệm" },
@@ -68,13 +75,20 @@ window.SITE = {
     },
     sub: {
       en: "4+ years planning campaigns, activations and promotions across jewelry, convenience retail, real estate, B2B, F&B and services.",
-      vi: "Hơn 4 năm lên kế hoạch và triển khai campaign, activation và khuyến mãi trong các ngành Trang sức, Bán lẻ tiện lợi, Bất động sản, B2B, F&B và Dịch vụ."
+      vi: "Hơn 4 năm lên kế hoạch và triển khai campaign, activation và khuyến mãi trong các ngành trang sức, bán lẻ tiện lợi, bất động sản, B2B, F&B và dịch vụ."
     },
     ctaPrimary: { en: "Let's talk", vi: "Trò chuyện cùng tôi" },
     ctaSecondary: { en: "See my work ↓", vi: "Xem dự án ↓" }
   },
 
   /* ---------- 2. DẢI SỐ LIỆU ---------- */
+  quick: [
+    { id: "work", n: { en: "Work", vi: "Dự án" }, text: { en: "Campaigns, activations and internal tools I have built.", vi: "Các chương trình, activation và công cụ nội bộ tôi đã xây dựng." }, cta: { en: "Browse work", vi: "Xem dự án" } },
+    { id: "about", n: { en: "About", vi: "Giới thiệu" }, text: { en: "The person behind the plans, and the runner outside work.", vi: "Người đứng sau các kế hoạch, và cả người chạy bộ ngoài giờ làm." }, cta: { en: "Read my story", vi: "Đọc câu chuyện" } },
+    { id: "experience", n: { en: "Experience", vi: "Kinh nghiệm" }, text: { en: "Eight brands across five industries, one question: does it move the business?", vi: "Tám thương hiệu, năm ngành hàng, một câu hỏi: việc này có thực sự giúp kinh doanh?" }, cta: { en: "See the timeline", vi: "Xem hành trình" } },
+    { id: "kind", n: { en: "Kind words", vi: "Lời nhận xét" }, text: { en: "What mentors and managers say about working with me.", vi: "Mentor và quản lý nói gì khi làm việc cùng tôi." }, cta: { en: "Read recommendations", vi: "Đọc nhận xét" } }
+  ],
+
   stats: [
     { value: "4+", label: { en: "years in marketing", vi: "năm làm marketing" } },
     { value: "8", label: { en: "brands", vi: "thương hiệu" } },

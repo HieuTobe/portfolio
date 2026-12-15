@@ -40,6 +40,7 @@
       '<a class="btn btn--small" href="' + root + esc(S.cv) + '" target="_blank" rel="noopener">' + esc(t(S.ui.downloadCv)) + '</a>',
       '</div>'
     ].join(''));
+    renderSide();
     $('langToggle').onclick = function () { setLang(lang === 'vi' ? 'en' : 'vi'); };
     var navEl = $('nav'), burger = $('burger');
     if (isHome) document.addEventListener('click', function (e) {
@@ -104,15 +105,42 @@
     return blocks + past;
   }
 
+  /* ---------- Thanh bên (desktop) ---------- */
+  var ICONS = {
+    work: '<path d="M3 7h18v12H3zM9 7V5h6v2"/>', about: '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/>',
+    experience: '<path d="M4 6h16M4 12h16M4 18h10"/>', kind: '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/>',
+    contact: '<path d="M4 6h16v12H4zM4 7l8 6 8-6"/>', link: '<path d="M8 16L16 8M9 8h7v7"/>'
+  };
+  function ic(k) { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[k] + '</svg>'; }
+  function hcmcTime() { try { return new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date()); } catch (e) { return ''; } }
+  function renderSide() {
+    var el = $('side');
+    if (!el) { el = document.createElement('aside'); el.id = 'side'; el.className = 'side'; document.body.insertBefore(el, document.body.firstChild); }
+    var items = [['work', S.ui.work], ['about', S.ui.about], ['experience', S.ui.experience], ['kind', S.kindTitle], ['contact', S.ui.contact]];
+    el.innerHTML = '<a class="side__brand" href="' + (isHome ? '#top' : root + './') + '"><span class="side__mark">H</span><span><strong>' + esc(S.name) + '</strong><small>' + esc(t(S.hero.eyebrow).split(' · ')[0]) + '</small></span></a>' +
+      '<nav class="side__nav" aria-label="' + esc(t(S.ui.explore)) + '"><p class="side__g">' + esc(t(S.ui.explore)) + '</p>' +
+      items.map(function (it, i) { return '<a href="' + home + '#' + it[0] + '" data-id="' + it[0] + '">' + ic(it[0]) + '<span>' + esc(t(it[1])) + '</span><kbd>' + (i + 1) + '</kbd></a>'; }).join('') +
+      '<p class="side__g">' + esc(t(S.ui.connect)) + '</p>' +
+      S.socials.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener"><span class="side__dot"></span><span>' + esc(s.label) + '</span><kbd>↗</kbd></a>'; }).join('') +
+      '<a href="' + root + esc(S.cv) + '" target="_blank" rel="noopener"><span class="side__dot"></span><span>' + esc(t(S.ui.downloadCv)) + '</span><kbd>↗</kbd></a></nav>' +
+      '<div class="side__foot"><p class="side__time"><i></i>' + esc(t(S.ui.localCity)) + ' · <b data-clock>' + hcmcTime() + '</b></p>' +
+      '<button class="side__lang" id="sideLang" aria-label="Switch language"><span class="' + (lang === 'en' ? 'on' : '') + '">EN</span><span class="' + (lang === 'vi' ? 'on' : '') + '">VI</span></button>' +
+      '<p class="side__hint">' + esc(t(S.ui.jumpHint)) + '</p></div>';
+    $('sideLang').onclick = function () { setLang(lang === 'vi' ? 'en' : 'vi'); };
+  }
+  setInterval(function () { document.querySelectorAll('[data-clock]').forEach(function (e) { e.textContent = hcmcTime(); }); }, 30000);
+
   /* ---------- Trang chủ ---------- */
   function renderHome() {
     var h = S.hero;
-    set('hero', '<div class="hero__text"><p class="eyebrow">' + esc(t(h.eyebrow)) + '</p>' +
+    var hr = new Date().getHours(), greet = hr < 12 ? S.ui.greetMorning : (hr < 18 ? S.ui.greetAfternoon : S.ui.greetEvening);
+    set('hero', '<div class="hero__text"><p class="hero__chip"><i></i>' + esc(t(S.ui.localCity)) + ' · <b data-clock>' + hcmcTime() + '</b></p><p class="hero__greet">' + esc(t(greet)) + '</p><p class="eyebrow">' + esc(t(h.eyebrow)) + '</p>' +
       '<h1 class="hero__title">' + rich(h.title) + '</h1>' +
       '<p class="hero__sub">' + esc(t(h.sub)) + '</p>' +
       '<div class="hero__cta"><a class="btn" href="#contact">' + esc(t(h.ctaPrimary)) + '</a>' +
       '<a class="btn btn--ghost" href="#work">' + esc(t(h.ctaSecondary)) + '</a></div></div>' +
       '<figure class="hero__photo">' + img(S.portrait, S.name, '#d8d2c6', S.name) + '</figure>');
+    set('quick', (S.quick || []).map(function (q, i) { return '<a class="qcard" href="#' + q.id + '"><span class="qcard__n">0' + (i + 1) + '</span><strong>' + esc(t(q.n)) + '</strong><p>' + esc(t(q.text)) + '</p><span class="qcard__cta">' + esc(t(q.cta)) + ' →</span></a>'; }).join(''));
     set('stats', S.stats.map(function (s) {
       return '<div><strong>' + esc(s.value) + '</strong><span>' + esc(t(s.label)) + '</span></div>';
     }).join(''));
@@ -199,7 +227,7 @@
 
   var io = null;
   function reveal() {
-    var els = document.querySelectorAll('.card, .service, .xp li, .edu > div, .chapter, .stats, .facts, .shot, .about__body p, .hero__text, .hero__photo, .section__head, .contact');
+    var els = document.querySelectorAll('.card, .qcard, .service, .xp li, .edu > div, .chapter, .stats, .facts, .shot, .about__body p, .hero__text, .hero__photo, .section__head, .contact');
     if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
     if (io) io.disconnect();
     io = new IntersectionObserver(function (entries) {
@@ -230,7 +258,8 @@
     bar.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
     if (document.body.getAttribute('data-page') === 'home') {
       var cur = '';
-      ['work', 'about', 'experience', 'contact'].forEach(function (id) { var el = $(id); if (el && el.getBoundingClientRect().top < window.innerHeight * 0.4) cur = id; });
+      ['work', 'about', 'experience', 'kind', 'contact'].forEach(function (id) { var el = $(id); if (el && el.getBoundingClientRect().top < window.innerHeight * 0.4) cur = id; });
+      document.querySelectorAll('.side [data-id]').forEach(function (x) { x.classList.toggle('active', x.getAttribute('data-id') === cur); });
       nav.querySelectorAll('.nav__links a').forEach(function (a) { a.classList.toggle('active', !!cur && a.getAttribute('href').indexOf('#' + cur) > -1); });
     }
   }
