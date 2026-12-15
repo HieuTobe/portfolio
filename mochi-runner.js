@@ -107,7 +107,7 @@
   var bubText = "", bubUntil = 0, lastSay = 0, lastSection = null, quietUntil = 0, scrollY0 = scrollY, lastFastSay = 0;
   var sy = 1, sx = 1, rot = 0, curY = 0, mouseX = 0;
   var dragX = 0, dragY = 0, fallX = 0, fallY = 0, vy = 0, drag = null, wasDrag = false;
-  var clicks = [], atTop = true, atBottom = false, seenFar = false, keyBuf = "";
+  var clicks = [], armed = true, atTop = true, atBottom = false, seenFar = false, keyBuf = "";
 
   function say(text, ms) { bubText = text; bub.textContent = text; bubUntil = performance.now() + (ms || 2200); lastSay = performance.now(); }
   function activity() {
@@ -145,8 +145,9 @@
     var docH = document.documentElement.scrollHeight - innerHeight;
     var nowTop = scrollY < 40, nowBottom = docH > 600 && scrollY >= docH - 40;
     if (scrollY > 700) seenFar = true;
+    if (docH > 600 && scrollY < docH - 500) armed = true;   /* chỉ về đích lại khi đã rời khỏi cuối trang */
     if (!reduce && mode === "run" && !hop && t > quietUntil) {
-      if (nowBottom && !atBottom) { mode = "medal"; modeUntil = t + 3000; hop = null; say(pick("finish"), 2800); confetti(); }
+      if (nowBottom && armed) { armed = false; mode = "medal"; modeUntil = t + 3000; hop = null; say(pick("finish"), 2800); confetti(); }
       else if (nowTop && !atTop && seenFar) { mode = "wave"; modeUntil = t + 1800; hop = null; say(pick("top"), 1800); seenFar = false; }
     }
     if (mode === "run" && !hop && t > quietUntil) { atTop = nowTop; atBottom = nowBottom; } else { if (!nowBottom) atBottom = false; if (!nowTop) atTop = false; }
