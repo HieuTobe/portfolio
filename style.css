@@ -535,3 +535,6 @@ body{background:radial-gradient(60% 50% at 8% 0%,rgba(222,160,90,.35),transparen
 @media(max-width:560px){.fgrid,.ktiles{grid-template-columns:1fr}}
 .chapter .fcard p,.chapter .fcard li,.chapter .dt__note{text-align:left;hyphens:none;-webkit-hyphens:none}
 .chapter>*{min-width:0}
+
+/* Event galleries: even counts fill the row */
+@media(min-width:561px){.gallery__grid:has(>div:nth-child(4):last-child),.gallery__grid:has(>div:nth-child(2):last-child){columns:2}}
