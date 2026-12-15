@@ -496,3 +496,6 @@ body{background:radial-gradient(60% 50% at 8% 0%,rgba(222,160,90,.35),transparen
   .wgroups .grid .card:nth-child(even) .card__img{grid-column:2}
   .wgroups .grid .card:nth-child(even)>*:not(.card__img){grid-column:1}
 }
+
+.run__f:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/10}
+.run__f:last-child:nth-child(odd) img{object-position:50% 28%}
