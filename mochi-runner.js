@@ -84,6 +84,7 @@
   }
 
   /* ---------- Phần tử ---------- */
+  var SIZE0 = SIZE, MSIZE = 56, isMobile = false;
   var w = Math.round(SIZE * FW / FH);
   var wrap = document.createElement("div"), m = document.createElement("div"), sh = document.createElement("div"), bub = document.createElement("div");
   var css = document.createElement("style");
@@ -109,6 +110,11 @@
   var dragX = 0, dragY = 0, fallX = 0, fallY = 0, vy = 0, drag = null, wasDrag = false;
   var clicks = [], armed = true, atTop = true, atBottom = false, seenFar = false, keyBuf = "";
 
+  function setSize(px) {
+    SIZE = px; w = Math.round(SIZE * FW / FH);
+    wrap.style.width = w + "px"; wrap.style.height = SIZE + "px";
+    m.style.backgroundSize = (w * FRAMES) + "px " + SIZE + "px";
+  }
   function say(text, ms) { bubText = text; bub.textContent = text; bubUntil = performance.now() + (ms || 2200); lastSay = performance.now(); }
   function activity() {
     var n = performance.now(); lastActive = n;
@@ -122,6 +128,12 @@
     if (t > recheck) { recheck = t + 1500; if (!sb || !sb.isConnected) sb = findSidebar(); if (sb && mode !== "catch") floorY = -1; }
     var r = sb && sb.getBoundingClientRect();
     var ok = r && r.width >= 150 && r.height >= SIZE * 2 && r.right > 0 && getComputedStyle(sb).visibility !== "hidden";
+    var lbOpen = !!document.querySelector(".lb.open");
+    if (ok && !lbOpen) { if (isMobile) { isMobile = false; setSize(SIZE0); floorY = -1; } }
+    else if (!ok && !lbOpen && innerWidth < 1100 && sb) {   /* điện thoại / màn hẹp: Mochi bé chạy dọc đáy màn hình, chừa góc phải cho nút lên đầu trang */
+      if (!isMobile) { isMobile = true; if (mode === "catch" || mode === "drag") { mode = "run"; plan = null; drag = null; wrap.style.pointerEvents = "auto"; } setSize(MSIZE); }
+      var bt = innerHeight - 8; r = { left: 0, right: innerWidth - 62, top: 0, bottom: bt, width: innerWidth - 62, height: bt }; floorY = bt; ok = true;
+    } else ok = false;
     if (!ok) { wrap.style.display = "none"; bub.style.display = "none"; return requestAnimationFrame(tick); }
     if (floorY === -1) floorY = autoFloor(sb, r) - r.top;
     var minX = r.left + 14, maxX = r.right - 14 - w;
@@ -132,7 +144,7 @@
     if (sv > 0) lastActive = t;
     targetMul = sv > 2000 ? 2.6 : sv > 900 ? 1.8 : 1;
     if (targetMul > 2 && t - lastFastSay > 9000 && mode === "run") { lastFastSay = t; say(pick("fast"), 1500); }
-    var sec = sb.querySelector(".side__nav a.active"), secId = sec && sec.getAttribute("data-id");
+    var sec = sb && sb.querySelector(".side__nav a.active"), secId = sec && sec.getAttribute("data-id");
     var mood = MOOD[secId] || 1;
     mul += (targetMul * mood - mul) * Math.min(1, dt * 4);
 
@@ -240,7 +252,7 @@
 
   /* ---------- Tương tác ---------- */
   function startCatch(a) {
-    if (!a || !sb || reduce || mode === "catch" || mode === "drag" || mode === "fall") return;
+    if (!a || !sb || isMobile || reduce || mode === "catch" || mode === "drag" || mode === "fall") return;
     var r = sb.getBoundingClientRect(), n = performance.now(), b = a.getBoundingClientRect();
     var dist = Math.abs((r.top + floorY) - b.bottom) + Math.abs(x - b.right);
     plan = { el: a, x0: x, b0: r.top + floorY, out: Math.max(.5, Math.min(.85, dist / 800)), hold: .95, back: .6, h: 50 + Math.min(70, dist * .12), t0: n };
@@ -249,7 +261,7 @@
   function onNavClick(e) {
     var a = e.target.closest && e.target.closest(".side__nav a");
     activity();
-    if (!a || !sb || !sb.contains(a)) return;
+    if (isMobile || !a || !sb || !sb.contains(a)) return;
     if (reduce) { say(pick("caught"), 1200); return; }
     if (a.hasAttribute("data-id")) startCatch(a);
   }
@@ -276,7 +288,7 @@
     sb = findSidebar();
     wrap.style.pointerEvents = "auto";
     wrap.addEventListener("mouseenter", function () {
-      if (reduce || mode === "catch" || mode === "sleep") return;
+      if (reduce || isMobile || mode === "catch" || mode === "sleep") return;
       activity(); if (mode === "run" || mode === "rest") { mode = "hover"; modeUntil = performance.now() + 1400; if (Math.random() < .5) say(pick("hover"), 1100); sy = 1.08; }
     });
     wrap.addEventListener("click", function (e) {
@@ -291,7 +303,7 @@
       if (!reduce) { if (Math.random() < .45) { mode = "wave"; modeUntil = n + 1700; hop = null; } else { hop = { t0: n, dur: 0.55, h: 34 }; if (mode === "hover" || mode === "rest") modeUntil = n + 1200; } }
     });
     wrap.addEventListener("pointerdown", function (e) {
-      if (reduce || e.button > 0 || mode === "catch") return;
+      if (reduce || isMobile || e.button > 0 || mode === "catch") return;
       drag = { sx: e.clientX, sy: e.clientY, px: e.clientX, on: false };
     });
     document.addEventListener("pointermove", function (e) {
