@@ -243,34 +243,37 @@ window.SITE = {
           images: ["m2","m1","m3","m4","m5"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) },
         { label: { en: "Crescent Mall · 11/2026", vi: "Crescent Mall · 11/2026" },
           text: { en: "Vertical LCD standees carried the November campaign \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (1–30 November 2026), featuring premium watches and tiered offers and directing shoppers to the PNJ Jewelry Center on level 2.", vi: "Màn hình LCD đứng dọc mang chương trình tháng 11 \"Ưu đãi rộn ràng cùng nàng tỏa sáng\" (01–30/11/2026) với đồng hồ đẳng cấp và ưu đãi đa tầng, dẫn khách về Trung tâm Kim hoàn PNJ tầng 2." },
-          images: ["k1","k2","k3","k4","k6"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) }
+          images: ["k1","k2","k3","k4","k6"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) },
+        { label: { en: "Parc Mall · 12/2026", vi: "Parc Mall · 12/2026" },
+          text: { en: "Free-standing vertical LCD kiosks carried the December campaign \"Thưởng mình xứng đáng, dự tiệc tỏa sáng\" (1–31 December 2026), featuring a travel voucher and jewelry offers and directing shoppers to the PNJ Jewelry Center on level 1.", vi: "Màn hình LCD đứng dọc mang chương trình tháng 12 \"Thưởng mình xứng đáng, dự tiệc tỏa sáng\" (1–31/12/2026), nổi bật voucher du lịch và ưu đãi trang sức, dẫn khách về Trung tâm Kim hoàn PNJ tầng 1." },
+          images: ["p1","p2","p3","p4","p5","p6"].map(function (n) { return "assets/work/pnj-mall/" + n + ".jpg"; }) }
       ],
       tags: ["Jewelry Retail", "In-mall Activation"],
       title: { en: "In-mall brand visibility at shopping malls", vi: "Tăng cường nhận diện thương hiệu tại TTTM" },
       summary: {
-        en: "LCD screens at Diamond Plaza and Crescent Mall promoting PNJ's monthly campaigns and guiding shoppers to the PNJ Jewelry Center on level 2.",
-        vi: "Màn hình LCD tại TTTM Diamond Plaza và Crescent Mall, quảng bá chương trình khuyến mãi tháng và dẫn khách về Trung tâm Kim hoàn PNJ tầng 2."
+        en: "LCD screens at Diamond Plaza, Crescent Mall and Parc Mall promoting PNJ's monthly campaigns and guiding shoppers to the PNJ Jewelry Center inside each mall.",
+        vi: "Màn hình LCD tại TTTM Diamond Plaza, Crescent Mall và Parc Mall, quảng bá chương trình khuyến mãi tháng và dẫn khách về Trung tâm Kim hoàn PNJ trong từng TTTM."
       },
       headline: {
         en: "Meet shoppers *on every floor*, then lead them to the store.",
         vi: "Gặp khách hàng *ở mọi tầng*, rồi dẫn họ về cửa hàng."
       },
       intro: {
-        en: "Each month, I adapt PNJ's campaign key visual for the LCD screens of malls that house a PNJ Jewelry Center: Diamond Plaza in October 2026 and Crescent Mall in November 2026. Co-branded with each mall, the screens lift brand visibility and drive traffic to level 2.",
-        vi: "Mỗi tháng, tôi đưa key visual chương trình khuyến mãi lên màn hình LCD tại các TTTM có Trung tâm Kim hoàn PNJ: Diamond Plaza (10/2026) và Crescent Mall (11/2026), đồng thương hiệu với từng TTTM, nhằm tăng độ nhận diện và dẫn khách về tầng 2."
+        en: "Each month, I adapt PNJ's campaign key visual for the LCD screens of malls that house a PNJ Jewelry Center: Diamond Plaza in October 2026, Crescent Mall in November 2026 and Parc Mall in December 2026. Co-branded with each mall, the screens lift brand visibility and drive traffic to the store.",
+        vi: "Mỗi tháng, tôi đưa key visual chương trình khuyến mãi lên màn hình LCD tại các TTTM có Trung tâm Kim hoàn PNJ: Diamond Plaza (10/2026), Crescent Mall (11/2026) và Parc Mall (12/2026), đồng thương hiệu với từng TTTM, nhằm tăng độ nhận diện và dẫn khách về cửa hàng."
       },
       facts: {
         role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" },
-        audience: { en: "Shoppers at Diamond Plaza and Crescent Mall (HCMC)", vi: "Khách tham quan, mua sắm tại TTTM Diamond Plaza và Crescent Mall (TP.HCM)" },
+        audience: { en: "Shoppers at Diamond Plaza, Crescent Mall and Parc Mall (HCMC)", vi: "Khách tham quan, mua sắm tại TTTM Diamond Plaza, Crescent Mall và Parc Mall (TP.HCM)" },
         tools: { en: "In-mall LCD · Campaign key visual · Mall partnership", vi: "Màn hình LCD trong TTTM · Key visual chương trình · Hợp tác TTTM" },
-        year: { en: "10/2026 – 11/2026", vi: "10/2026 – 11/2026" }
+        year: { en: "10/2026 – 12/2026", vi: "10/2026 – 12/2026" }
       },
       problem: { en: "", vi: "" },
       solution: { en: "", vi: "" },
       points: [
         { en: "Placed screens at high-traffic spots: escalators, entrances and main walkways on several floors", vi: "Màn hình đặt tại các điểm đông khách: đầu thang cuốn, lối vào và lối đi chính ở nhiều tầng" },
         { en: "Adapted the monthly campaign key visual to the vertical LCD format, co-branded with each mall", vi: "Chuyển thể key visual chương trình tháng sang định dạng LCD dọc, đồng thương hiệu với từng TTTM" },
-        { en: "Added a clear wayfinding line to every screen: PNJ Jewelry Center, level 2", vi: "Thông điệp chỉ đường rõ ràng trên mọi màn hình: Trung tâm Kim hoàn PNJ, tầng 2" }
+        { en: "Added a clear wayfinding line to every screen: PNJ Jewelry Center, with its floor", vi: "Thông điệp chỉ đường rõ ràng trên mọi màn hình: Trung tâm Kim hoàn PNJ, kèm số tầng" }
       ],
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
