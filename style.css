@@ -563,3 +563,14 @@ body{background:radial-gradient(60% 50% at 8% 0%,rgba(222,160,90,.35),transparen
 @media (max-width:480px){.pcard{grid-template-columns:96px minmax(0,1fr)}.pcard__body,.pcard__body *{min-width:0;overflow-wrap:anywhere}}
 body{overflow-x:clip}
 @media (max-width:480px){.past__grid{grid-template-columns:minmax(0,1fr)}.pcard__top{flex-wrap:wrap;gap:4px 8px}.pcard__date{white-space:normal}.cblock__logos{flex-wrap:wrap}}
+
+/* Text-only project card (no screenshots yet) and personal-projects mark */
+.cblock__mark{display:grid;place-items:center;width:60px;height:60px;font-size:30px;color:var(--accent)}
+.grid--one .card--text{display:flex;flex-direction:column;gap:12px}
+.card--text{padding-bottom:clamp(8px,1.5vw,18px)}
+@media (min-width:1100px){
+  .wgroups .grid .card.card--text{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:clamp(22px,2.4vw,36px)}
+  .wgroups .grid .card.card--text h3{max-width:26ch}
+  .wgroups .grid .card.card--text p{max-width:70ch}
+}
+.card--text .card__no{align-self:flex-start!important;margin:0!important}

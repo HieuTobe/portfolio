@@ -675,6 +675,68 @@ window.SITE = {
       how: { en: "", vi: "" },
       impact: { en: "", vi: "" },
       learned: { en: "", vi: "" }
+    },
+    {
+      id: "running-dashboard",
+      company: "Personal project",
+      color: "#8a5a2b",
+      noImage: true,
+      gallery: [],
+      tags: ["Product", "Data", "Personal project"],
+      title: { en: "Running Analytics Dashboard", vi: "Running Analytics Dashboard" },
+      summary: {
+        en: "A personal, mobile-first dashboard that turns raw watch data into training load, recovery and progress insights I can act on.",
+        vi: "Dashboard cá nhân, ưu tiên điện thoại, biến dữ liệu thô từ đồng hồ thành chỉ số tải tập, hồi phục và tiến bộ để tôi ra quyết định tập luyện."
+      },
+      headline: {
+        en: "Turning raw watch data into *training decisions.*",
+        vi: "Biến dữ liệu thô từ đồng hồ thành *quyết định tập luyện.*"
+      },
+      intro: {
+        en: "A personal, mobile-first dashboard that turns raw watch data into training load, recovery and progress insights I can act on.",
+        vi: "Dashboard cá nhân, ưu tiên điện thoại, biến dữ liệu thô từ đồng hồ thành chỉ số tải tập, hồi phục và tiến bộ để tôi ra quyết định tập luyện."
+      },
+      facts: {
+        role: { en: "Product owner: defined requirements, chose metrics, set calculation rules, tested and gave UI/UX feedback. Built with an AI coding assistant (Claude).", vi: "Product owner: xác định yêu cầu, chọn chỉ số, đặt quy tắc tính toán, kiểm thử và phản hồi UI/UX. Xây dựng cùng trợ lý AI lập trình (Claude)." },
+        audience: { en: "Myself, a recreational runner using a Garmin watch; potential to extend to a running community", vi: "Chính tôi, người chạy bộ dùng đồng hồ Garmin; có tiềm năng mở rộng cho cộng đồng chạy bộ" },
+        tools: { en: "HTML/JavaScript · Python (FIT file parsing, GPS extraction) · Garmin and Strava data · GitHub · Cloudflare Pages · scheduled jobs on macOS · OpenStreetMap", vi: "HTML/JavaScript · Python (đọc file FIT, trích GPS) · Dữ liệu Garmin và Strava · GitHub · Cloudflare Pages · Lịch chạy tự động trên macOS · OpenStreetMap" },
+        year: { en: "December 2026, mostly built in a few intensive days", vi: "Tháng 12/2026, phần lớn được dựng trong vài ngày tập trung" }
+      },
+      problem: {
+        en: "I run regularly and track everything with a Garmin watch, but the numbers lived in separate apps (Garmin Connect, Strava), each showing single workouts rather than the bigger picture. My watch model does not provide training load or acute-to-chronic load ratio, and neither app clearly showed monthly, quarterly or yearly progression. My old routine was opening each app in turn and keeping manual notes. The pain points: no single view, no way to tell whether I was overloading my body, and no easy way to judge whether a workout was actually good.",
+        vi: "Tôi chạy bộ đều đặn và theo dõi bằng đồng hồ Garmin, nhưng số liệu nằm rải rác ở nhiều app (Garmin Connect, Strava), mỗi app chỉ cho xem từng buổi chạy chứ không cho bức tranh tổng thể. Dòng đồng hồ của tôi không có tải tập (training load) hay tỷ lệ tải cấp/mạn (ACWR), và hai app cũng không thể hiện rõ tiến bộ theo tháng, quý, năm. Cách cũ là mở lần lượt từng app và tự ghi chép. Điểm đau: không có một màn hình tổng hợp, không biết mình có đang quá tải hay không, và khó đánh giá một buổi tập thực sự tốt hay chưa."
+      },
+      solution: {
+        en: "A single dashboard that reads my Garmin export, with Strava used to cross-check, and presents:",
+        vi: "Một dashboard duy nhất đọc dữ liệu Garmin của tôi, với Strava dùng để đối chiếu, và hiển thị:"
+      },
+      points: [
+        { b: { en: "Training load and overload signals", vi: "Tải tập và cảnh báo quá tải" }, en: "TRIMP-based load, acute-to-chronic ratio, monotony and strain, plus a suggestion for when a lighter week makes sense. Includes an 80/20 intensity distribution view.", vi: "tải theo TRIMP, tỷ lệ tải cấp/mạn, độ đơn điệu và Strain, kèm gợi ý khi nào nên có một tuần giảm tải. Có thêm biểu đồ phân bố cường độ 80/20." },
+        { b: { en: "Recovery", vi: "Hồi phục" }, en: "HRV, resting heart rate and sleep trends, placed next to training load.", vi: "xu hướng HRV, nhịp tim nghỉ và giấc ngủ, đặt cạnh tải tập." },
+        { b: { en: "Garmin-style run detail", vi: "Chi tiết buổi chạy kiểu Garmin" }, en: "per-run stats, rings, charts and kilometre splits, in a mobile-first layout.", vi: "thống kê, vòng, biểu đồ và chặng theo km, bố cục ưu tiên điện thoại." },
+        { b: { en: "Accurate personal records", vi: "PR chính xác" }, en: "records at standard distances are cut precisely from the run's raw FIT file rather than taken from watch totals, which often over-measure.", vi: "kỷ lục ở các cự ly chuẩn được cắt trực tiếp từ file FIT của buổi chạy, thay vì lấy tổng quãng đường đồng hồ ghi (thường đo dư)." },
+        { b: { en: "Routes and sharing", vi: "Cung đường và chia sẻ" }, en: "GPS maps per run, a route heatmap, track downloads (GPX/TCX/GeoJSON/KML) and eight share-image templates.", vi: "bản đồ GPS từng buổi, heatmap cung đường, tải tracklog (GPX/TCX/GeoJSON/KML) và 8 mẫu ảnh chia sẻ." },
+        { b: { en: "Transparency", vi: "Minh bạch" }, en: "a built-in section explaining how every metric is calculated.", vi: "mục giải thích cách tính từng chỉ số ngay trong trang." }
+      ],
+      steps: [
+        { b: { en: "Idea and requirements", vi: "Ý tưởng và yêu cầu" }, en: "I started from a question: \"Am I training well, and am I overloading myself?\" I listed the metrics that would answer it. My role: define the problem and the metrics.", vi: "Tôi bắt đầu từ câu hỏi: \"Mình đang tập tốt không, và có đang quá tải không?\" rồi liệt kê các chỉ số có thể trả lời câu hỏi đó. Vai trò của tôi: xác định vấn đề và chỉ số." },
+        { b: { en: "Testing data sources", vi: "Thử nguồn dữ liệu" }, en: "I compared a Strava export, a Garmin export and Garmin's personal API. The Garmin export proved the richest and became the primary source, with Strava for cross-checking. My role: decide the source and the trade-offs.", vi: "Tôi so sánh bản export Strava, export Garmin và API cá nhân của Garmin. Export Garmin đầy đủ nhất nên được chọn làm nguồn chính, Strava dùng để đối chiếu. Vai trò của tôi: quyết định nguồn dữ liệu và đánh đổi." },
+        { b: { en: "First dashboard", vi: "Bản dashboard đầu tiên" }, en: "Claude wrote the code to parse activities and compute the metrics; I reviewed outputs against what I knew from my own training.", vi: "Claude viết code đọc hoạt động và tính chỉ số; tôi kiểm tra kết quả dựa trên hiểu biết về quá trình tập của chính mình." },
+        { b: { en: "UI/UX iterations", vi: "Làm lại UI/UX nhiều vòng" }, en: "I redesigned the interface in several rounds based on real use on my phone: Garmin-style run pages, then GPS, maps and sharing. My role: give feedback each round and decide what to cut.", vi: "Tôi thiết kế lại giao diện qua nhiều vòng dựa trên việc dùng thật trên điện thoại: trang chi tiết buổi chạy kiểu Garmin, rồi đến GPS, bản đồ và chia sẻ. Vai trò của tôi: phản hồi mỗi vòng và quyết định cái gì bỏ." },
+        { b: { en: "Rules and accuracy", vi: "Quy tắc và độ chính xác" }, en: "I set the rule that standard-distance records must be cut from the raw run data, and caught cases where the first approach overstated results. I also optimised loading speed noticeably, including a much lighter GPS file.", vi: "Tôi đặt quy tắc PR cự ly chuẩn phải cắt từ dữ liệu thô của buổi chạy, và phát hiện các trường hợp cách làm ban đầu cho kết quả quá tốt. Tôi cũng tối ưu tốc độ tải trang đáng kể, gồm cả file GPS nhẹ hơn nhiều." },
+        { b: { en: "Deployment and automation", vi: "Triển khai và tự động hóa" }, en: "The code lives in a private GitHub repository and is hosted on Cloudflare Pages. Two scheduled jobs on my Mac refresh the data every day: one for activities in the evening, one for sleep and health in the morning. My role: choose the schedule around when I actually look at the data.", vi: "Mã nguồn nằm trong repository GitHub riêng tư, chạy trên Cloudflare Pages. Hai lịch chạy tự động trên Mac cập nhật dữ liệu mỗi ngày: một lịch cho hoạt động vào buổi tối, một lịch cho giấc ngủ và sức khỏe vào buổi sáng. Vai trò của tôi: chọn giờ theo thói quen xem dữ liệu của mình." }
+      ],
+      impact: { en: "", vi: "" },
+      impactPoints: [
+        { b: { en: "One place to look", vi: "Một nơi để xem" }, en: "I no longer switch between apps or keep manual notes; progress by month, quarter and year is visible at a glance.", vi: "tôi không còn phải chuyển qua lại giữa các app hay tự ghi chép; tiến bộ theo tháng, quý, năm hiện ra ngay." },
+        { b: { en: "Better training decisions", vi: "Quyết định tập luyện tốt hơn" }, en: "Load, intensity mix and recovery sit side by side, so deciding between a hard day and a rest day is evidence-based rather than a gut call.", vi: "tải tập, phân bố cường độ và hồi phục nằm cạnh nhau, nên chọn giữa ngày nặng hay ngày nghỉ dựa trên bằng chứng thay vì cảm tính." },
+        { b: { en: "Trustworthy numbers", vi: "Số liệu đáng tin" }, en: "Records come from raw data with the method explained on the page, so I can defend every figure.", vi: "kỷ lục lấy từ dữ liệu thô và cách tính được giải thích ngay trên trang, nên tôi giải thích được từng con số." },
+        { b: { en: "Zero upkeep", vi: "Không tốn công duy trì" }, en: "Data refreshes automatically on a schedule that matches when I check it.", vi: "dữ liệu tự cập nhật theo lịch khớp với thời điểm tôi hay xem." }
+      ],
+      learned: {
+        en: "I'm proudest that I shipped a real, daily-used product without writing the code myself, by being precise about what it should do and why. The biggest lesson: when you work with AI, domain judgment is the scarce part. Choosing which metrics matter, and insisting that a personal record be measured honestly, mattered more than any line of code.",
+        vi: "Tôi tự hào nhất vì đã đưa ra một sản phẩm thật, dùng hằng ngày, mà không tự viết code, nhờ nói rõ sản phẩm làm gì và vì sao. Bài học lớn nhất: khi làm việc với AI, thứ khan hiếm là phán đoán chuyên môn. Chọn chỉ số nào đáng theo dõi, và khăng khăng đo kỷ lục một cách trung thực, quan trọng hơn bất kỳ dòng code nào."
+      }
     }
   ],
 
@@ -697,6 +759,12 @@ window.SITE = {
         groups: [
           { label: { en: "Social & Content", vi: "Social & Content" }, items: ["nai-linkedin"] },
           { label: { en: "Events", vi: "Sự kiện" }, items: ["wbc-events"] }
+        ] },
+      { company: "Personal projects", mark: "✦",
+        role: { en: "Side projects", vi: "Dự án cá nhân" }, date: { en: "2026", vi: "2026" },
+        intro: { en: "Products I define and build for myself, using AI as a coding partner.", vi: "Sản phẩm tôi tự xác định và xây dựng cho bản thân, với AI là đối tác lập trình." },
+        groups: [
+          { label: { en: "Data & product", vi: "Dữ liệu & sản phẩm" }, items: ["running-dashboard"] }
         ] }
     ],
     pastTitle: { en: "Previous experience", vi: "Kinh nghiệm trước đây" },

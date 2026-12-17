@@ -69,9 +69,9 @@
   }
 
   function cardHTML(w, i) {
-    return '<a class="card" href="' + root + 'case.html#' + esc(w.id) + '">' +
+    return '<a class="card' + (w.noImage ? ' card--text' : '') + '" href="' + root + 'case.html#' + esc(w.id) + '">' +
       '<span class="card__no">' + (i < 9 ? '0' : '') + (i + 1) + ' · ' + esc(w.company) + '</span>' +
-      '<div class="card__img">' + img(w.cover ? root + w.cover : '', t(w.title), w.color, w.company, w.logo) + '</div>' +
+      (w.noImage ? '' : '<div class="card__img">' + img(w.cover ? root + w.cover : '', t(w.title), w.color, w.company, w.logo) + '</div>') +
       '<div class="card__meta">' + w.tags.map(function (g) { return '<span class="tag">' + esc(g) + '</span>'; }).join('') + '</div>' +
       '<h3>' + esc(t(w.title)) + '</h3><p>' + esc(t(w.summary)) + '</p>' +
       '<span class="card__more">' + esc(t(S.ui.readCase)) + '</span></a>';
@@ -81,7 +81,7 @@
   function workGroupsHTML() {
     var G = S.workGroups, n = 0;
     var blocks = G.featured.map(function (c) {
-      var logos = (c.logos || [{ src: c.logo, h: c.logoH }]).map(function (l) { return '<img src="' + esc(root + l.src) + '" alt="" style="--h:' + (l.h || 40) + 'px">'; }).join('');
+      var logos = c.mark ? '<span class="cblock__mark" aria-hidden="true">' + esc(c.mark) + '</span>' : (c.logos || [{ src: c.logo, h: c.logoH }]).map(function (l) { return '<img src="' + esc(root + l.src) + '" alt="" style="--h:' + (l.h || 40) + 'px">'; }).join('');
       var groups = c.groups.map(function (g) {
         var items = g.items.map(byId).filter(Boolean);
         return '<div class="cgroup"><p class="cgroup__label">' + esc(t(g.label)) + '<span>' + items.length + '</span></p>' +
@@ -204,7 +204,7 @@
       '<dl class="facts">',
       [['role', S.ui.role], ['audience', S.ui.audience], ['tools', S.ui.tools], ['year', S.ui.year]].filter(function (k) { return has(f[k[0]]); }).map(function (k) {
         return '<div><dt>' + esc(t(k[1])) + '</dt><dd>' + esc(t(f[k[0]])) + '</dd></div>'; }).join('') + '</dl>',
-      '<div class="shot">' + img(w.hero, t(w.title), w.color, w.company, w.logo) + '</div>',
+      w.noImage ? '' : '<div class="shot">' + img(w.hero, t(w.title), w.color, w.company, w.logo) + '</div>',
       w.fields ? chapter(S.ui.overview, fgrid(w.fields)) : '',
       w.kpis ? chapter(S.ui.results, ktiles(w.kpis) + (w.tables || []).map(tbl).join('')) : '',
       w.lessons ? chapter(S.ui.lessons, list(w.lessons, 'ul')) : '',
