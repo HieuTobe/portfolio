@@ -590,3 +590,8 @@ body{overflow-x:clip}
 .flow__txt p{margin:0;max-width:46ch;color:#4A3A2E;font-size:clamp(16px,1.2vw,18px);text-align:left}
 @media (max-width:760px){.flow__step,.flow__step:nth-child(even){grid-template-columns:1fr;gap:16px}.flow__step:nth-child(even) .flow__img{order:0}.flow__img{max-width:300px;margin:0 auto}}
 .flow__step--text,.flow__step--text:nth-child(even){grid-template-columns:1fr}
+.flow--wide .flow__step,.flow--wide .flow__step:nth-child(even){grid-template-columns:1fr;gap:18px;max-width:none;align-items:start}
+.flow--wide .flow__step:nth-child(even) .flow__img{order:0}
+.flow--wide .flow__img{aspect-ratio:auto;max-width:none;background:none;box-shadow:none;border-radius:0}
+.flow--wide .flow__img img{height:auto;object-fit:contain}
+.flow--wide .flow__txt{max-width:70ch}
