@@ -198,6 +198,25 @@
     function fgrid(a) { return a && a.length ? '<div class="fgrid">' + a.map(function (x) { return '<div class="fcard"><h3>' + esc(t(x.label)) + '</h3>' + (x.items ? '<ul>' + x.items.map(function (i) { return '<li>' + esc(t(i)) + '</li>'; }).join('') + '</ul>' : '<p>' + esc(t(x.text)) + '</p>') + '</div>'; }).join('') + '</div>' : ''; }
     function ktiles(a) { return a && a.length ? '<div class="ktiles">' + a.map(function (k) { return '<div><strong>' + esc(k.v) + '</strong><span>' + esc(t(k.l)) + '</span></div>'; }).join('') + '</div>' : ''; }
     function flowHTML(x) { return '<section class="flowsec' + (x.wide ? ' flow--wide' : '') + '"><h2>' + esc(t(S.ui.flow)) + '</h2>' + (x.lead ? '<p class="flow__lead">' + esc(t(x.lead)) + '</p>' : '') + '<ol class="flow__list">' + x.steps.map(function (s, i) { return '<li class="flow__step' + (s.img ? '' : ' flow__step--text') + '">' + (s.img ? '<div class="flow__img">' + img(s.img, t(s.title), w.color, '') + '</div>' : '') + '<div class="flow__txt"><span class="flow__no">' + (i < 9 ? '0' : '') + (i + 1) + '</span><h3>' + esc(t(s.title)) + '</h3><p>' + esc(t(s.text)) + '</p></div></li>'; }).join('') + '</ol></section>'; }
+    function ul(arr) { return arr && arr.length ? '<ul>' + arr.map(function (i) { return '<li>' + esc(t(i)) + '</li>'; }).join('') + '</ul>' : ''; }
+    function tiles(arr) { return '<div class="stiles">' + arr.map(function (k) { return '<div><strong>' + esc(k.v) + '</strong><span>' + esc(t(k.l)) + '</span></div>'; }).join('') + '</div>'; }
+    function bars(rows) { return '<div class="sbars">' + rows.map(function (r) { return '<div class="sbar"><span class="sbar__l">' + esc(t(r.l)) + '</span><span class="sbar__t"><i style="width:' + r.v + '%"></i></span><b>' + r.v + '%</b></div>'; }).join('') + '</div>'; }
+    function blockHTML(b) {
+      var n = (b.items || []).length;
+      if (b.t === 'cards') return '<div class="scards scards--' + (b.cols || 3) + '">' + b.items.map(function (c) { return '<article class="scard">' + (c.k ? '<small>' + esc(t(c.k)) + '</small>' : '') + '<h3>' + esc(t(c.h)) + '</h3><p>' + esc(t(c.p)) + '</p></article>'; }).join('') + '</div>';
+      if (b.t === 'steps') return '<ol class="ssteps">' + b.items.map(function (c, i) { return '<li class="sstep"><span class="sstep__n">' + (i + 1) + '</span><h3>' + esc(t(c.h)) + '</h3><p>' + esc(t(c.p)) + '</p>' + ul(c.ul) + '</li>'; }).join('') + '</ol>';
+      if (b.t === 'media') return '<figure class="smedia"><div class="smedia__g smedia__g--' + b.imgs.length + '">' + b.imgs.map(function (g) { return '<div>' + img(g, t(b.cap), w.color, '') + '</div>'; }).join('') + '</div><figcaption>' + esc(t(b.cap)) + '</figcaption></figure>';
+      if (b.t === 'split') return '<div class="ssplit' + (b.reverse ? ' ssplit--r' : '') + '"><figure class="ssplit__img"><div>' + img(b.img, t(b.cap), w.color, '') + '</div><figcaption>' + esc(t(b.cap)) + '</figcaption></figure><div class="ssplit__body">' + b.body.map(function (x) { return '<div class="sblock">' + (x.h ? '<h3>' + esc(t(x.h)) + '</h3>' : '') + (x.p ? '<p>' + esc(t(x.p)) + '</p>' : '') + (x.tiles ? tiles(x.tiles) : '') + ul(x.ul) + '</div>'; }).join('') + '</div></div>';
+      if (b.t === 'bars') return '<div class="sbox"><h3>' + esc(t(b.title)) + '</h3>' + bars(b.items) + (b.note ? '<p class="snote">' + esc(t(b.note)) + '</p>' : '') + '</div>';
+      if (b.t === 'twobars') return '<div class="stwo">' + b.items.map(function (x) { return '<div class="sbox"><h3>' + esc(t(x.title)) + '</h3>' + bars(x.rows) + (x.note ? '<p class="snote">' + esc(t(x.note)) + '</p>' : '') + '</div>'; }).join('') + '</div>';
+      if (b.t === 'tiles') return tiles(b.items);
+      if (b.t === 'note') return '<p class="snotebox">' + esc(t(b.text)) + '</p>';
+      if (b.t === 'game') return '<div class="sgames">' + b.items.map(function (g) { return '<article class="sgame"><small>' + esc(t(g.k)) + '</small><h3>' + esc(t(g.h)) + '</h3><ol>' + g.steps.map(function (s) { return '<li>' + esc(t(s)) + '</li>'; }).join('') + '</ol></article>'; }).join('') + '</div>';
+      if (b.t === 'offer') return '<div class="soffers">' + b.items.map(function (o) { return '<article class="soffer"><small>' + esc(t(o.k)) + '</small><h3>' + esc(t(o.h)) + '</h3><dl>' + o.rows.map(function (r) { return '<div><dt>' + esc(t(r.l)) + '</dt><dd>' + esc(t(r.v)) + '</dd></div>'; }).join('') + '</dl>' + ul(o.rules).replace('<ul>', '<ul class="srules">') + '</article>'; }).join('') + '</div>';
+      if (b.t === 'phases') return '<div class="sphases">' + b.items.map(function (p) { return '<article class="sphase"><h3>' + esc(t(p.k)) + '</h3>' + ul(p.ul) + '<p class="sphase__m"><b>' + esc(t(S.ui.measure || { en: 'Measure', vi: 'Chỉ số đo' })) + '</b>' + esc(t(p.m)) + '</p></article>'; }).join('') + '</div>';
+      return '';
+    }
+    function storyHTML(arr) { return arr.map(function (s) { return '<section class="story" id="s-' + esc(s.id) + '"><h2>' + esc(t(s.label)) + '</h2>' + (s.lead ? '<p class="story__lead">' + esc(t(s.lead)) + '</p>' : '') + s.blocks.map(blockHTML).join('') + '</section>'; }).join(''); }
     set('case', [
       '<section class="case-hero"><a class="back" href="./#work">' + esc(t(S.ui.allWork)) + '</a>',
       '<p class="eyebrow">' + esc(w.company) + ' · ' + esc(w.tags.join(' · ')) + '</p>',
@@ -213,7 +232,7 @@
       chapter(S.ui.problem, has(w.problem) ? '<p>' + esc(t(w.problem)) + '</p>' : ''),
       chapter(S.ui.solution, (has(w.solution) ? '<p>' + esc(t(w.solution)) + '</p>' : '') + list(w.points, 'ul')),
       w.flow ? flowHTML(w.flow) : '',
-      w.forecast ? chapter(w.forecast.label, '<p class="impact">' + esc(t(w.forecast.note)) + '</p>' + ktiles(w.forecast.kpis) + w.forecast.tables.map(tbl).join('')) : '',
+      w.story ? storyHTML(w.story) : '',
       chapter(S.ui.how, (has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : '') + list(w.steps, 'ol')),
       chapter(S.ui.impact, (has(w.impact) ? '<p class="impact">' + esc(t(w.impact)) + '</p>' : '') + list(w.impactPoints, 'ul')),
       chapter(w.steps ? S.ui.learnedAlt : S.ui.learned, has(w.learned) ? '<p>' + esc(t(w.learned)) + '</p>' : ''),

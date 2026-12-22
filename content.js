@@ -426,17 +426,17 @@ window.SITE = {
       gallery: [],
       status: {
         label: { en: "Project status", vi: "Tình trạng dự án" },
-        text: { en: "PNJ had confirmed its participation and the preparation was complete. The participation was cancelled three days before the event, after a change in business priorities, so the booth never ran and there are no PNJ results to report. The event itself went ahead without PNJ. Images below are design renders and plans, plus one credited image from the organizer; none is a photo of a PNJ booth.", vi: "PNJ đã chốt tham gia và khâu chuẩn bị đã hoàn tất. Việc tham dự bị hủy 3 ngày trước ngày diễn ra do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả nào của PNJ để báo cáo. Sự kiện vẫn diễn ra như kế hoạch của ban tổ chức, không có PNJ. Hình ảnh bên dưới là phối cảnh thiết kế, bản vẽ và một ảnh của ban tổ chức có ghi nguồn; không có ảnh nào là gian hàng PNJ thật." }
+        text: { en: "PNJ had confirmed its participation and the preparation was complete. The participation was cancelled three days before the event, after a change in business priorities, so the booth never ran and there are no PNJ results to report. The event itself went ahead without PNJ. Images are design renders and plans, plus one credited image from the organizer; none is a photo of a PNJ booth. Figures marked “illustrative” are changed from the internal plan.", vi: "PNJ đã chốt tham gia và khâu chuẩn bị đã hoàn tất. Việc tham dự bị hủy 3 ngày trước ngày diễn ra do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả nào của PNJ để báo cáo. Sự kiện vẫn diễn ra không có PNJ. Hình ảnh là phối cảnh thiết kế, bản vẽ và một ảnh của ban tổ chức có ghi nguồn; không có ảnh nào là gian hàng PNJ thật. Số liệu ghi “minh họa” đã được thay đổi so với kế hoạch nội bộ." }
       },
-      tags: ["Jewelry Retail", "Event Planning", "Cancelled 3 days before"],
-      title: { en: "Wedding Expo 2026: a booth confirmed, then cancelled", vi: "Wedding Expo 2026: đã chốt gian hàng, hủy trước 3 ngày" },
+      tags: ["Jewelry Retail", "Event Planning"],
+      title: { en: "Wedding Expo 2026: wedding-fair participation plan", vi: "Wedding Expo 2026: kế hoạch tham gia triển lãm cưới" },
       summary: {
-        en: "A wedding-fair participation planned end to end for a two-day expo in HCMC. The booth, merchandise, staffing and activation were prepared before the plan was called off ahead of the event.",
-        vi: "Kế hoạch tham gia triển lãm cưới hai ngày tại TP.HCM, chuẩn bị trọn vẹn từ gian hàng, hàng hóa, nhân sự đến activation, trước khi dừng lại ở giai đoạn sát ngày diễn ra."
+        en: "A PNJ booth planned end to end for a two-day wedding expo in HCMC: design, merchandise, games, offers, media and a business case. Cancelled three days before the event.",
+        vi: "Gian hàng PNJ được lên kế hoạch trọn vẹn cho triển lãm cưới hai ngày tại TP.HCM: thiết kế, hàng hóa, trò chơi, ưu đãi, truyền thông và bài toán kinh doanh. Hủy 3 ngày trước ngày diễn ra."
       },
       headline: {
-        en: "A booth confirmed for a *two-day wedding expo,* cancelled three days before.",
-        vi: "Gian hàng đã chốt cho *triển lãm cưới hai ngày,* hủy trước 3 ngày."
+        en: "Wedding Expo 2026: *one wedding ring, a lifetime together.*",
+        vi: "Wedding Expo 2026: *một đôi nhẫn cưới, một đời bên nhau.*"
       },
       intro: {
         en: "An organizer invited PNJ to join Wedding Expo 2026, planned for 17–18 July 2026 in Ho Chi Minh City. PNJ agreed and secured a booth position, and I built the participation plan and coordinated the preparation with partners and internal teams. Three days before the event, leadership cancelled the participation because business priorities changed. I include it because the preparation is real work, and because handling a late cancellation is part of the job too.",
@@ -445,108 +445,205 @@ window.SITE = {
       facts: {
         role: { en: "Brand Marketing Specialist: owned the participation plan and coordinated the preparation", vi: "Brand Marketing Specialist: xây dựng kế hoạch tham gia và điều phối khâu chuẩn bị" },
         audience: { en: "Engaged couples in HCMC, mainly aged 26–35, plus parents joining the wedding purchase", vi: "Các cặp đôi chuẩn bị cưới tại TP.HCM, chủ yếu 26–35 tuổi, kèm phụ huynh cùng quyết định mua" },
-        tools: { en: "Booth design brief · Floor plan · Merchandise plan · Activation concept · Communication plan", vi: "Brief thiết kế gian hàng · Mặt bằng · Kế hoạch hàng hóa · Ý tưởng activation · Kế hoạch truyền thông" },
+        tools: { en: "Booth design brief · Floor plan · Merchandise plan · Games · Offers · Media plan · Business case", vi: "Brief thiết kế gian hàng · Mặt bằng · Kế hoạch hàng hóa · Trò chơi · Ưu đãi · Kế hoạch truyền thông · Bài toán kinh doanh" },
         year: { en: "Planned for 07/2026 · Status: cancelled 3 days before the event", vi: "Dự kiến 07/2026 · Tình trạng: hủy 3 ngày trước ngày diễn ra" }
       },
-      fields: [
-        { label: { en: "Design direction", vi: "Định hướng thiết kế" }, items: [
-          { en: "Idea: a space inspired by the wedding ribbon, wrapping around the booth like a promise, honoring the moment rings are exchanged", vi: "Ý tưởng: không gian lấy cảm hứng từ dải nơ cưới, ôm lấy gian hàng như một lời hứa, tôn vinh khoảnh khắc trao nhẫn" },
-          { en: "Mood: elegant, modern, warm and romantic", vi: "Tinh thần: thanh lịch, hiện đại, ấm áp, lãng mạn" },
-          { en: "Colors: deep blue, sky blue and beige/white in roughly equal parts, with red kept to small accents", vi: "Màu sắc: xanh đậm, xanh nhạt và be/trắng với tỷ trọng gần ngang nhau, màu đỏ chỉ làm điểm nhấn nhỏ" },
-          { en: "Materials: satin, PNJ gold metal, pearls, glass and acrylic, fabric flowers", vi: "Chất liệu: lụa satin, khung kim loại vàng PNJ, ngọc trai, kính và acrylic, hoa vải" }
-        ] },
-        { label: { en: "Customer journey in the space", vi: "Hành trình khách trong không gian" }, items: [
-          { en: "Discover → Try → Consult → Close, with two podiums at the front showing hero wedding-ring pairs", vi: "Khám phá → Thử → Tư vấn → Chốt đơn, với hai podium ở mặt tiền trưng bày cặp nhẫn cưới nổi bật" },
-          { en: "Soft lighting on the display cabinets and podiums, and lighting from below at the wedding gate", vi: "Ánh sáng dịu cho tủ trưng bày và podium, đèn chiếu từ dưới lên tại cổng cưới" },
-          { en: "Design rules I set for the booth: avoid a symmetrical gate, avoid a single material or missing lighting, keep red minimal, no more than three main flower types, and keep the walkway clear", vi: "Nguyên tắc thiết kế tôi đặt ra: tránh bố cục cổng đối xứng, tránh chỉ dùng một chất liệu hoặc thiếu ánh sáng, hạn chế màu đỏ, không quá ba loại hoa chủ đạo và giữ lối đi thông thoáng" }
-        ] }
-      ],
-      problem: {
-        en: "Wedding fairs are where many couples compare brands side by side before they decide. Two earlier wedding fairs I reviewed showed that the right audience matters more than the size of the crowd, and that a booth needs a reason for visitors to stay, try the rings and share their details. The plan had to reach engaged couples early in their preparation, stand out against competing jewelry brands at the same venue, and turn a visit into a lead the stores could follow up.",
-        vi: "Triển lãm cưới là nơi nhiều cặp đôi so sánh các thương hiệu cạnh nhau trước khi quyết định. Qua việc rà soát hai hội chợ cưới đã tham gia trước đó, tôi thấy đúng tệp khách quan trọng hơn lượng người đông, và gian hàng cần có lý do để khách ở lại, thử nhẫn và để lại thông tin. Kế hoạch phải tiếp cận cặp đôi sớm trong quá trình chuẩn bị cưới, nổi bật giữa các thương hiệu trang sức cạnh tranh cùng địa điểm, và biến một lượt ghé thăm thành dữ liệu để cửa hàng chăm sóc tiếp."
-      },
-      solution: {
-        en: "A booth built around one message, “Một đời nhẫn cưới, một đời bên nhau” (one wedding ring, a lifetime together), carried through the design, the activation and the communication.",
-        vi: "Một gian hàng xoay quanh một thông điệp, “Một đời nhẫn cưới, một đời bên nhau”, xuyên suốt từ thiết kế, activation đến truyền thông."
-      },
-      points: [
-        { en: "Reviewed the earlier wedding fairs and the wedding-jewelry market to decide who to target, which collections to lead with and what to improve", vi: "Rà soát các hội chợ cưới trước đó và thị trường trang sức cưới để chọn tệp khách, bộ sưu tập chủ lực và điểm cần cải thiện" },
-        { en: "Briefed the booth design: a romantic, modern layout with a wedding-gate photo spot, a try-on area and an activation corner facing the aisle", vi: "Lên brief thiết kế gian hàng: bố cục lãng mạn, hiện đại với cổng cưới để check-in, khu thử nhẫn và góc activation hướng ra lối đi" },
-        { en: "Planned the merchandise by collection and price segment, led by new wedding-ring collections, and the display cabinets needed", vi: "Lên kế hoạch hàng hóa theo bộ sưu tập và phân khúc giá, ưu tiên các bộ sưu tập nhẫn cưới mới, cùng số tủ trưng bày cần thiết" },
-        { en: "Designed two activation ideas: a ring-matching game and a mystery-box game, both ending in a try-on, a photo at the wedding gate and a small gift", vi: "Thiết kế hai ý tưởng activation: trò chơi tìm cặp nhẫn và trò chơi hộp quà bí ẩn, đều kết thúc bằng thử nhẫn, chụp ảnh tại cổng cưới và nhận quà nhỏ" },
-        { en: "Built a QR sign-up flow to collect leads, so the stores could follow up after the event", vi: "Xây luồng đăng ký qua QR để thu thập dữ liệu khách, giúp cửa hàng chăm sóc tiếp sau sự kiện" },
-        { en: "Set up a communication plan across three moments: before, during and after the event, on PNJ's own channels", vi: "Lập kế hoạch truyền thông theo ba thời điểm: trước, trong và sau sự kiện, trên các kênh của PNJ" },
-        { en: "Prepared the technical drawings for the booth's power and lighting so the setup could run on schedule", vi: "Chuẩn bị bản vẽ kỹ thuật điện và chiếu sáng cho gian hàng để việc dựng diễn ra đúng tiến độ" },
-        { en: "Coordinated staffing and the briefing of consultants, and aligned with the organizer and internal teams on setup", vi: "Điều phối nhân sự, định hướng cho tư vấn viên và thống nhất với đơn vị tổ chức và các bộ phận nội bộ về khâu dựng gian hàng" }
-      ],
+      problem: { en: "", vi: "" },
+      solution: { en: "", vi: "" },
+      points: [],
       how: { en: "", vi: "" },
       impact: {
-        en: "No event results, since the booth never opened. The value of the project is in the preparation: a complete, reusable plan covering design, merchandise, activation and communication.",
-        vi: "Không có kết quả sự kiện vì gian hàng chưa mở cửa. Giá trị của dự án nằm ở khâu chuẩn bị: một kế hoạch hoàn chỉnh, có thể tái sử dụng, gồm thiết kế, hàng hóa, activation và truyền thông."
-      },
-      forecast: {
-        label: { en: "Business case (planned, not achieved)", vi: "Bài toán kinh doanh (dự kiến, chưa thực hiện)" },
-        note: {
-          en: "How the plan was built to be judged: expected revenue, cost and branding impact. The booth never opened, so none of this was achieved. Real figures are internal to PNJ, so everything below is an illustrative model with changed numbers that keeps the structure and the logic of the original plan.",
-          vi: "Cách kế hoạch được xây dựng để đánh giá: doanh thu, chi phí và hiệu quả thương hiệu kỳ vọng. Gian hàng chưa từng mở cửa nên không có số nào dưới đây đã đạt được. Số liệu thật là thông tin nội bộ của PNJ, vì vậy toàn bộ bên dưới là mô hình minh họa với số đã thay đổi, giữ nguyên cấu trúc và logic của kế hoạch gốc."
-        },
-        kpis: [
-          { v: "≈ 17%", l: { en: "Cost to revenue (illustrative)", vi: "Chi phí trên doanh thu (minh họa)" } },
-          { v: "≈ 25%", l: { en: "Visitors expected to stop at the booth", vi: "Khách tham quan dự kiến ghé gian hàng" } },
-          { v: "> 50%", l: { en: "Booth visitors joining the activation", vi: "Khách ghé booth tham gia activation" } },
-          { v: "2–3%", l: { en: "Booth visitors expected to buy", vi: "Khách ghé booth dự kiến mua hàng" } },
-          { v: "> 50%", l: { en: "Buyers new to PNJ", vi: "Người mua là khách hàng mới của PNJ" } }
-        ],
-        tables: [
-          { title: { en: "Where the revenue was expected to come from (illustrative)", vi: "Doanh thu dự kiến đến từ đâu (minh họa)" },
-            cols: [{ en: "Revenue source", vi: "Nguồn doanh thu" }, { en: "Share of forecast", vi: "Tỷ trọng dự kiến" }, { en: "Logic", vi: "Cơ sở tính" }],
-            rows: [
-              [{ en: "Booth sales during the two days", vi: "Bán hàng tại booth trong hai ngày" }, "~40%", { en: "Visitors × booth traffic × conversion × average bill, led by wedding rings priced in the mid segment", vi: "Số khách × tỷ lệ ghé booth × tỷ lệ mua × giá trị hóa đơn trung bình, dẫn dắt bởi nhẫn cưới phân khúc tầm trung" }],
-              [{ en: "Purchases driven by the event voucher", vi: "Mua hàng nhờ voucher từ sự kiện" }, "~30%", { en: "Vouchers handed out at the event and redeemed by returning customers in stores", vi: "Voucher phát tại sự kiện, khách quay lại cửa hàng sử dụng" }],
-              [{ en: "Base-scheme gold jewelry", vi: "Trang sức vàng theo scheme nền" }, "~30%", { en: "Customers brought in by the event who buy under the regular offer", vi: "Khách được kéo về từ sự kiện, mua theo ưu đãi nền" }]
-            ],
-            note: { en: "Illustrative percentages. The plan also set quality targets: wedding categories as the large majority of booth revenue, and a share of buyers closing on the event days themselves.", vi: "Tỷ lệ % minh họa. Kế hoạch còn đặt chỉ tiêu chất lượng: nhóm hàng cưới chiếm tuyệt đại đa số doanh thu booth, và một phần khách chốt mua ngay trong ngày sự kiện." } },
-          { title: { en: "Where the money was planned to go (illustrative)", vi: "Chi phí dự kiến dùng vào đâu (minh họa)" },
-            cols: [{ en: "Cost group", vi: "Nhóm chi phí" }, { en: "Share of total cost", vi: "Tỷ trọng chi phí" }, { en: "Covers", vi: "Bao gồm" }],
-            rows: [
-              [{ en: "Booth rental and build", vi: "Thuê và thi công gian hàng" }, "~55%", { en: "Space, construction to the approved layout", vi: "Mặt bằng, thi công theo layout đã duyệt" }],
-              [{ en: "Communication and gifts", vi: "Truyền thông và quà tặng" }, "~20%", { en: "Media ads, display setup, activation and check-in gifts, contingency", vi: "Quảng cáo, setup quầy tủ, activation và quà check-in, dự phòng" }],
-              [{ en: "Promotion cost", vi: "Chi phí khuyến mãi" }, "~25%", { en: "Vouchers and offers redeemed by buyers", vi: "Voucher và ưu đãi dành cho người mua" }]
-            ],
-            note: { en: "The plan set the target cost-to-revenue ratio between the leaner and the heavier of two earlier wedding fairs I had reviewed, and kept a contingency line so the budget could flex with how the event unfolded.", vi: "Kế hoạch đặt chỉ tiêu chi phí trên doanh thu nằm giữa hai hội chợ cưới trước đó mà tôi đã rà soát (một hiệu quả hơn, một nặng chi phí hơn), và giữ khoản dự phòng để ngân sách linh hoạt theo diễn biến sự kiện." } },
-          { title: { en: "Branding impact: what I planned to measure", vi: "Hiệu quả thương hiệu: những gì tôi định đo" },
-            cols: [{ en: "Goal", vi: "Mục tiêu" }, { en: "Touchpoint", vi: "Điểm chạm" }, { en: "Measure", vi: "Chỉ số đo" }],
-            rows: [
-              [{ en: "Be seen by the right couples early", vi: "Được đúng cặp đôi nhìn thấy sớm" }, { en: "Organizer's channels, local ads within 7 km of two nearby stores, short video", vi: "Kênh của ban tổ chức, quảng cáo địa phương bán kính 7 km quanh hai cửa hàng gần địa điểm, video ngắn" }, { en: "Reach, sign-ups through the event landing page", vi: "Lượt tiếp cận, đăng ký qua landing page sự kiện" }],
-              [{ en: "Make the booth a place people stop at", vi: "Biến booth thành điểm dừng chân" }, { en: "Front-facing activation, wedding gate photo spot, try-on area", vi: "Activation mặt tiền, cổng cưới check-in, khu thử nhẫn" }, { en: "Booth traffic, activation participation, photos shared", vi: "Lượt ghé booth, lượt tham gia activation, ảnh được chia sẻ" }],
-              [{ en: "Stay visible beyond the booth", vi: "Hiện diện vượt ra ngoài booth" }, { en: "Gift sponsorship for the on-stage lucky draw, LED screens, livestream", vi: "Tài trợ quà cho phần bốc thăm trên sân khấu, màn LED, livestream" }, { en: "Mentions and views across the event program", vi: "Lượt nhắc tên và lượt xem trong chương trình sự kiện" }],
-              [{ en: "Turn interest into follow-up", vi: "Biến quan tâm thành chăm sóc tiếp" }, { en: "QR sign-up, data shared back by the organizer, store follow-up", vi: "Đăng ký QR, dữ liệu ban tổ chức gửi lại, cửa hàng chăm sóc tiếp" }, { en: "Leads collected, share who are new customers, store visits afterwards", vi: "Số lead thu được, tỷ lệ khách mới, lượt khách đến cửa hàng sau sự kiện" }]
-            ] },
-          { title: { en: "What the event itself reported (organizer's figures, not PNJ's)", vi: "Sự kiện thực tế đã công bố (số liệu của ban tổ chức, không phải của PNJ)" },
-            cols: [{ en: "Metric", vi: "Chỉ số" }, { en: "Reported", vi: "Công bố" }],
-            rows: [
-              [{ en: "Visitor registrations", vi: "Đăng ký tham quan" }, "4,107"],
-              [{ en: "Couples and family groups visiting", vi: "Cặp đôi, nhóm gia đình tham quan" }, "1,928"],
-              [{ en: "Visits over the two days", vi: "Lượt tham quan trong hai ngày" }, "4,023"],
-              [{ en: "Stage sessions · free make-up tests", vi: "Phiên sân khấu · phiên make-up test miễn phí" }, "15 · 71"]
-            ],
-            note: { en: "Source: post-show report published by the organizer, WEX – Wedding Expo (facebook.com/weddingexpo.vn), August 2026. Attendance came in above the “more than 3,000” visitors the plan was built on, which suggests the traffic assumption was a cautious one. It says nothing certain about what PNJ's own booth would have sold.", vi: "Nguồn: báo cáo sau sự kiện do ban tổ chức WEX – Wedding Expo công bố (facebook.com/weddingexpo.vn), tháng 8/2026. Lượng khách thực tế cao hơn mức “hơn 3.000” mà kế hoạch dựa vào, cho thấy giả định về lượng khách khá thận trọng. Điều này không đảm bảo điều gì về doanh số gian hàng PNJ nếu tham gia." } }
-        ]
+        en: "No PNJ results, since the booth never opened. The value of the project is in the preparation: a complete plan that covers design, merchandise, games, offers, media and the business case, built so it could be judged by numbers once the event ran.",
+        vi: "Không có kết quả của PNJ vì gian hàng chưa mở cửa. Giá trị của dự án nằm ở khâu chuẩn bị: một kế hoạch hoàn chỉnh gồm thiết kế, hàng hóa, trò chơi, ưu đãi, truyền thông và bài toán kinh doanh, được xây để có thể đánh giá bằng số liệu khi sự kiện diễn ra."
       },
       learned: {
         en: "Not every plan reaches the event floor, and that is part of event work. What I take from it: keep decisions, vendor commitments and design files organized so a plan can be paused, changed or picked up again quickly, and communicate a cancellation clearly to every partner involved.",
         vi: "Không phải kế hoạch nào cũng đến được ngày diễn ra, và đó là một phần của công việc sự kiện. Điều tôi rút ra: giữ các quyết định, cam kết với đối tác và file thiết kế gọn gàng để có thể tạm dừng, điều chỉnh hoặc khởi động lại nhanh, và thông báo việc hủy rõ ràng với mọi bên liên quan."
       },
-      sections: [
-        { label: { en: "The event (organizer's material)", vi: "Sự kiện thực tế (tư liệu của ban tổ chức)" },
-          text: { en: "Cover image of the organizer's fanpage, WEX – Wedding Expo (facebook.com/weddingexpo.vn), shown for the atmosphere of the event. It is the organizer's own material. PNJ did not take part, so nothing in it is a PNJ booth.", vi: "Ảnh bìa fanpage của ban tổ chức WEX – Wedding Expo (facebook.com/weddingexpo.vn), dùng để minh họa không khí sự kiện. Đây là tư liệu của ban tổ chức. PNJ không tham gia nên không có gian hàng nào trong ảnh là của PNJ." },
-          images: ["assets/work/wedding-expo/wex-banner.jpg"] },
-        { label: { en: "Booth design renders", vi: "Phối cảnh thiết kế gian hàng" },
-          text: { en: "3D design renders prepared for the booth. These are design visuals, not photos of the event. Two options for the gateway décor were developed: a flower arch (first) and a large bow with a red ribbon (second).", vi: "Phối cảnh 3D thiết kế cho gian hàng. Đây là hình thiết kế, không phải ảnh chụp tại sự kiện. Cổng trang trí có hai phương án: vòm hoa (hình đầu) và nơ lớn kèm ruy băng đỏ (hình thứ hai)." },
-          images: ["assets/work/wedding-expo/front-arch.jpg", "assets/work/wedding-expo/front-bow.jpg", "assets/work/wedding-expo/iso.jpg"] },
-        { label: { en: "Booth layout", vi: "Mặt bằng bố trí gian hàng" },
-          text: { en: "Floor plan of the booth: display cabinets along three sides, a wedding-gate photo spot and an activation corner at the front. The layout was still open to change to fit the program.", vi: "Mặt bằng gian hàng: tủ trưng bày ba mặt, cổng cưới để check-in và góc activation phía trước. Bố cục còn có thể điều chỉnh cho phù hợp với chương trình." },
-          images: ["assets/work/wedding-expo/floor.jpg"] }
+      story: [
+        { id: "why", label: { en: "Why join, and what for", vi: "Vì sao tham gia và nhằm mục tiêu gì" },
+          lead: { en: "Wedding fairs are where many couples compare brands side by side before they decide. Two earlier wedding fairs I reviewed showed that the right audience matters more than the size of the crowd, that a booth needs a reason for visitors to stay, and that offers must also work for younger couples buying simple rings.", vi: "Triển lãm cưới là nơi nhiều cặp đôi so sánh các thương hiệu cạnh nhau trước khi quyết định. Hai hội chợ cưới trước đó mà tôi rà soát cho thấy đúng tệp khách quan trọng hơn lượng người đông, gian hàng cần có lý do để khách ở lại, và ưu đãi phải phù hợp cả với các cặp đôi trẻ mua nhẫn cưới đơn giản." },
+          blocks: [
+            { t: "cards", cols: 3, items: [
+              { k: { en: "Business", vi: "Kinh doanh" }, h: { en: "Win new couples for the wedding season", vi: "Tìm khách cưới mới cho mùa cưới" }, p: { en: "Reach and convert couples who are not PNJ customers yet, and send more wedding-category traffic to stores in the strongest season of the year.", vi: "Tiếp cận và chuyển đổi các cặp đôi chưa là khách của PNJ, kéo thêm khách ngành hàng cưới về cửa hàng vào mùa cao điểm của năm." } },
+              { k: { en: "Marketing", vi: "Marketing" }, h: { en: "Be in front of the right couples", vi: "Có mặt trước đúng cặp đôi" }, p: { en: "Raise coverage among couples with a real wedding need in HCMC, and strengthen buying habits for wedding rings and wedding jewelry during their preparation.", vi: "Tăng độ phủ với nhóm có nhu cầu cưới thực tế tại TP.HCM, củng cố hành vi mua nhẫn cưới và trang sức cưới trong thời gian chuẩn bị cưới." } },
+              { k: { en: "Communication", vi: "Truyền thông" }, h: { en: "One message: a lifetime together", vi: "Một thông điệp: một đời bên nhau" }, p: { en: "“Một đôi nhẫn cưới, một đời bên nhau”, and awareness of the new wedding-ring collections, carried through the booth, the games and the media.", vi: "“Một đôi nhẫn cưới, một đời bên nhau”, cùng nhận biết về các bộ sưu tập nhẫn cưới mới, xuyên suốt từ gian hàng, trò chơi đến truyền thông." } }
+            ] },
+            { t: "cards", cols: 2, items: [
+              { k: { en: "Who the booth is for", vi: "Gian hàng dành cho ai" }, h: { en: "The Lovers · about 80%", vi: "Cặp đôi sắp cưới · khoảng 80%" }, p: { en: "Couples preparing to marry, mostly aged 23–35 with a middle to upper income. They look for a special experience, compare brands and prices, and are swayed by offers and added value.", vi: "Các cặp đôi chuẩn bị kết hôn, chủ yếu 23–35 tuổi, thu nhập trung bình đến khá. Họ tìm trải nghiệm đặc biệt, so sánh thương hiệu và giá, và bị tác động bởi ưu đãi và giá trị tặng thêm." } },
+              { k: { en: "Who the booth is for", vi: "Gian hàng dành cho ai" }, h: { en: "Parents and close relatives · about 20%", vi: "Phụ huynh, họ hàng thân thiết · khoảng 20%" }, p: { en: "The people who join the wedding purchase and often buy larger wedding jewelry. They want personal, refined advice and care about trust and price.", vi: "Những người cùng tham gia quyết định mua và thường mua trang sức cưới giá trị lớn hơn. Họ cần được tư vấn cá nhân, tinh tế, và quan tâm đến uy tín và giá." } }
+            ] }
+          ] },
+        { id: "strategy", label: { en: "Strategy in three steps", vi: "Chiến lược ba bước" },
+          lead: { en: "The plan follows the visitor from first notice to purchase, with one goal and a few concrete tools for each step.", vi: "Kế hoạch đi theo hành trình của khách từ lúc biết đến lúc mua, mỗi bước có một mục tiêu và vài công cụ cụ thể." },
+          blocks: [
+            { t: "steps", items: [
+              { h: { en: "Reach", vi: "Tiếp cận" }, p: { en: "Bring the right couples to the booth instead of waiting for the organizer's crowd.", vi: "Chủ động kéo đúng cặp đôi về gian hàng thay vì chờ lượng khách của ban tổ chức." }, ul: [
+                { en: "Pre-event media and local ads within 7 km of two nearby stores", vi: "Truyền thông trước sự kiện và quảng cáo địa phương bán kính 7 km quanh hai cửa hàng gần địa điểm" },
+                { en: "An online wedding fair to collect leads early", vi: "Wedding fair online để gom lead từ sớm" },
+                { en: "Door gift, LED screens and livestream pulling visitors to the booth", vi: "Door gift, màn LED và livestream kéo khách về gian hàng" }
+              ] },
+              { h: { en: "Consider", vi: "Cân nhắc" }, p: { en: "Make the booth a space to experience the collections, not only a place to sell.", vi: "Biến gian hàng thành không gian trải nghiệm các bộ sưu tập, không chỉ là nơi bán hàng." }, ul: [
+                { en: "Games that keep couples at the booth and let them try rings", vi: "Trò chơi giữ chân cặp đôi và cho thử nhẫn" },
+                { en: "Consultants tell the story behind each collection", vi: "Tư vấn viên kể câu chuyện của từng bộ sưu tập" },
+                { en: "Free jewelry cleaning, a try-on area and a photo spot", vi: "Làm sạch trang sức miễn phí, khu thử nhẫn và điểm check-in" }
+              ] },
+              { h: { en: "Convert", vi: "Chuyển đổi" }, p: { en: "Give a reason to buy now, through limited offers and small emotional gifts.", vi: "Tạo lý do mua ngay bằng ưu đãi giới hạn và những món quà nhỏ giàu cảm xúc." }, ul: [
+                { en: "Tiered offer by bill value, with an extra for bills that include a wedding ring", vi: "Ưu đãi nhiều tầng theo giá trị hóa đơn, cộng thêm cho hóa đơn có nhẫn cưới" },
+                { en: "An event voucher for the whole visit, valid for about two months", vi: "Voucher sự kiện cho toàn bộ khách tham quan, dùng được khoảng hai tháng" },
+                { en: "Gifts that match the moment: couple gifts, a Disney gift on selected bills", vi: "Quà tặng hợp khoảnh khắc: quà cho cặp đôi, quà Disney cho hóa đơn đủ điều kiện" }
+              ] }
+            ] }
+          ] },
+        { id: "booth", label: { en: "The booth", vi: "Gian hàng" },
+          lead: { en: "A romantic, modern booth built around a wedding gate and a clear way through: discover, try, consult, buy. Design renders below, with two options for the gateway décor.", vi: "Gian hàng lãng mạn, hiện đại xoay quanh cổng cưới và một lối đi rõ ràng: khám phá, thử, tư vấn, chốt đơn. Phối cảnh thiết kế bên dưới, với hai phương án trang trí cổng." },
+          blocks: [
+            { t: "media", imgs: ["assets/work/wedding-expo/front-arch.jpg", "assets/work/wedding-expo/front-bow.jpg"], cap: { en: "Design renders (not photos of an event): flower arch option on the left, large bow with red ribbon on the right.", vi: "Phối cảnh thiết kế (không phải ảnh sự kiện): phương án vòm hoa bên trái, nơ lớn kèm ruy băng đỏ bên phải." } },
+            { t: "split", img: "assets/work/wedding-expo/iso.jpg", cap: { en: "Design render from above.", vi: "Phối cảnh nhìn từ trên cao." }, body: [
+              { h: { en: "Design direction", vi: "Định hướng thiết kế" }, ul: [
+                { en: "Idea: a space inspired by the wedding ribbon, wrapping around the booth like a promise, honoring the moment rings are exchanged", vi: "Ý tưởng: không gian lấy cảm hứng từ dải nơ cưới, ôm lấy gian hàng như một lời hứa, tôn vinh khoảnh khắc trao nhẫn" },
+                { en: "Colors: deep blue, sky blue and beige/white in roughly equal parts, red only as a small accent", vi: "Màu sắc: xanh đậm, xanh nhạt và be/trắng với tỷ trọng gần ngang nhau, màu đỏ chỉ làm điểm nhấn nhỏ" },
+                { en: "Materials: satin, PNJ gold metal, pearls, glass, acrylic and fabric flowers, with soft lighting on cabinets and podiums", vi: "Chất liệu: lụa satin, kim loại vàng PNJ, ngọc trai, kính, acrylic và hoa vải, ánh sáng dịu trên tủ và podium" }
+              ] },
+              { h: { en: "Rules I set for the designers", vi: "Nguyên tắc tôi đặt cho đơn vị thiết kế" }, ul: [
+                { en: "No symmetrical gate, no single material, never without lighting", vi: "Không bố cục cổng đối xứng, không chỉ một chất liệu, không thiếu ánh sáng" },
+                { en: "Keep red minimal and use no more than three main flower types", vi: "Hạn chế màu đỏ và không quá ba loại hoa chủ đạo" },
+                { en: "Keep the walkway clear so the journey is never blocked", vi: "Giữ lối đi thông thoáng để hành trình khách không bị chắn" }
+              ] }
+            ] },
+            { t: "split", reverse: true, img: "assets/work/wedding-expo/floor.jpg", cap: { en: "Booth floor plan (dimensions in millimetres). The layout could still change to fit the program.", vi: "Mặt bằng gian hàng. Bố cục còn có thể điều chỉnh cho phù hợp chương trình." }, body: [
+              { h: { en: "How the space works", vi: "Không gian vận hành thế nào" }, ul: [
+                { en: "Four standard stalls joined into one booth with three open sides: two face the main aisle and one faces the stage entrance", vi: "Bốn gian tiêu chuẩn gộp thành một booth ba mặt thoáng: hai mặt giáp lối đi chính, một mặt giáp lối vào sảnh sân khấu" },
+                { en: "Six display cabinets and two podiums, on a blue carpet floor", vi: "Sáu tủ trưng bày và hai podium, trên sàn trải thảm xanh" },
+                { en: "The wedding gate and an activation corner sit at the front to pull people in; consultation and cabinets are behind", vi: "Cổng cưới và góc activation ở phía trước để kéo khách vào; khu tư vấn và tủ nằm phía sau" }
+              ] },
+              { h: { en: "What goes in the cabinets", vi: "Trưng bày gì trong tủ" }, ul: [
+                { en: "Two cabinets for the wedding collections, two for wedding rings (Phu Thê, Tơ Hồng and others)", vi: "Hai tủ cho các bộ sưu tập cưới, hai tủ nhẫn cưới (Phu Thê, Tơ Hồng và các dòng khác)" },
+                { en: "One for Disney by PNJ, one for proposal rings (Only You) and diamond jewelry", vi: "Một tủ Disney by PNJ, một tủ nhẫn cầu hôn (Only You) và trang sức kim cương" },
+                { en: "Two podiums for the large wedding sets", vi: "Hai podium cho các bộ trang sức cưới lớn" }
+              ] }
+            ] },
+            { t: "bars", title: { en: "Merchandise mix by segment (illustrative)", vi: "Cơ cấu hàng hóa theo phân khúc (minh họa)" }, items: [
+              { l: { en: "Wedding rings, entry price band", vi: "Nhẫn cưới, phân khúc giá phổ thông" }, v: 25 },
+              { l: { en: "Wedding rings, upper price band", vi: "Nhẫn cưới, phân khúc giá cao hơn" }, v: 20 },
+              { l: { en: "Wedding jewelry sets (all price bands)", vi: "Trang sức cưới (mọi phân khúc giá)" }, v: 35 },
+              { l: { en: "Proposal rings", vi: "Nhẫn cầu hôn" }, v: 10 },
+              { l: { en: "Non-wedding pieces", vi: "Sản phẩm ngoài ngành cưới" }, v: 10 }
+            ], note: { en: "The plan led with rings in the entry and middle price bands, the range most couples at earlier fairs asked about.", vi: "Kế hoạch ưu tiên nhẫn cưới ở phân khúc giá phổ thông và tầm trung, nhóm mà phần lớn cặp đôi tại các hội chợ trước quan tâm." } }
+          ] },
+        { id: "games", label: { en: "Games and activation", vi: "Trò chơi và activation" },
+          lead: { en: "Under the message “One wedding ring, a lifetime together”, every game ends the same way: the couple tries a ring, takes a photo at the wedding gate and leaves their details by QR.", vi: "Dưới thông điệp “Một đôi nhẫn cưới, một đời bên nhau”, mọi trò chơi đều kết thúc giống nhau: cặp đôi thử nhẫn, chụp ảnh tại cổng cưới và để lại thông tin qua QR." },
+          blocks: [
+            { t: "game", items: [
+              { k: { en: "Game 1", vi: "Trò chơi 1" }, h: { en: "Find the matching pair", vi: "Tìm cặp nhẫn matching" }, steps: [
+                { en: "Scan the QR code, fill in the landing page to join and win gifts", vi: "Quét QR, điền thông tin trên landing page để tham gia và nhận quà" },
+                { en: "Flip cards to find the two rings that match as a pair, from the wedding collections", vi: "Lật tìm hai chiếc nhẫn matching thành một cặp, thuộc các bộ sưu tập nhẫn cưới" },
+                { en: "A consultant tells the story of the pair and suggests suitable offers", vi: "Tư vấn viên kể câu chuyện của cặp nhẫn và gợi ý ưu đãi phù hợp" },
+                { en: "Try the pair on and take a photo at the wedding gate", vi: "Thử đôi nhẫn vừa tìm được và chụp ảnh tại cổng cưới" },
+                { en: "Draw or spin for a gift and an event voucher", vi: "Bốc thăm hoặc quay ngẫu nhiên nhận quà và voucher sự kiện" }
+              ] },
+              { k: { en: "Game 2", vi: "Trò chơi 2" }, h: { en: "Mystery wedding-ring box", vi: "Hộp bí ẩn “Cặp nhẫn cưới”" }, steps: [
+                { en: "Scan the QR code and fill in the landing page to join", vi: "Quét QR và điền landing page để tham gia" },
+                { en: "Pick a mystery box with a featured ring pair printed on it; a random gift is inside", vi: "Chọn một hộp bí ẩn có in hình cặp nhẫn nổi bật, bên trong là quà tặng ngẫu nhiên" },
+                { en: "Try the pair printed on the box and take a photo at the wedding gate, with consultant advice", vi: "Thử đôi nhẫn in trên hộp, chụp ảnh tại cổng cưới, kèm tư vấn của tư vấn viên" }
+              ] }
+            ] },
+            { t: "cards", cols: 3, items: [
+              { k: { en: "Gifts", vi: "Quà tặng" }, h: { en: "Small, romantic, useful", vi: "Nhỏ, lãng mạn, hữu ích" }, p: { en: "Movie tickets, plush toys, couple keychains and vouchers. Final gifts were being checked and approved in parallel with the plan.", vi: "Vé xem phim, gấu bông, móc khóa đôi và voucher. Quà thực tế được kiểm tra và trình duyệt song song với kế hoạch." } },
+              { k: { en: "Data", vi: "Dữ liệu" }, h: { en: "QR sign-up on a landing page", vi: "Đăng ký QR trên landing page" }, p: { en: "Every player becomes a lead. Details go to the stores so consultants can invite them in the same or the next day.", vi: "Mỗi người chơi trở thành một lead. Thông tin chuyển cho cửa hàng để tư vấn viên mời khách ngay trong ngày hoặc hôm sau." } },
+              { k: { en: "Free service", vi: "Dịch vụ miễn phí" }, h: { en: "Jewelry cleaning", vi: "Làm sạch trang sức" }, p: { en: "Free for everyone at the event: a simple reason to step in, and a natural start for a conversation.", vi: "Miễn phí cho mọi khách tại sự kiện: một lý do đơn giản để bước vào, và là cách mở đầu câu chuyện tự nhiên." } }
+            ] }
+          ] },
+        { id: "offers", label: { en: "Offers", vi: "Ưu đãi" },
+          lead: { en: "Two offers with different jobs. One rewards a bigger basket at the booth; the other brings the whole visit back to stores. Percentages are illustrative.", vi: "Hai ưu đãi với hai nhiệm vụ khác nhau. Một cái thưởng cho giỏ hàng lớn ngay tại booth; cái kia kéo toàn bộ lượt khách quay lại cửa hàng. Tỷ lệ % mang tính minh họa." },
+          blocks: [
+            { t: "offer", items: [
+              { k: { en: "Offer 1 · at the booth", vi: "Ưu đãi 1 · tại booth" }, h: { en: "A couples' offer by bill value", vi: "Ưu đãi dành cho cặp đôi theo hóa đơn" }, rows: [
+                { l: { en: "Mid-value bill", vi: "Hóa đơn tầm trung" }, v: { en: "Around 5–8% back as a discount", vi: "Giảm khoảng 5–8% giá trị hóa đơn" } },
+                { l: { en: "High-value bill", vi: "Hóa đơn giá trị lớn" }, v: { en: "Around 10–14% back, a higher tier", vi: "Giảm khoảng 10–14%, bậc cao hơn" } },
+                { l: { en: "Bill with a wedding ring", vi: "Hóa đơn có nhẫn cưới" }, v: { en: "A step higher in each tier", vi: "Cao hơn một bậc ở mỗi mức" } },
+                { l: { en: "Bill with Disney jewelry", vi: "Hóa đơn có trang sức Disney" }, v: { en: "An extra Disney gift", vi: "Tặng thêm quà Disney" } }
+              ], rules: [
+                { en: "Event days only, for bills at the booth", vi: "Chỉ trong hai ngày sự kiện, cho hóa đơn tại booth" },
+                { en: "Not combined with other offers or the loyalty policy; some gold categories excluded", vi: "Không cộng dồn với ưu đãi khác hoặc chính sách thân thiết; loại trừ một số nhóm vàng" }
+              ] },
+              { k: { en: "Offer 2 · for every visitor", vi: "Ưu đãi 2 · cho mọi khách tham quan" }, h: { en: "An event voucher", vi: "Voucher sự kiện" }, rows: [
+                { l: { en: "New customers", vi: "Khách hàng mới" }, v: { en: "Around 10–15% off, the highest level", vi: "Giảm khoảng 10–15%, mức cao nhất" } },
+                { l: { en: "Returning customers", vi: "Khách hàng cũ" }, v: { en: "A lower level, around 7–12% off", vi: "Mức thấp hơn, giảm khoảng 7–12%" } },
+                { l: { en: "Validity", vi: "Thời hạn" }, v: { en: "About two months, redeemed in stores", vi: "Khoảng hai tháng, dùng tại cửa hàng" } },
+                { l: { en: "How it is used", vi: "Cách dùng" }, v: { en: "Handed to the consultant and deducted from the bill", vi: "Đưa cho tư vấn viên và trừ trực tiếp vào hóa đơn" } }
+              ], rules: [
+                { en: "No cash value; not combined with other promotions", vi: "Không quy đổi tiền mặt; không áp dụng chung với khuyến mãi khác" },
+                { en: "Works with installments, prize draws and e-code gifts", vi: "Dùng được cùng trả góp, rút thăm và quà e-code" }
+              ] }
+            ] },
+            { t: "note", text: { en: "Gift sponsorship: the voucher was also offered to the organizer as a prize for the on-stage lucky draw, so PNJ stays visible across the program and not only at the booth.", vi: "Tài trợ quà: voucher cũng được đưa cho ban tổ chức làm giải thưởng cho phần bốc thăm trên sân khấu, để PNJ hiện diện xuyên suốt chương trình chứ không chỉ tại gian hàng." } }
+          ] },
+        { id: "media", label: { en: "Tools to bring visitors in", vi: "Công cụ kéo khách theo từng giai đoạn" },
+          lead: { en: "The plan did not rely on the organizer's traffic alone. Each stage has its own tool and its own measure.", vi: "Kế hoạch không chỉ dựa vào lượng khách của ban tổ chức. Mỗi giai đoạn có công cụ và chỉ số đo riêng." },
+          blocks: [
+            { t: "phases", items: [
+              { k: { en: "Before", vi: "Trước sự kiện" }, ul: [
+                { en: "Organizer's teasers and event information on their channels", vi: "Teaser và thông tin sự kiện trên kênh của ban tổ chức" },
+                { en: "Local ads within 7 km of two nearby stores, with a QR to a landing page", vi: "Quảng cáo địa phương bán kính 7 km quanh hai cửa hàng gần địa điểm, kèm QR về landing page" },
+                { en: "Short video about PNJ at the event on store fanpages", vi: "Video ngắn giới thiệu PNJ tại sự kiện trên fanpage cửa hàng" },
+                { en: "Online wedding fair: livestream, digital showcase, online booking to collect leads early", vi: "Wedding fair online: livestream, digital showcase, đặt lịch tư vấn online để gom lead sớm" }
+              ], m: { en: "Reach · landing-page sign-ups", vi: "Lượt tiếp cận · đăng ký landing page" } },
+              { k: { en: "During", vi: "Trong sự kiện" }, ul: [
+                { en: "Livestream and real-time stories from the venue", vi: "Livestream và story thời gian thực tại sự kiện" },
+                { en: "LED screens, banners, backdrop and door gift at check-in areas", vi: "Màn LED, banner, backdrop và door gift tại khu check-in" },
+                { en: "Photo spot designed so couples share it on their own", vi: "Điểm chụp ảnh được thiết kế để cặp đôi tự chia sẻ" },
+                { en: "Gift sponsorship in the on-stage lucky draw", vi: "Tài trợ quà trong phần bốc thăm trên sân khấu" }
+              ], m: { en: "Booth traffic · game participation · photos shared", vi: "Lượt ghé booth · tham gia trò chơi · ảnh chia sẻ" } },
+              { k: { en: "After", vi: "Sau sự kiện" }, ul: [
+                { en: "Organizer sends the visitor data; PNJ's leads go to stores", vi: "Ban tổ chức gửi dữ liệu khách; lead của PNJ chuyển về cửa hàng" },
+                { en: "Consultants invite couples to a store visit within one or two days", vi: "Tư vấn viên mời cặp đôi đến cửa hàng trong một đến hai ngày" },
+                { en: "Retargeting and lead nurturing, and a recap on the nearest store fanpage", vi: "Retarget, nuôi dưỡng lead và recap trên fanpage cửa hàng gần nhất" }
+              ], m: { en: "Leads · share of new customers · store visits", vi: "Số lead · tỷ lệ khách mới · lượt đến cửa hàng" } }
+            ] }
+          ] },
+        { id: "case", label: { en: "The business case", vi: "Bài toán kinh doanh" },
+          lead: { en: "How the plan was built to be judged. The booth never opened, so none of this was achieved. Real figures are internal to PNJ, so everything here is an illustrative model with changed numbers that keeps the structure and logic of the original.", vi: "Cách kế hoạch được xây để đánh giá. Gian hàng chưa từng mở cửa nên không có số nào dưới đây đã đạt được. Số liệu thật là thông tin nội bộ của PNJ, nên toàn bộ ở đây là mô hình minh họa với số đã thay đổi, giữ nguyên cấu trúc và logic của bản gốc." },
+          blocks: [
+            { t: "tiles", items: [
+              { v: "≈ 17%", l: { en: "Cost to revenue", vi: "Chi phí trên doanh thu" } },
+              { v: "≈ 25%", l: { en: "Visitors expected to stop at the booth", vi: "Khách tham quan dự kiến ghé gian hàng" } },
+              { v: "> 50%", l: { en: "Booth visitors joining a game", vi: "Khách ghé booth tham gia trò chơi" } },
+              { v: "2–3%", l: { en: "Booth visitors expected to buy", vi: "Khách ghé booth dự kiến mua hàng" } },
+              { v: "> 50%", l: { en: "Buyers new to PNJ", vi: "Người mua là khách mới của PNJ" } }
+            ] },
+            { t: "twobars", items: [
+              { title: { en: "Where revenue was expected to come from", vi: "Doanh thu dự kiến đến từ đâu" }, rows: [
+                { l: { en: "Booth sales over the two days", vi: "Bán hàng tại booth trong hai ngày" }, v: 40 },
+                { l: { en: "Purchases driven by the event voucher", vi: "Mua hàng nhờ voucher sự kiện" }, v: 30 },
+                { l: { en: "Base-scheme gold jewelry bought by visitors", vi: "Trang sức vàng theo scheme nền" }, v: 30 }
+              ], note: { en: "Booth sales = visitors × booth traffic × conversion × average bill. Quality targets: wedding categories as the large majority of booth revenue, and a share of buyers closing on the event days.", vi: "Doanh thu booth = số khách × tỷ lệ ghé booth × tỷ lệ mua × giá trị hóa đơn trung bình. Chỉ tiêu chất lượng: nhóm hàng cưới chiếm đa số doanh thu booth và một phần khách chốt mua ngay trong hai ngày." } },
+              { title: { en: "Where the money was planned to go", vi: "Chi phí dự kiến dùng vào đâu" }, rows: [
+                { l: { en: "Booth rental and build", vi: "Thuê và thi công gian hàng" }, v: 55 },
+                { l: { en: "Media, games, gifts and contingency", vi: "Truyền thông, trò chơi, quà tặng và dự phòng" }, v: 20 },
+                { l: { en: "Promotion cost (vouchers and offers)", vi: "Chi phí khuyến mãi (voucher, ưu đãi)" }, v: 25 }
+              ], note: { en: "The target cost-to-revenue sat between the leaner and the heavier of two earlier fairs I had reviewed, with a contingency line so the budget could flex.", vi: "Chỉ tiêu chi phí trên doanh thu nằm giữa hai hội chợ trước mà tôi đã rà soát (một hiệu quả hơn, một nặng chi phí hơn), kèm khoản dự phòng để ngân sách linh hoạt." } }
+            ] },
+            { t: "cards", cols: 4, items: [
+              { k: { en: "Branding", vi: "Thương hiệu" }, h: { en: "Be seen early", vi: "Được thấy sớm" }, p: { en: "Measured by reach and landing-page sign-ups before the event.", vi: "Đo bằng lượt tiếp cận và đăng ký landing page trước sự kiện." } },
+              { k: { en: "Branding", vi: "Thương hiệu" }, h: { en: "A place people stop at", vi: "Điểm dừng chân" }, p: { en: "Measured by booth traffic, game participation and photos shared.", vi: "Đo bằng lượt ghé booth, lượt chơi và ảnh được chia sẻ." } },
+              { k: { en: "Branding", vi: "Thương hiệu" }, h: { en: "Visible beyond the booth", vi: "Hiện diện ngoài booth" }, p: { en: "Measured by mentions and views through the stage program, LED and livestream.", vi: "Đo bằng lượt nhắc tên và lượt xem qua sân khấu, màn LED và livestream." } },
+              { k: { en: "Branding", vi: "Thương hiệu" }, h: { en: "Interest into follow-up", vi: "Quan tâm thành chăm sóc" }, p: { en: "Measured by leads collected, share of new customers and later store visits.", vi: "Đo bằng số lead, tỷ lệ khách mới và lượt đến cửa hàng sau sự kiện." } }
+            ] }
+          ] },
+        { id: "event", label: { en: "What the event itself reported", vi: "Sự kiện thực tế đã công bố" },
+          lead: { en: "Organizer's figures and material, not PNJ's. PNJ did not take part, so nothing here is a PNJ booth or result.", vi: "Số liệu và tư liệu của ban tổ chức, không phải của PNJ. PNJ không tham gia nên không có gian hàng hay kết quả nào ở đây là của PNJ." },
+          blocks: [
+            { t: "split", img: "assets/work/wedding-expo/wex-banner.jpg", cap: { en: "Cover image of the organizer's fanpage, WEX – Wedding Expo (facebook.com/weddingexpo.vn). The organizer's own material.", vi: "Ảnh bìa fanpage của ban tổ chức, WEX – Wedding Expo (facebook.com/weddingexpo.vn). Tư liệu của ban tổ chức." }, body: [
+              { h: { en: "Organizer's post-show report, August 2026", vi: "Báo cáo sau sự kiện của ban tổ chức, tháng 8/2026" }, tiles: [
+                { v: "4,107", l: { en: "visitor registrations", vi: "đăng ký tham quan" } },
+                { v: "1,928", l: { en: "couples and family groups", vi: "cặp đôi, nhóm gia đình" } },
+                { v: "4,023", l: { en: "visits over two days", vi: "lượt tham quan trong hai ngày" } },
+                { v: "71", l: { en: "free make-up tests", vi: "phiên make-up test miễn phí" } }
+              ] },
+              { p: { en: "Attendance came in above the “more than 3,000” visitors the plan was built on, so the traffic assumption was a cautious one. That says nothing certain about what a PNJ booth would have sold.", vi: "Lượng khách thực tế cao hơn mức “hơn 3.000” mà kế hoạch dựa vào, nên giả định lượng khách là khá thận trọng. Điều này không đảm bảo điều gì về doanh số nếu có gian hàng PNJ." } }
+            ] }
+          ] }
       ]
     },
     {
