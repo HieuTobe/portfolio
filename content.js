@@ -448,6 +448,19 @@ window.SITE = {
         tools: { en: "Booth design brief · Floor plan · Merchandise plan · Activation concept · Communication plan", vi: "Brief thiết kế gian hàng · Mặt bằng · Kế hoạch hàng hóa · Ý tưởng activation · Kế hoạch truyền thông" },
         year: { en: "Planned for 07/2026 · Status: cancelled before the event", vi: "Dự kiến 07/2026 · Tình trạng: hủy trước ngày diễn ra" }
       },
+      fields: [
+        { label: { en: "Design direction", vi: "Định hướng thiết kế" }, items: [
+          { en: "Idea: a space inspired by the wedding ribbon, wrapping around the booth like a promise, honoring the moment rings are exchanged", vi: "Ý tưởng: không gian lấy cảm hứng từ dải nơ cưới, ôm lấy gian hàng như một lời hứa, tôn vinh khoảnh khắc trao nhẫn" },
+          { en: "Mood: elegant, modern, warm and romantic", vi: "Tinh thần: thanh lịch, hiện đại, ấm áp, lãng mạn" },
+          { en: "Colors: deep blue, sky blue and beige/white in roughly equal parts, with red kept to small accents", vi: "Màu sắc: xanh đậm, xanh nhạt và be/trắng với tỷ trọng gần ngang nhau, màu đỏ chỉ làm điểm nhấn nhỏ" },
+          { en: "Materials: satin, PNJ gold metal, pearls, glass and acrylic, fabric flowers", vi: "Chất liệu: lụa satin, khung kim loại vàng PNJ, ngọc trai, kính và acrylic, hoa vải" }
+        ] },
+        { label: { en: "Customer journey in the space", vi: "Hành trình khách trong không gian" }, items: [
+          { en: "Discover → Try → Consult → Close, with two podiums at the front showing hero wedding-ring pairs", vi: "Khám phá → Thử → Tư vấn → Chốt đơn, với hai podium ở mặt tiền trưng bày cặp nhẫn cưới nổi bật" },
+          { en: "Soft lighting on the display cabinets and podiums, and lighting from below at the wedding gate", vi: "Ánh sáng dịu cho tủ trưng bày và podium, đèn chiếu từ dưới lên tại cổng cưới" },
+          { en: "Design rules I set for the booth: avoid a symmetrical gate, avoid a single material or missing lighting, keep red minimal, no more than three main flower types, and keep the walkway clear", vi: "Nguyên tắc thiết kế tôi đặt ra: tránh bố cục cổng đối xứng, tránh chỉ dùng một chất liệu hoặc thiếu ánh sáng, hạn chế màu đỏ, không quá ba loại hoa chủ đạo và giữ lối đi thông thoáng" }
+        ] }
+      ],
       problem: {
         en: "Wedding fairs are where many couples compare brands side by side before they decide. Two earlier wedding fairs I reviewed showed that the right audience matters more than the size of the crowd, and that a booth needs a reason for visitors to stay, try the rings and share their details. The plan had to reach engaged couples early in their preparation, stand out against competing jewelry brands at the same venue, and turn a visit into a lead the stores could follow up.",
         vi: "Triển lãm cưới là nơi nhiều cặp đôi so sánh các thương hiệu cạnh nhau trước khi quyết định. Qua việc rà soát hai hội chợ cưới đã tham gia trước đó, tôi thấy đúng tệp khách quan trọng hơn lượng người đông, và gian hàng cần có lý do để khách ở lại, thử nhẫn và để lại thông tin. Kế hoạch phải tiếp cận cặp đôi sớm trong quá trình chuẩn bị cưới, nổi bật giữa các thương hiệu trang sức cạnh tranh cùng địa điểm, và biến một lượt ghé thăm thành dữ liệu để cửa hàng chăm sóc tiếp."
@@ -463,6 +476,7 @@ window.SITE = {
         { en: "Designed two activation ideas: a ring-matching game and a mystery-box game, both ending in a try-on, a photo at the wedding gate and a small gift", vi: "Thiết kế hai ý tưởng activation: trò chơi tìm cặp nhẫn và trò chơi hộp quà bí ẩn, đều kết thúc bằng thử nhẫn, chụp ảnh tại cổng cưới và nhận quà nhỏ" },
         { en: "Built a QR sign-up flow to collect leads, so the stores could follow up after the event", vi: "Xây luồng đăng ký qua QR để thu thập dữ liệu khách, giúp cửa hàng chăm sóc tiếp sau sự kiện" },
         { en: "Set up a communication plan across three moments: before, during and after the event, on PNJ's own channels", vi: "Lập kế hoạch truyền thông theo ba thời điểm: trước, trong và sau sự kiện, trên các kênh của PNJ" },
+        { en: "Prepared the technical drawings for the booth's power and lighting so the setup could run on schedule", vi: "Chuẩn bị bản vẽ kỹ thuật điện và chiếu sáng cho gian hàng để việc dựng diễn ra đúng tiến độ" },
         { en: "Coordinated staffing and the briefing of consultants, and aligned with the organizer and internal teams on setup", vi: "Điều phối nhân sự, định hướng cho tư vấn viên và thống nhất với đơn vị tổ chức và các bộ phận nội bộ về khâu dựng gian hàng" }
       ],
       how: { en: "", vi: "" },
