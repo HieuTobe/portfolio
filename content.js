@@ -265,6 +265,72 @@ window.SITE = {
       }
     },
     {
+      id: "task-manager",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#6B3A1F",
+      cover: "assets/work/task-manager/cover.jpg", hero: "assets/work/task-manager/hero.jpg",
+      gallery: ["assets/work/task-manager/arch.jpg"],
+      flow: {
+        wide: true,
+        lead: { en: "How a task moves from assignment to the weekly report. All screens show a demo build with sample data.", vi: "Một đầu việc đi từ lúc giao đến báo cáo tuần như thế nào. Mọi màn hình là bản xem thử với dữ liệu mẫu." },
+        steps: [
+          { img: "assets/work/task-manager/f1.jpg", title: { en: "Open “My work”", vi: "Mở “Của tôi”" }, text: { en: "Each person lands on what needs them today. A manager sees work waiting for approval, blocked work and overdue work; a team member sees what to finish first.", vi: "Mỗi người vào app là thấy ngay việc cần mình hôm nay. Quản lý thấy việc chờ duyệt, việc đang vướng và việc quá hạn; nhân viên thấy việc cần xong trước." } },
+          { img: "assets/work/task-manager/f2.jpg", title: { en: "Assign a task", vi: "Giao một đầu việc" }, text: { en: "A task is created with an owner, a time window, priority, workload and a definition of done. The steps typed here become a checklist that calculates progress automatically.", vi: "Một đầu việc được tạo kèm người phụ trách, thời gian, mức ưu tiên, khối lượng và tiêu chí hoàn thành. Các bước nhập ở đây trở thành checklist tự tính % tiến độ." } },
+          { img: "assets/work/task-manager/f3.jpg", title: { en: "See the whole board", vi: "Xem cả bảng việc" }, text: { en: "Work is laid out by status, from newly assigned to done, with filters by person, workstream and event. Late and due-today tags make problems visible before anyone has to ask.", vi: "Công việc xếp theo trạng thái, từ mới giao đến hoàn thành, lọc được theo người, mảng việc và event. Nhãn trễ hạn và hôm nay giúp thấy vướng mắc trước khi ai phải hỏi." } },
+          { img: "assets/work/task-manager/f4.jpg", title: { en: "Keep feedback with the task", vi: "Giữ góp ý ngay trên đầu việc" }, text: { en: "Checklist, progress and the comment thread sit in one panel, together with a history of who did what. Comments stay with the task instead of getting lost in chat.", vi: "Checklist, tiến độ và luồng góp ý nằm trong cùng một khung, kèm lịch sử ai làm gì. Góp ý ở lại với đầu việc thay vì trôi mất trong tin nhắn." } },
+          { img: "assets/work/task-manager/f5.jpg", title: { en: "Report progress or a blocker", vi: "Báo tiến độ hoặc vướng mắc" }, text: { en: "The person doing the work ticks off steps, submits the result for review, or flags a blocker in a line. The manager is alerted to blockers without having to chase anyone.", vi: "Người làm việc tick từng bước, nộp kết quả để duyệt hoặc báo vướng chỉ bằng một dòng. Quản lý được báo ngay về vướng mắc mà không phải đi hỏi từng người." } },
+          { img: "assets/work/task-manager/f6.jpg", title: { en: "Approve or return with a reason", vi: "Duyệt hoặc trả lại kèm lý do" }, text: { en: "The manager reads the submitted result, then approves it or returns it. A return needs a reason, so feedback is always specific.", vi: "Quản lý đọc kết quả đã nộp rồi duyệt hoặc trả lại. Trả lại bắt buộc có lý do, nên góp ý luôn cụ thể." } },
+          { img: "assets/work/task-manager/f7.jpg", title: { en: "Put work on the marketing calendar", vi: "Đưa việc lên lịch marketing" }, text: { en: "Events, partners, holidays and promotions share one calendar, and tasks can be linked to each of them. Switching views shows tasks by deadline or by person per week.", vi: "Event, đối tác, dịp lễ và khuyến mãi nằm chung một lịch, và có thể gắn đầu việc vào từng mục. Đổi chế độ xem để thấy việc theo hạn hoặc theo người từng tuần." } },
+          { img: "assets/work/task-manager/f8.jpg", title: { en: "Balance the workload", vi: "Cân tải công việc" }, text: { en: "Each task carries a light, medium or heavy weight. The workload view adds them up for the next seven days and tells the manager who is overloaded before work slips.", vi: "Mỗi việc có điểm nhẹ, vừa hoặc nặng. Màn hình khối lượng cộng dồn cho 7 ngày tới và cho quản lý biết ai đang quá tải trước khi việc bị trễ." } },
+          { img: "assets/work/task-manager/f9.jpg", title: { en: "Turn the log into the weekly plan", vi: "Biến dữ liệu thành kế hoạch tuần" }, text: { en: "The weekly plan is generated from tasks already logged, grouped by workstream and person. It can be copied as an image or as text and sent straight away.", vi: "Kế hoạch tuần được lập từ các việc đã ghi nhận, nhóm theo mảng việc và người phụ trách. Copy được dạng ảnh hoặc chữ để gửi ngay." } },
+          { img: "assets/work/task-manager/f10.jpg", title: { en: "Review the week", vi: "Đánh giá tuần" }, text: { en: "A review page summarises completion, what was late and what is stuck. Individual late-task counts are visible only to that person and the manager, so the tool supports people without putting anyone on display.", vi: "Trang đánh giá tóm tắt mức hoàn thành, việc trễ và việc đang vướng. Số việc trễ của từng người chỉ người đó và quản lý xem được, để công cụ hỗ trợ team mà không bêu tên ai." } }
+        ]
+      },
+      tags: ["Marketing Ops", "Internal Tool"],
+      title: { en: "Marketing Task Manager", vi: "Webapp Giao việc Marketing" },
+      summary: { en: "An internal web app where a marketing team assigns work, tracks progress and produces its weekly report from the same data.", vi: "Webapp nội bộ giúp team Marketing giao việc, theo dõi tiến độ và lấy báo cáo tuần từ cùng một nguồn dữ liệu." },
+      headline: { en: "From scattered chats to *one shared workboard.*", vi: "Từ tin nhắn rải rác đến *một bảng việc chung.*" },
+      intro: { en: "An internal web app where a marketing team assigns work, tracks progress and produces its weekly report from the same data.", vi: "Webapp nội bộ giúp team Marketing giao việc, theo dõi tiến độ và lấy báo cáo tuần từ cùng một nguồn dữ liệu." },
+      facts: {
+        role: { en: "Product owner: requirements, business rules, UX feedback, acceptance testing. Code written with an AI assistant (Claude)", vi: "Chủ sản phẩm: ra yêu cầu, chốt quy tắc nghiệp vụ, góp ý UX, nghiệm thu. Phần code do trợ lý AI (Claude) viết" },
+        audience: { en: "A small regional marketing team: one manager and the specialists", vi: "Một team Marketing khu vực quy mô nhỏ: quản lý và các chuyên viên" },
+        tools: { en: "Google Sheets · Apps Script · GitHub · Cloudflare Pages · Microsoft Teams · Power Automate · Claude", vi: "Google Sheets · Apps Script · GitHub · Cloudflare Pages · Microsoft Teams · Power Automate · Claude" },
+        year: { en: "12/2026 · idea to first live version in one day", vi: "12/2026 · từ ý tưởng đến bản chạy thật trong một ngày" }
+      },
+      problem: {
+        en: "I work in a marketing team that runs promotions, events, partnerships and online channels in parallel. When tasks, feedback and files sit in separate spreadsheets, chats and emails, it is hard to see who owns what and what is stuck. The manager has to ask around for updates, and team members have to gather the same information again for the weekly report. I needed one shared place for this work, with company-only access and no software budget.",
+        vi: "Tôi làm trong một team Marketing chạy song song khuyến mãi, event, hợp tác đối tác và kênh online. Khi đầu việc, góp ý và file nằm rải ở bảng tính, tin nhắn và email, rất khó biết ai đang phụ trách việc gì và việc nào đang vướng. Quản lý phải hỏi từng người để nắm tiến độ, còn nhân viên phải gom lại thông tin cũ để làm báo cáo tuần. Tôi cần một nơi chung cho các việc này, chỉ người trong công ty vào được và không tốn ngân sách phần mềm."
+      },
+      solution: { en: "The app follows a task from assignment to approval, then turns the logged work into weekly reports.", vi: "App theo một đầu việc từ lúc giao đến lúc duyệt, rồi dùng chính dữ liệu đó để lập báo cáo tuần." },
+      points: [
+        { b: { en: "Clear assignments", vi: "Giao việc rõ ràng" }, en: "each task has an owner, a deadline, a definition of done and a checklist that calculates progress.", vi: "mỗi việc có người phụ trách, hạn, tiêu chí hoàn thành và checklist tự tính % tiến độ." },
+        { b: { en: "Manager and team interaction", vi: "Tương tác quản lý và nhân viên" }, en: "team members flag blockers and submit results; the manager comments, approves, or returns work with a reason.", vi: "nhân viên báo vướng mắc và nộp kết quả; quản lý góp ý, duyệt hoặc trả lại kèm lý do." },
+        { b: { en: "Weekly reports ready to share", vi: "Báo cáo tuần gửi được ngay" }, en: "plan, results, review and individual pages can be copied as an image or text.", vi: "các trang kế hoạch, kết quả, đánh giá và cá nhân đều copy được dạng ảnh hoặc chữ." },
+        { b: { en: "One marketing calendar", vi: "Một lịch marketing chung" }, en: "events, partners, holidays and promotions sit together, and tasks can be linked to each of them.", vi: "event, đối tác, dịp lễ và khuyến mãi nằm cùng nhau, gắn được đầu việc vào từng mục." },
+        { b: { en: "Controlled access", vi: "Kiểm soát truy cập" }, en: "sign-in by a one-time code sent through Teams; everyone can see the work, editing depends on role.", vi: "đăng nhập bằng mã dùng một lần gửi qua Teams; ai cũng xem được công việc, quyền sửa tùy vai trò." }
+      ],
+      how: { en: "", vi: "" },
+      steps: [
+        { b: { en: "Define the need", vi: "Xác định nhu cầu" }, en: "I listed what the team had to do in the app, set the constraints (free, usable the same day) and approved the feature plan.", vi: "Tôi liệt kê những việc team cần làm trên app, đặt giới hạn (miễn phí, dùng được trong ngày) và duyệt danh sách tính năng." },
+        { b: { en: "Set the rules", vi: "Chốt quy tắc" }, en: "I decided who can view, edit, assign and comment, and what data may be stored. Claude turned these decisions into the app logic.", vi: "Tôi quyết định ai được xem, sửa, giao việc, góp ý và dữ liệu nào được phép lưu. Claude chuyển các quyết định này thành logic của app." },
+        { b: { en: "Prototype and review", vi: "Làm bản mẫu và góp ý" }, en: "Claude built a clickable demo with sample data. I reviewed each screen, brought in reference layouts, and asked for simpler navigation and tidier controls.", vi: "Claude dựng bản demo bấm thử được với dữ liệu mẫu. Tôi xem từng màn hình, đưa thêm mẫu giao diện tham khảo, yêu cầu điều hướng đơn giản hơn và các nút gọn gàng hơn." },
+        { b: { en: "Build and test", vi: "Xây và kiểm thử" }, en: "Claude wrote the interface and the Apps Script backend, with Google Sheets as the database, and tested them on a simulated server.", vi: "Claude viết giao diện và phần máy chủ bằng Apps Script, dùng Google Sheets làm cơ sở dữ liệu, rồi kiểm thử trên máy chủ giả lập." },
+        { b: { en: "Deploy", vi: "Triển khai" }, en: "Code went to a private GitHub repository and the site to Cloudflare Pages. I authorised the accounts, connected the Teams sign-in flow and tested the live login.", vi: "Code nằm trong kho GitHub riêng tư, trang web chạy trên Cloudflare Pages. Tôi cấp quyền tài khoản, kết nối luồng đăng nhập qua Teams và thử đăng nhập trên bản thật." }
+      ],
+      impact: { en: "The first version is live and ready for the team to start using. These are the changes it is designed to bring.", vi: "Bản đầu tiên đã chạy và sẵn sàng để team bắt đầu dùng. Đây là những thay đổi mà app hướng tới." },
+      impactPoints: [
+        { b: { en: "Less reporting time", vi: "Bớt thời gian làm báo cáo" }, en: "the weekly report comes from tasks already logged, so nobody compiles it again.", vi: "báo cáo tuần lấy từ các việc đã ghi nhận, không ai phải tổng hợp lại từ đầu." },
+        { b: { en: "Fewer missed details", vi: "Giảm sót việc" }, en: "owner, deadline and expected result are recorded when the task is assigned.", vi: "người phụ trách, hạn và kết quả cần đạt được ghi ngay khi giao việc." },
+        { b: { en: "Shared visibility", vi: "Minh bạch trong team" }, en: "the whole team sees the plan and progress, while individual late-task counts stay between that person and the manager.", vi: "cả team thấy kế hoạch và tiến độ, còn số việc trễ của từng người chỉ người đó và quản lý xem được." },
+        { b: { en: "Easier lookup", vi: "Dễ tra cứu" }, en: "tasks, feedback and result links stay together and can be reviewed by week, person or event.", vi: "đầu việc, góp ý và link kết quả nằm cùng một chỗ, xem lại được theo tuần, theo người hoặc theo event." }
+      ],
+      learned: {
+        en: "A work tool is also about people, and who gets to see late work matters as much as any feature. I chose to keep that information private so the app would support the team without putting anyone on display. I am proud that, as a marketer, I took a real workplace need to a live product in one day by setting clear rules and working closely with AI.",
+        vi: "Làm công cụ cho công việc cũng là làm cho con người, nên việc ai được thấy số việc trễ quan trọng không kém các tính năng. Tôi chọn giữ thông tin đó riêng tư để app hỗ trợ team mà không bêu tên ai. Tôi tự hào vì là người làm marketing, tôi đã đưa một nhu cầu thật trong công việc thành sản phẩm chạy được trong một ngày, nhờ đặt quy tắc rõ ràng và phối hợp sát với AI."
+      }
+    },
+    {
       id: "pnj-mall",
       logo: "assets/logos/pnj.png",
       company: "PNJ",
@@ -817,7 +883,7 @@ window.SITE = {
         role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" }, date: { en: "03/2026 – Present", vi: "03/2026 – Hiện tại" },
         intro: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." },
         groups: [
-          { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker"] },
+          { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker", "task-manager"] },
           { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour", "pnj-hawee"] }
         ] },
       { company: "W Business Center & NAI Vietnam", logos: [{ src: "assets/logos/wbc.png", h: 40 }, { src: "assets/logos/nai.png", h: 28 }],
