@@ -426,10 +426,10 @@ window.SITE = {
       gallery: [],
       status: {
         label: { en: "Project status", vi: "Tình trạng dự án" },
-        text: { en: "Fully prepared, but cancelled before the event dates. The plan, booth design, merchandise and activation were ready; the participation was called off after a change in business priorities, so the booth never ran and there are no event results to report. All images below are design renders and plans, not photos from the event.", vi: "Đã chuẩn bị hoàn chỉnh nhưng bị hủy trước ngày diễn ra. Kế hoạch, thiết kế gian hàng, hàng hóa và activation đã sẵn sàng; việc tham dự được dừng lại do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả sự kiện để báo cáo. Toàn bộ hình ảnh bên dưới là phối cảnh thiết kế và bản vẽ, không phải ảnh chụp tại sự kiện." }
+        text: { en: "PNJ had confirmed its participation and the preparation was complete. The participation was cancelled three days before the event, after a change in business priorities, so the booth never ran and there are no PNJ results to report. The event itself went ahead without PNJ. All images below are design renders and plans, not photos from the event.", vi: "PNJ đã chốt tham gia và khâu chuẩn bị đã hoàn tất. Việc tham dự bị hủy 3 ngày trước ngày diễn ra do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả nào của PNJ để báo cáo. Sự kiện vẫn diễn ra như kế hoạch của ban tổ chức, không có PNJ. Toàn bộ hình ảnh bên dưới là phối cảnh thiết kế và bản vẽ, không phải ảnh chụp tại sự kiện." }
       },
-      tags: ["Jewelry Retail", "Event Planning", "Prepared, not run"],
-      title: { en: "Wedding Expo 2026: a booth planned, then cancelled", vi: "Wedding Expo 2026: gian hàng đã chuẩn bị, hủy trước ngày diễn ra" },
+      tags: ["Jewelry Retail", "Event Planning", "Cancelled 3 days before"],
+      title: { en: "Wedding Expo 2026: a booth confirmed, then cancelled", vi: "Wedding Expo 2026: đã chốt gian hàng, hủy trước 3 ngày" },
       summary: {
         en: "A wedding-fair participation planned end to end for a two-day expo in HCMC. The booth, merchandise, staffing and activation were prepared before the plan was called off ahead of the event.",
         vi: "Kế hoạch tham gia triển lãm cưới hai ngày tại TP.HCM, chuẩn bị trọn vẹn từ gian hàng, hàng hóa, nhân sự đến activation, trước khi dừng lại ở giai đoạn sát ngày diễn ra."
@@ -439,14 +439,14 @@ window.SITE = {
         vi: "Kế hoạch cho *một triển lãm cưới hai ngày* mà PNJ chưa kịp tham gia."
       },
       intro: {
-        en: "An organizer invited PNJ to join Wedding Expo 2026, planned for 17–18 July 2026 in Ho Chi Minh City. PNJ agreed and secured a booth position, and I built the participation plan and coordinated the preparation with partners and internal teams. Shortly before the dates, the participation was cancelled by leadership because business priorities changed. I include it because the preparation is real work, and because handling a late cancellation is part of the job too.",
-        vi: "Một đơn vị tổ chức mời PNJ tham dự Wedding Expo 2026, dự kiến diễn ra ngày 17–18/07/2026 tại TP.HCM. PNJ đồng ý và chốt vị trí gian hàng; tôi xây dựng kế hoạch tham gia và điều phối khâu chuẩn bị cùng các đối tác và bộ phận nội bộ. Sát ngày diễn ra, lãnh đạo quyết định hủy do thay đổi ưu tiên kinh doanh. Tôi đưa dự án này vào vì phần chuẩn bị là công việc thật, và vì xử lý một quyết định hủy sát giờ cũng là một phần của nghề."
+        en: "An organizer invited PNJ to join Wedding Expo 2026, planned for 17–18 July 2026 in Ho Chi Minh City. PNJ agreed and secured a booth position, and I built the participation plan and coordinated the preparation with partners and internal teams. Three days before the event, leadership cancelled the participation because business priorities changed. I include it because the preparation is real work, and because handling a late cancellation is part of the job too.",
+        vi: "Một đơn vị tổ chức mời PNJ tham dự Wedding Expo 2026, dự kiến diễn ra ngày 17–18/07/2026 tại TP.HCM. PNJ đồng ý và chốt vị trí gian hàng; tôi xây dựng kế hoạch tham gia và điều phối khâu chuẩn bị cùng các đối tác và bộ phận nội bộ. 3 ngày trước ngày diễn ra, lãnh đạo quyết định hủy do thay đổi ưu tiên kinh doanh. Tôi đưa dự án này vào vì phần chuẩn bị là công việc thật, và vì xử lý một quyết định hủy sát giờ cũng là một phần của nghề."
       },
       facts: {
         role: { en: "Brand Marketing Specialist: owned the participation plan and coordinated the preparation", vi: "Brand Marketing Specialist: xây dựng kế hoạch tham gia và điều phối khâu chuẩn bị" },
         audience: { en: "Engaged couples in HCMC, mainly aged 26–35, plus parents joining the wedding purchase", vi: "Các cặp đôi chuẩn bị cưới tại TP.HCM, chủ yếu 26–35 tuổi, kèm phụ huynh cùng quyết định mua" },
         tools: { en: "Booth design brief · Floor plan · Merchandise plan · Activation concept · Communication plan", vi: "Brief thiết kế gian hàng · Mặt bằng · Kế hoạch hàng hóa · Ý tưởng activation · Kế hoạch truyền thông" },
-        year: { en: "Planned for 07/2026 · Status: cancelled before the event", vi: "Dự kiến 07/2026 · Tình trạng: hủy trước ngày diễn ra" }
+        year: { en: "Planned for 07/2026 · Status: cancelled 3 days before the event", vi: "Dự kiến 07/2026 · Tình trạng: hủy 3 ngày trước ngày diễn ra" }
       },
       fields: [
         { label: { en: "Design direction", vi: "Định hướng thiết kế" }, items: [
@@ -484,11 +484,63 @@ window.SITE = {
         en: "No event results, since the booth never opened. The value of the project is in the preparation: a complete, reusable plan covering design, merchandise, activation and communication.",
         vi: "Không có kết quả sự kiện vì gian hàng chưa mở cửa. Giá trị của dự án nằm ở khâu chuẩn bị: một kế hoạch hoàn chỉnh, có thể tái sử dụng, gồm thiết kế, hàng hóa, activation và truyền thông."
       },
+      forecast: {
+        label: { en: "Business case (planned, not achieved)", vi: "Bài toán kinh doanh (dự kiến, chưa thực hiện)" },
+        note: {
+          en: "How the plan was built to be judged: expected revenue, cost and branding impact. The booth never opened, so none of this was achieved. Real figures are internal to PNJ, so everything below is an illustrative model with changed numbers that keeps the structure and the logic of the original plan.",
+          vi: "Cách kế hoạch được xây dựng để đánh giá: doanh thu, chi phí và hiệu quả thương hiệu kỳ vọng. Gian hàng chưa từng mở cửa nên không có số nào dưới đây đã đạt được. Số liệu thật là thông tin nội bộ của PNJ, vì vậy toàn bộ bên dưới là mô hình minh họa với số đã thay đổi, giữ nguyên cấu trúc và logic của kế hoạch gốc."
+        },
+        kpis: [
+          { v: "≈ 17%", l: { en: "Cost to revenue (illustrative)", vi: "Chi phí trên doanh thu (minh họa)" } },
+          { v: "≈ 25%", l: { en: "Visitors expected to stop at the booth", vi: "Khách tham quan dự kiến ghé gian hàng" } },
+          { v: "> 50%", l: { en: "Booth visitors joining the activation", vi: "Khách ghé booth tham gia activation" } },
+          { v: "2–3%", l: { en: "Booth visitors expected to buy", vi: "Khách ghé booth dự kiến mua hàng" } },
+          { v: "> 50%", l: { en: "Buyers new to PNJ", vi: "Người mua là khách hàng mới của PNJ" } }
+        ],
+        tables: [
+          { title: { en: "Where the revenue was expected to come from (illustrative)", vi: "Doanh thu dự kiến đến từ đâu (minh họa)" },
+            cols: [{ en: "Revenue source", vi: "Nguồn doanh thu" }, { en: "Share of forecast", vi: "Tỷ trọng dự kiến" }, { en: "Logic", vi: "Cơ sở tính" }],
+            rows: [
+              [{ en: "Booth sales during the two days", vi: "Bán hàng tại booth trong hai ngày" }, "~40%", { en: "Visitors × booth traffic × conversion × average bill, led by wedding rings priced in the mid segment", vi: "Số khách × tỷ lệ ghé booth × tỷ lệ mua × giá trị hóa đơn trung bình, dẫn dắt bởi nhẫn cưới phân khúc tầm trung" }],
+              [{ en: "Purchases driven by the event voucher", vi: "Mua hàng nhờ voucher từ sự kiện" }, "~30%", { en: "Vouchers handed out at the event and redeemed by returning customers in stores", vi: "Voucher phát tại sự kiện, khách quay lại cửa hàng sử dụng" }],
+              [{ en: "Base-scheme gold jewelry", vi: "Trang sức vàng theo scheme nền" }, "~30%", { en: "Customers brought in by the event who buy under the regular offer", vi: "Khách được kéo về từ sự kiện, mua theo ưu đãi nền" }]
+            ],
+            note: { en: "Illustrative percentages. The plan also set quality targets: wedding categories as the large majority of booth revenue, and a share of buyers closing on the event days themselves.", vi: "Tỷ lệ % minh họa. Kế hoạch còn đặt chỉ tiêu chất lượng: nhóm hàng cưới chiếm tuyệt đại đa số doanh thu booth, và một phần khách chốt mua ngay trong ngày sự kiện." } },
+          { title: { en: "Where the money was planned to go (illustrative)", vi: "Chi phí dự kiến dùng vào đâu (minh họa)" },
+            cols: [{ en: "Cost group", vi: "Nhóm chi phí" }, { en: "Share of total cost", vi: "Tỷ trọng chi phí" }, { en: "Covers", vi: "Bao gồm" }],
+            rows: [
+              [{ en: "Booth rental and build", vi: "Thuê và thi công gian hàng" }, "~55%", { en: "Space, construction to the approved layout", vi: "Mặt bằng, thi công theo layout đã duyệt" }],
+              [{ en: "Communication and gifts", vi: "Truyền thông và quà tặng" }, "~20%", { en: "Media ads, display setup, activation and check-in gifts, contingency", vi: "Quảng cáo, setup quầy tủ, activation và quà check-in, dự phòng" }],
+              [{ en: "Promotion cost", vi: "Chi phí khuyến mãi" }, "~25%", { en: "Vouchers and offers redeemed by buyers", vi: "Voucher và ưu đãi dành cho người mua" }]
+            ],
+            note: { en: "The plan set the target cost-to-revenue ratio between the leaner and the heavier of two earlier wedding fairs I had reviewed, and kept a contingency line so the budget could flex with how the event unfolded.", vi: "Kế hoạch đặt chỉ tiêu chi phí trên doanh thu nằm giữa hai hội chợ cưới trước đó mà tôi đã rà soát (một hiệu quả hơn, một nặng chi phí hơn), và giữ khoản dự phòng để ngân sách linh hoạt theo diễn biến sự kiện." } },
+          { title: { en: "Branding impact: what I planned to measure", vi: "Hiệu quả thương hiệu: những gì tôi định đo" },
+            cols: [{ en: "Goal", vi: "Mục tiêu" }, { en: "Touchpoint", vi: "Điểm chạm" }, { en: "Measure", vi: "Chỉ số đo" }],
+            rows: [
+              [{ en: "Be seen by the right couples early", vi: "Được đúng cặp đôi nhìn thấy sớm" }, { en: "Organizer's channels, local ads within 7 km of two nearby stores, short video", vi: "Kênh của ban tổ chức, quảng cáo địa phương bán kính 7 km quanh hai cửa hàng gần địa điểm, video ngắn" }, { en: "Reach, sign-ups through the event landing page", vi: "Lượt tiếp cận, đăng ký qua landing page sự kiện" }],
+              [{ en: "Make the booth a place people stop at", vi: "Biến booth thành điểm dừng chân" }, { en: "Front-facing activation, wedding gate photo spot, try-on area", vi: "Activation mặt tiền, cổng cưới check-in, khu thử nhẫn" }, { en: "Booth traffic, activation participation, photos shared", vi: "Lượt ghé booth, lượt tham gia activation, ảnh được chia sẻ" }],
+              [{ en: "Stay visible beyond the booth", vi: "Hiện diện vượt ra ngoài booth" }, { en: "Gift sponsorship for the on-stage lucky draw, LED screens, livestream", vi: "Tài trợ quà cho phần bốc thăm trên sân khấu, màn LED, livestream" }, { en: "Mentions and views across the event program", vi: "Lượt nhắc tên và lượt xem trong chương trình sự kiện" }],
+              [{ en: "Turn interest into follow-up", vi: "Biến quan tâm thành chăm sóc tiếp" }, { en: "QR sign-up, data shared back by the organizer, store follow-up", vi: "Đăng ký QR, dữ liệu ban tổ chức gửi lại, cửa hàng chăm sóc tiếp" }, { en: "Leads collected, share who are new customers, store visits afterwards", vi: "Số lead thu được, tỷ lệ khách mới, lượt khách đến cửa hàng sau sự kiện" }]
+            ] },
+          { title: { en: "What the event itself reported (organizer's figures, not PNJ's)", vi: "Sự kiện thực tế đã công bố (số liệu của ban tổ chức, không phải của PNJ)" },
+            cols: [{ en: "Metric", vi: "Chỉ số" }, { en: "Reported", vi: "Công bố" }],
+            rows: [
+              [{ en: "Visitor registrations", vi: "Đăng ký tham quan" }, "4,107"],
+              [{ en: "Couples and family groups visiting", vi: "Cặp đôi, nhóm gia đình tham quan" }, "1,928"],
+              [{ en: "Visits over the two days", vi: "Lượt tham quan trong hai ngày" }, "4,023"],
+              [{ en: "Stage sessions · free make-up tests", vi: "Phiên sân khấu · phiên make-up test miễn phí" }, "15 · 71"]
+            ],
+            note: { en: "Source: post-show report published by the organizer, WEX – Wedding Expo (facebook.com/weddingexpo.vn), August 2026. Attendance came in above the “more than 3,000” visitors the plan was built on, which suggests the traffic assumption was a cautious one. It says nothing certain about what PNJ's own booth would have sold.", vi: "Nguồn: báo cáo sau sự kiện do ban tổ chức WEX – Wedding Expo công bố (facebook.com/weddingexpo.vn), tháng 8/2026. Lượng khách thực tế cao hơn mức “hơn 3.000” mà kế hoạch dựa vào, cho thấy giả định về lượng khách khá thận trọng. Điều này không đảm bảo điều gì về doanh số gian hàng PNJ nếu tham gia." } }
+        ]
+      },
       learned: {
         en: "Not every plan reaches the event floor, and that is part of event work. What I take from it: keep decisions, vendor commitments and design files organized so a plan can be paused, changed or picked up again quickly, and communicate a cancellation clearly to every partner involved.",
         vi: "Không phải kế hoạch nào cũng đến được ngày diễn ra, và đó là một phần của công việc sự kiện. Điều tôi rút ra: giữ các quyết định, cam kết với đối tác và file thiết kế gọn gàng để có thể tạm dừng, điều chỉnh hoặc khởi động lại nhanh, và thông báo việc hủy rõ ràng với mọi bên liên quan."
       },
       sections: [
+        { label: { en: "The event (organizer's material)", vi: "Sự kiện thực tế (tư liệu của ban tổ chức)" },
+          text: { en: "Cover image of the organizer's fanpage, WEX – Wedding Expo (facebook.com/weddingexpo.vn), shown for the atmosphere of the event. It is the organizer's own material. PNJ did not take part, so nothing in it is a PNJ booth.", vi: "Ảnh bìa fanpage của ban tổ chức WEX – Wedding Expo (facebook.com/weddingexpo.vn), dùng để minh họa không khí sự kiện. Đây là tư liệu của ban tổ chức. PNJ không tham gia nên không có gian hàng nào trong ảnh là của PNJ." },
+          images: ["assets/work/wedding-expo/wex-banner.jpg"] },
         { label: { en: "Booth design renders", vi: "Phối cảnh thiết kế gian hàng" },
           text: { en: "3D design renders prepared for the booth. These are design visuals, not photos of the event. Two options for the gateway décor were developed: a flower arch (first) and a large bow with a red ribbon (second).", vi: "Phối cảnh 3D thiết kế cho gian hàng. Đây là hình thiết kế, không phải ảnh chụp tại sự kiện. Cổng trang trí có hai phương án: vòm hoa (hình đầu) và nơ lớn kèm ruy băng đỏ (hình thứ hai)." },
           images: ["assets/work/wedding-expo/front-arch.jpg", "assets/work/wedding-expo/front-bow.jpg", "assets/work/wedding-expo/iso.jpg"] },

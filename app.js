@@ -194,7 +194,7 @@
       if (!body) return '';
       return '<section class="chapter"><h2>' + esc(t(label)) + '</h2><div class="body">' + body + '</div></section>';
     }
-    function tbl(x) { return '<div class="dt"><h3>' + esc(t(x.title)) + '</h3><div class="dt__w"><table><thead><tr>' + x.cols.map(function (c) { return '<th>' + esc(t(c)) + '</th>'; }).join('') + '</tr></thead><tbody>' + x.rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' + (x.note ? '<p class="dt__note">' + esc(t(x.note)) + '</p>' : '') + '</div>'; }
+    function tbl(x) { return '<div class="dt"><h3>' + esc(t(x.title)) + '</h3><div class="dt__w"><table><thead><tr>' + x.cols.map(function (c) { return '<th>' + esc(t(c)) + '</th>'; }).join('') + '</tr></thead><tbody>' + x.rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + esc(typeof c === 'object' ? t(c) : c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' + (x.note ? '<p class="dt__note">' + esc(t(x.note)) + '</p>' : '') + '</div>'; }
     function fgrid(a) { return a && a.length ? '<div class="fgrid">' + a.map(function (x) { return '<div class="fcard"><h3>' + esc(t(x.label)) + '</h3>' + (x.items ? '<ul>' + x.items.map(function (i) { return '<li>' + esc(t(i)) + '</li>'; }).join('') + '</ul>' : '<p>' + esc(t(x.text)) + '</p>') + '</div>'; }).join('') + '</div>' : ''; }
     function ktiles(a) { return a && a.length ? '<div class="ktiles">' + a.map(function (k) { return '<div><strong>' + esc(k.v) + '</strong><span>' + esc(t(k.l)) + '</span></div>'; }).join('') + '</div>' : ''; }
     function flowHTML(x) { return '<section class="flowsec' + (x.wide ? ' flow--wide' : '') + '"><h2>' + esc(t(S.ui.flow)) + '</h2>' + (x.lead ? '<p class="flow__lead">' + esc(t(x.lead)) + '</p>' : '') + '<ol class="flow__list">' + x.steps.map(function (s, i) { return '<li class="flow__step' + (s.img ? '' : ' flow__step--text') + '">' + (s.img ? '<div class="flow__img">' + img(s.img, t(s.title), w.color, '') + '</div>' : '') + '<div class="flow__txt"><span class="flow__no">' + (i < 9 ? '0' : '') + (i + 1) + '</span><h3>' + esc(t(s.title)) + '</h3><p>' + esc(t(s.text)) + '</p></div></li>'; }).join('') + '</ol></section>'; }
@@ -213,6 +213,7 @@
       chapter(S.ui.problem, has(w.problem) ? '<p>' + esc(t(w.problem)) + '</p>' : ''),
       chapter(S.ui.solution, (has(w.solution) ? '<p>' + esc(t(w.solution)) + '</p>' : '') + list(w.points, 'ul')),
       w.flow ? flowHTML(w.flow) : '',
+      w.forecast ? chapter(w.forecast.label, '<p class="impact">' + esc(t(w.forecast.note)) + '</p>' + ktiles(w.forecast.kpis) + w.forecast.tables.map(tbl).join('')) : '',
       chapter(S.ui.how, (has(w.how) ? '<p>' + esc(t(w.how)) + '</p>' : '') + list(w.steps, 'ol')),
       chapter(S.ui.impact, (has(w.impact) ? '<p class="impact">' + esc(t(w.impact)) + '</p>' : '') + list(w.impactPoints, 'ul')),
       chapter(w.steps ? S.ui.learnedAlt : S.ui.learned, has(w.learned) ? '<p>' + esc(t(w.learned)) + '</p>' : ''),
