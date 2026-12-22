@@ -418,6 +418,72 @@ window.SITE = {
       learned: { en: "", vi: "" }
     },
     {
+      id: "wedding-expo",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#8a5a2b",
+      cover: "assets/work/wedding-expo/cover.jpg", hero: "assets/work/wedding-expo/hero.jpg",
+      gallery: [],
+      status: {
+        label: { en: "Project status", vi: "Tình trạng dự án" },
+        text: { en: "Fully prepared, but cancelled before the event dates. The plan, booth design, merchandise and activation were ready; the participation was called off after a change in business priorities, so the booth never ran and there are no event results to report. All images below are design renders and plans, not photos from the event.", vi: "Đã chuẩn bị hoàn chỉnh nhưng bị hủy trước ngày diễn ra. Kế hoạch, thiết kế gian hàng, hàng hóa và activation đã sẵn sàng; việc tham dự được dừng lại do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả sự kiện để báo cáo. Toàn bộ hình ảnh bên dưới là phối cảnh thiết kế và bản vẽ, không phải ảnh chụp tại sự kiện." }
+      },
+      tags: ["Jewelry Retail", "Event Planning", "Prepared, not run"],
+      title: { en: "Wedding Expo 2026: a booth planned, then cancelled", vi: "Wedding Expo 2026: gian hàng đã chuẩn bị, hủy trước ngày diễn ra" },
+      summary: {
+        en: "A wedding-fair participation planned end to end for a two-day expo in HCMC. The booth, merchandise, staffing and activation were prepared before the plan was called off ahead of the event.",
+        vi: "Kế hoạch tham gia triển lãm cưới hai ngày tại TP.HCM, chuẩn bị trọn vẹn từ gian hàng, hàng hóa, nhân sự đến activation, trước khi dừng lại ở giai đoạn sát ngày diễn ra."
+      },
+      headline: {
+        en: "Planned for a *two-day wedding expo* that PNJ never took part in.",
+        vi: "Kế hoạch cho *một triển lãm cưới hai ngày* mà PNJ chưa kịp tham gia."
+      },
+      intro: {
+        en: "An organizer invited PNJ to join Wedding Expo 2026, planned for 17–18 July 2026 in Ho Chi Minh City. PNJ agreed and secured a booth position, and I built the participation plan and coordinated the preparation with partners and internal teams. Shortly before the dates, the participation was cancelled by leadership because business priorities changed. I include it because the preparation is real work, and because handling a late cancellation is part of the job too.",
+        vi: "Một đơn vị tổ chức mời PNJ tham dự Wedding Expo 2026, dự kiến diễn ra ngày 17–18/07/2026 tại TP.HCM. PNJ đồng ý và chốt vị trí gian hàng; tôi xây dựng kế hoạch tham gia và điều phối khâu chuẩn bị cùng các đối tác và bộ phận nội bộ. Sát ngày diễn ra, lãnh đạo quyết định hủy do thay đổi ưu tiên kinh doanh. Tôi đưa dự án này vào vì phần chuẩn bị là công việc thật, và vì xử lý một quyết định hủy sát giờ cũng là một phần của nghề."
+      },
+      facts: {
+        role: { en: "Brand Marketing Specialist: owned the participation plan and coordinated the preparation", vi: "Brand Marketing Specialist: xây dựng kế hoạch tham gia và điều phối khâu chuẩn bị" },
+        audience: { en: "Engaged couples in HCMC, mainly aged 26–35, plus parents joining the wedding purchase", vi: "Các cặp đôi chuẩn bị cưới tại TP.HCM, chủ yếu 26–35 tuổi, kèm phụ huynh cùng quyết định mua" },
+        tools: { en: "Booth design brief · Floor plan · Merchandise plan · Activation concept · Communication plan", vi: "Brief thiết kế gian hàng · Mặt bằng · Kế hoạch hàng hóa · Ý tưởng activation · Kế hoạch truyền thông" },
+        year: { en: "Planned for 07/2026 · Status: cancelled before the event", vi: "Dự kiến 07/2026 · Tình trạng: hủy trước ngày diễn ra" }
+      },
+      problem: {
+        en: "Wedding fairs are where many couples compare brands side by side before they decide. Two earlier wedding fairs I reviewed showed that the right audience matters more than the size of the crowd, and that a booth needs a reason for visitors to stay, try the rings and share their details. The plan had to reach engaged couples early in their preparation, stand out against competing jewelry brands at the same venue, and turn a visit into a lead the stores could follow up.",
+        vi: "Triển lãm cưới là nơi nhiều cặp đôi so sánh các thương hiệu cạnh nhau trước khi quyết định. Qua việc rà soát hai hội chợ cưới đã tham gia trước đó, tôi thấy đúng tệp khách quan trọng hơn lượng người đông, và gian hàng cần có lý do để khách ở lại, thử nhẫn và để lại thông tin. Kế hoạch phải tiếp cận cặp đôi sớm trong quá trình chuẩn bị cưới, nổi bật giữa các thương hiệu trang sức cạnh tranh cùng địa điểm, và biến một lượt ghé thăm thành dữ liệu để cửa hàng chăm sóc tiếp."
+      },
+      solution: {
+        en: "A booth built around one message, “Một đời nhẫn cưới, một đời bên nhau” (one wedding ring, a lifetime together), carried through the design, the activation and the communication.",
+        vi: "Một gian hàng xoay quanh một thông điệp, “Một đời nhẫn cưới, một đời bên nhau”, xuyên suốt từ thiết kế, activation đến truyền thông."
+      },
+      points: [
+        { en: "Reviewed the earlier wedding fairs and the wedding-jewelry market to decide who to target, which collections to lead with and what to improve", vi: "Rà soát các hội chợ cưới trước đó và thị trường trang sức cưới để chọn tệp khách, bộ sưu tập chủ lực và điểm cần cải thiện" },
+        { en: "Briefed the booth design: a romantic, modern layout with a wedding-gate photo spot, a try-on area and an activation corner facing the aisle", vi: "Lên brief thiết kế gian hàng: bố cục lãng mạn, hiện đại với cổng cưới để check-in, khu thử nhẫn và góc activation hướng ra lối đi" },
+        { en: "Planned the merchandise by collection and price segment, led by new wedding-ring collections, and the display cabinets needed", vi: "Lên kế hoạch hàng hóa theo bộ sưu tập và phân khúc giá, ưu tiên các bộ sưu tập nhẫn cưới mới, cùng số tủ trưng bày cần thiết" },
+        { en: "Designed two activation ideas: a ring-matching game and a mystery-box game, both ending in a try-on, a photo at the wedding gate and a small gift", vi: "Thiết kế hai ý tưởng activation: trò chơi tìm cặp nhẫn và trò chơi hộp quà bí ẩn, đều kết thúc bằng thử nhẫn, chụp ảnh tại cổng cưới và nhận quà nhỏ" },
+        { en: "Built a QR sign-up flow to collect leads, so the stores could follow up after the event", vi: "Xây luồng đăng ký qua QR để thu thập dữ liệu khách, giúp cửa hàng chăm sóc tiếp sau sự kiện" },
+        { en: "Set up a communication plan across three moments: before, during and after the event, on PNJ's own channels", vi: "Lập kế hoạch truyền thông theo ba thời điểm: trước, trong và sau sự kiện, trên các kênh của PNJ" },
+        { en: "Coordinated staffing and the briefing of consultants, and aligned with the organizer and internal teams on setup", vi: "Điều phối nhân sự, định hướng cho tư vấn viên và thống nhất với đơn vị tổ chức và các bộ phận nội bộ về khâu dựng gian hàng" }
+      ],
+      how: { en: "", vi: "" },
+      impact: {
+        en: "No event results, since the booth never opened. The value of the project is in the preparation: a complete, reusable plan covering design, merchandise, activation and communication.",
+        vi: "Không có kết quả sự kiện vì gian hàng chưa mở cửa. Giá trị của dự án nằm ở khâu chuẩn bị: một kế hoạch hoàn chỉnh, có thể tái sử dụng, gồm thiết kế, hàng hóa, activation và truyền thông."
+      },
+      learned: {
+        en: "Not every plan reaches the event floor, and that is part of event work. What I take from it: keep decisions, vendor commitments and design files organized so a plan can be paused, changed or picked up again quickly, and communicate a cancellation clearly to every partner involved.",
+        vi: "Không phải kế hoạch nào cũng đến được ngày diễn ra, và đó là một phần của công việc sự kiện. Điều tôi rút ra: giữ các quyết định, cam kết với đối tác và file thiết kế gọn gàng để có thể tạm dừng, điều chỉnh hoặc khởi động lại nhanh, và thông báo việc hủy rõ ràng với mọi bên liên quan."
+      },
+      sections: [
+        { label: { en: "Booth design renders", vi: "Phối cảnh thiết kế gian hàng" },
+          text: { en: "3D design renders prepared for the booth. These are design visuals, not photos of the event. Two options for the gateway décor were developed: a flower arch (first) and a large bow with a red ribbon (second).", vi: "Phối cảnh 3D thiết kế cho gian hàng. Đây là hình thiết kế, không phải ảnh chụp tại sự kiện. Cổng trang trí có hai phương án: vòm hoa (hình đầu) và nơ lớn kèm ruy băng đỏ (hình thứ hai)." },
+          images: ["assets/work/wedding-expo/front-arch.jpg", "assets/work/wedding-expo/front-bow.jpg", "assets/work/wedding-expo/iso.jpg"] },
+        { label: { en: "Booth layout", vi: "Mặt bằng bố trí gian hàng" },
+          text: { en: "Floor plan of the booth: display cabinets along three sides, a wedding-gate photo spot and an activation corner at the front. The layout was still open to change to fit the program.", vi: "Mặt bằng gian hàng: tủ trưng bày ba mặt, cổng cưới để check-in và góc activation phía trước. Bố cục còn có thể điều chỉnh cho phù hợp với chương trình." },
+          images: ["assets/work/wedding-expo/floor.jpg"] }
+      ]
+    },
+    {
       id: "pnj-unitour",
       logo: "assets/logos/pnj.png",
       company: "PNJ",
@@ -884,7 +950,7 @@ window.SITE = {
         intro: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." },
         groups: [
           { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker", "task-manager"] },
-          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour", "pnj-hawee"] }
+          { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour", "pnj-hawee", "wedding-expo"] }
         ] },
       { company: "W Business Center & NAI Vietnam", logos: [{ src: "assets/logos/wbc.png", h: 40 }, { src: "assets/logos/nai.png", h: 28 }],
         role: { en: "Marketing Executive", vi: "Marketing Executive" }, date: { en: "05/2023 – 02/2025", vi: "05/2023 – 02/2025" },

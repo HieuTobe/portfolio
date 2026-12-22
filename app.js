@@ -205,6 +205,7 @@
       '<dl class="facts">',
       [['role', S.ui.role], ['audience', S.ui.audience], ['tools', S.ui.tools], ['year', S.ui.year]].filter(function (k) { return has(f[k[0]]); }).map(function (k) {
         return '<div><dt>' + esc(t(k[1])) + '</dt><dd>' + esc(t(f[k[0]])) + '</dd></div>'; }).join('') + '</dl>',
+      w.status ? '<aside class="statusnote"><b>' + esc(t(w.status.label)) + '</b><p>' + esc(t(w.status.text)) + '</p></aside>' : '',
       w.noImage ? '' : '<div class="shot">' + img(w.hero, t(w.title), w.color, w.company, w.logo) + '</div>',
       w.fields ? chapter(S.ui.overview, fgrid(w.fields)) : '',
       w.kpis ? chapter(S.ui.results, ktiles(w.kpis) + (w.tables || []).map(tbl).join('')) : '',

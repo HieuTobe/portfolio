@@ -595,3 +595,5 @@ body{overflow-x:clip}
 .flow--wide .flow__img{aspect-ratio:auto;max-width:none;background:none;box-shadow:none;border-radius:0}
 .flow--wide .flow__img img{height:auto;object-fit:contain}
 .flow--wide .flow__txt{max-width:70ch}
+
+.statusnote{margin:28px var(--pad) 0;padding:18px 22px;border:1px solid var(--line);border-left:4px solid #b9852f;background:rgba(185,133,47,.08);border-radius:6px}.statusnote b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.statusnote p{margin:0;line-height:1.65}
