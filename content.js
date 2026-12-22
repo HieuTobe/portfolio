@@ -273,7 +273,7 @@ window.SITE = {
       gallery: ["assets/work/task-manager/arch.jpg"],
       flow: {
         wide: true,
-        lead: { en: "How a task moves from assignment to the weekly report. All screens show a demo build with sample data.", vi: "Một đầu việc đi từ lúc giao đến báo cáo tuần như thế nào. Mọi màn hình là bản xem thử với dữ liệu mẫu." },
+        lead: { en: "How a task moves from assignment to the weekly report. All screens show a demo build with fictional names and tasks, themed on marketing work such as TikTok series, loyalty offers and the wedding season.", vi: "Một đầu việc đi từ lúc giao đến báo cáo tuần như thế nào. Mọi màn hình là bản xem thử với tên người và đầu việc hư cấu, lấy chủ đề từ công việc marketing như chuỗi TikTok, ưu đãi khách thân thiết và mùa cưới." },
         steps: [
           { img: "assets/work/task-manager/f1.jpg", title: { en: "Open “My work”", vi: "Mở “Của tôi”" }, text: { en: "Each person lands on what needs them today. A manager sees work waiting for approval, blocked work and overdue work; a team member sees what to finish first.", vi: "Mỗi người vào app là thấy ngay việc cần mình hôm nay. Quản lý thấy việc chờ duyệt, việc đang vướng và việc quá hạn; nhân viên thấy việc cần xong trước." } },
           { img: "assets/work/task-manager/f2.jpg", title: { en: "Assign a task", vi: "Giao một đầu việc" }, text: { en: "A task is created with an owner, a time window, priority, workload and a definition of done. The steps typed here become a checklist that calculates progress automatically.", vi: "Một đầu việc được tạo kèm người phụ trách, thời gian, mức ưu tiên, khối lượng và tiêu chí hoàn thành. Các bước nhập ở đây trở thành checklist tự tính % tiến độ." } },
@@ -296,7 +296,7 @@ window.SITE = {
         role: { en: "Product owner: requirements, business rules, UX feedback, acceptance testing. Code written with an AI assistant (Claude)", vi: "Chủ sản phẩm: ra yêu cầu, chốt quy tắc nghiệp vụ, góp ý UX, nghiệm thu. Phần code do trợ lý AI (Claude) viết" },
         audience: { en: "A small regional marketing team: one manager and the specialists", vi: "Một team Marketing khu vực quy mô nhỏ: quản lý và các chuyên viên" },
         tools: { en: "Google Sheets · Apps Script · GitHub · Cloudflare Pages · Microsoft Teams · Power Automate · Claude", vi: "Google Sheets · Apps Script · GitHub · Cloudflare Pages · Microsoft Teams · Power Automate · Claude" },
-        year: { en: "12/2026 · idea to first live version in one day", vi: "12/2026 · từ ý tưởng đến bản chạy thật trong một ngày" }
+        year: { en: "Idea: 12/2026 · First live version: 12/2026, within one day", vi: "Ý tưởng: 12/2026 · Bản chạy thật đầu tiên: 12/2026, trong cùng một ngày" }
       },
       problem: {
         en: "I work in a marketing team that runs promotions, events, partnerships and online channels in parallel. When tasks, feedback and files sit in separate spreadsheets, chats and emails, it is hard to see who owns what and what is stuck. The manager has to ask around for updates, and team members have to gather the same information again for the weekly report. I needed one shared place for this work, with company-only access and no software budget.",
@@ -318,7 +318,7 @@ window.SITE = {
         { b: { en: "Build and test", vi: "Xây và kiểm thử" }, en: "Claude wrote the interface and the Apps Script backend, with Google Sheets as the database, and tested them on a simulated server.", vi: "Claude viết giao diện và phần máy chủ bằng Apps Script, dùng Google Sheets làm cơ sở dữ liệu, rồi kiểm thử trên máy chủ giả lập." },
         { b: { en: "Deploy", vi: "Triển khai" }, en: "Code went to a private GitHub repository and the site to Cloudflare Pages. I authorised the accounts, connected the Teams sign-in flow and tested the live login.", vi: "Code nằm trong kho GitHub riêng tư, trang web chạy trên Cloudflare Pages. Tôi cấp quyền tài khoản, kết nối luồng đăng nhập qua Teams và thử đăng nhập trên bản thật." }
       ],
-      impact: { en: "The first version is live and ready for the team to start using. These are the changes it is designed to bring.", vi: "Bản đầu tiên đã chạy và sẵn sàng để team bắt đầu dùng. Đây là những thay đổi mà app hướng tới." },
+      impact: { en: "The first version is live and ready for the team to start using. These are design goals, not measured results yet. The data on the screens above is illustrative.", vi: "Bản đầu tiên đã chạy và sẵn sàng để team bắt đầu dùng. Đây là mục tiêu thiết kế, chưa phải kết quả đã đo. Dữ liệu trên các màn hình ở trên chỉ mang tính minh họa." },
       impactPoints: [
         { b: { en: "Less reporting time", vi: "Bớt thời gian làm báo cáo" }, en: "the weekly report comes from tasks already logged, so nobody compiles it again.", vi: "báo cáo tuần lấy từ các việc đã ghi nhận, không ai phải tổng hợp lại từ đầu." },
         { b: { en: "Fewer missed details", vi: "Giảm sót việc" }, en: "owner, deadline and expected result are recorded when the task is assigned.", vi: "người phụ trách, hạn và kết quả cần đạt được ghi ngay khi giao việc." },
