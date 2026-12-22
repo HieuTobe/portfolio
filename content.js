@@ -426,7 +426,7 @@ window.SITE = {
       gallery: [],
       status: {
         label: { en: "Project status", vi: "Tình trạng dự án" },
-        text: { en: "PNJ had confirmed its participation and the preparation was complete. The participation was cancelled three days before the event, after a change in business priorities, so the booth never ran and there are no PNJ results to report. The event itself went ahead without PNJ. All images below are design renders and plans, not photos from the event.", vi: "PNJ đã chốt tham gia và khâu chuẩn bị đã hoàn tất. Việc tham dự bị hủy 3 ngày trước ngày diễn ra do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả nào của PNJ để báo cáo. Sự kiện vẫn diễn ra như kế hoạch của ban tổ chức, không có PNJ. Toàn bộ hình ảnh bên dưới là phối cảnh thiết kế và bản vẽ, không phải ảnh chụp tại sự kiện." }
+        text: { en: "PNJ had confirmed its participation and the preparation was complete. The participation was cancelled three days before the event, after a change in business priorities, so the booth never ran and there are no PNJ results to report. The event itself went ahead without PNJ. Images below are design renders and plans, plus one credited image from the organizer; none is a photo of a PNJ booth.", vi: "PNJ đã chốt tham gia và khâu chuẩn bị đã hoàn tất. Việc tham dự bị hủy 3 ngày trước ngày diễn ra do thay đổi ưu tiên kinh doanh, nên gian hàng chưa từng vận hành và không có kết quả nào của PNJ để báo cáo. Sự kiện vẫn diễn ra như kế hoạch của ban tổ chức, không có PNJ. Hình ảnh bên dưới là phối cảnh thiết kế, bản vẽ và một ảnh của ban tổ chức có ghi nguồn; không có ảnh nào là gian hàng PNJ thật." }
       },
       tags: ["Jewelry Retail", "Event Planning", "Cancelled 3 days before"],
       title: { en: "Wedding Expo 2026: a booth confirmed, then cancelled", vi: "Wedding Expo 2026: đã chốt gian hàng, hủy trước 3 ngày" },
@@ -435,8 +435,8 @@ window.SITE = {
         vi: "Kế hoạch tham gia triển lãm cưới hai ngày tại TP.HCM, chuẩn bị trọn vẹn từ gian hàng, hàng hóa, nhân sự đến activation, trước khi dừng lại ở giai đoạn sát ngày diễn ra."
       },
       headline: {
-        en: "Planned for a *two-day wedding expo* that PNJ never took part in.",
-        vi: "Kế hoạch cho *một triển lãm cưới hai ngày* mà PNJ chưa kịp tham gia."
+        en: "A booth confirmed for a *two-day wedding expo,* cancelled three days before.",
+        vi: "Gian hàng đã chốt cho *triển lãm cưới hai ngày,* hủy trước 3 ngày."
       },
       intro: {
         en: "An organizer invited PNJ to join Wedding Expo 2026, planned for 17–18 July 2026 in Ho Chi Minh City. PNJ agreed and secured a booth position, and I built the participation plan and coordinated the preparation with partners and internal teams. Three days before the event, leadership cancelled the participation because business priorities changed. I include it because the preparation is real work, and because handling a late cancellation is part of the job too.",
