@@ -646,3 +646,12 @@ figcaption{font-size:13px;color:var(--muted);margin-top:10px;text-align:left!imp
 .sphase__m b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
 @media(max-width:900px){.scards--4,.scards--3,.ssteps,.sphases{grid-template-columns:1fr 1fr}.ssplit,.ssplit--r,.sgames,.soffers,.stwo{grid-template-columns:1fr}.ssplit--r .ssplit__img{order:0}}
 @media(max-width:600px){.scards--2,.scards--3,.scards--4,.ssteps,.sphases,.smedia__g--2,.smedia__g--3{grid-template-columns:1fr}.sbar{grid-template-columns:1fr 44px}.sbar__l{grid-column:1/-1}.sbar__t{grid-column:1}.soffer dl>div{grid-template-columns:1fr}}
+
+/* Chapters: heading on top, content below, so no empty left column next to tall content */
+.chapter{grid-template-columns:1fr;gap:22px}
+.chapter .body{max-width:none}
+.chapter .body>p{max-width:880px}
+@media(min-width:900px){
+  .chapter .body>ul:has(li:nth-child(4)),.chapter .body>ol:has(li:nth-child(4)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;align-items:start}
+}
+@media(max-width:560px){.dt table{min-width:0;font-size:13px}.dt th{font-size:10px;letter-spacing:.04em;padding:10px 6px}.dt td{padding:10px 6px}.dt th:first-child,.dt td:first-child{padding-left:12px}.dt th:last-child,.dt td:last-child{padding-right:12px}.dt th:not(:first-child),.dt td:not(:first-child){white-space:normal}.dt__w{overflow-x:visible}}
