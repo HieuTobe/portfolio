@@ -331,6 +331,79 @@ window.SITE = {
       }
     },
     {
+      id: "ticket-transfer",
+      logo: "assets/logos/pnj.png",
+      company: "PNJ",
+      color: "#6B3A1F",
+      cover: "assets/work/ticket-transfer/cover.jpg", hero: "assets/work/ticket-transfer/hero.jpg",
+      gallery: ["assets/work/ticket-transfer/arch.jpg"],
+      flow: {
+        wide: true,
+        lead: { en: "How a request moves from a chat message to a finished transfer. All screens show a demo page with made-up data.", vi: "Một yêu cầu đi từ tin nhắn chat đến khi chuyển xong như thế nào. Mọi màn hình là trang mô phỏng với dữ liệu tự đặt." },
+        steps: [
+          { img: "assets/work/ticket-transfer/f1.jpg", title: { en: "See every request on one board", vi: "Thấy mọi yêu cầu trên một bảng" }, text: { en: "The tracking board shows what is waiting, in progress, overdue, blocked and done, so nothing gets buried in the chat.", vi: "Bảng theo dõi cho thấy yêu cầu nào đang chờ, đang xử lý, trễ, bị chặn và đã xong, nên không còn yêu cầu nào bị trôi trong chat." } },
+          { img: "assets/work/ticket-transfer/f2.jpg", title: { en: "Turn free text into a structured request", vi: "Biến chữ tự do thành yêu cầu có cấu trúc" }, text: { en: "Stores write in many styles. The tool picks out the customer, the store holding the ticket and the destination store. A thumbs-up on the message approves the transfer, which I can do from my phone.", vi: "Mỗi cửa hàng viết một kiểu. Công cụ nhận ra khách hàng, cửa hàng đang giữ ticket và cửa hàng nhận. Thả 👍 vào tin nhắn là duyệt chuyển, nên tôi duyệt được cả trên điện thoại." } },
+          { img: "assets/work/ticket-transfer/f3.jpg", title: { en: "Stop and say why", vi: "Dừng lại và nói rõ vì sao" }, text: { en: "Before any transfer the tool checks the ticket status, its current store and the region. If a check fails, the request is blocked with a reason and goes back to a person. Requests for another region are forwarded to a second group and followed up.", vi: "Trước mỗi lần chuyển, công cụ kiểm tra trạng thái ticket, cửa hàng đang giữ và khu vực. Kiểm tra nào không đạt thì yêu cầu bị chặn kèm lý do và quay về người xử lý. Yêu cầu sang khu vực khác được chuyển tiếp sang nhóm thứ hai và theo dõi kết quả." } },
+          { img: "assets/work/ticket-transfer/f4.jpg", title: { en: "Roll out in three stages", vi: "Triển khai theo ba nấc" }, text: { en: "Dry run first, then one real case, and only then continuous use. Every run leaves a log with the result and the reason, so it is easy to review later.", vi: "Chạy thử trước, rồi một trường hợp thật, cuối cùng mới chạy liên tục. Mỗi lượt chạy đều để lại nhật ký với kết quả và lý do, nên dễ xem lại." } }
+        ]
+      },
+      tags: ["Jewelry Retail", "Internal Tool", "Automation"],
+      title: { en: "Ticket Transfer Assistant", vi: "Trợ lý luân chuyển ticket" },
+      summary: {
+        en: "A browser-based assistant that turns transfer requests in a chat group into checked, traceable ticket transfers.",
+        vi: "Công cụ chạy ngay trên trình duyệt, biến yêu cầu luân chuyển trong nhóm chat thành các lượt chuyển ticket được kiểm tra và theo dõi rõ ràng."
+      },
+      headline: {
+        en: "From free-form chat to *checked, traceable transfers.*",
+        vi: "Từ tin nhắn chat tự do đến *lượt chuyển được kiểm tra và theo dõi.*"
+      },
+      intro: {
+        en: "Two small tools work together inside the browser: one reads requests in the chat, the other checks and transfers tickets in the ticketing system.",
+        vi: "Hai công cụ nhỏ phối hợp ngay trong trình duyệt: một công cụ đọc yêu cầu trong nhóm chat, công cụ còn lại kiểm tra và chuyển ticket trên hệ thống."
+      },
+      facts: {
+        role: { en: "Process owner, product designer and tester. I built the code with an AI coding assistant.", vi: "Người đưa ra bài toán, thiết kế quy trình, thiết kế sản phẩm và kiểm thử. Phần code tôi xây cùng trợ lý AI." },
+        audience: { en: "Built for the on-duty transfer role, serving requests from stores in the Ho Chi Minh City area", vi: "Dành cho người trực luân chuyển, phục vụ yêu cầu từ các cửa hàng khu vực TP.HCM" },
+        tools: { en: "JavaScript bookmarklets · Microsoft Teams (web) · internal ticketing system (web) · Claude · Playwright", vi: "JavaScript bookmarklet · Microsoft Teams bản web · hệ thống ticket nội bộ bản web · Claude · Playwright" },
+        year: { en: "December 2026, improved over several versions", vi: "Tháng 12/2026, cải tiến qua nhiều phiên bản" }
+      },
+      problem: {
+        en: "When a customer wants to be served at a different store, their ticket has to be moved there. Stores sent these requests as free-form chat messages. The person on duty read each one, looked up the customer, checked which store held the ticket, moved it by hand, then replied in the group. Requests involving other regions also had to be forwarded to a second group and followed up. Messages came in many formats, some got buried, and one misread store code could send a ticket to the wrong place.",
+        vi: "Khi khách muốn được phục vụ ở cửa hàng khác, ticket của khách phải được chuyển theo. Các cửa hàng gửi yêu cầu bằng tin nhắn tự do trong nhóm chat. Người trực phải đọc từng tin, tra khách hàng, xem cửa hàng nào đang giữ ticket, chuyển tay rồi phản hồi lại nhóm. Yêu cầu liên quan đến khu vực khác còn phải chuyển tiếp sang nhóm thứ hai và theo dõi kết quả. Tin nhắn mỗi người viết một kiểu, dễ bị trôi, và chỉ cần đọc nhầm một mã cửa hàng là ticket có thể đi sai nơi."
+      },
+      solution: {
+        en: "Two small tools inside the browser: one reads the chat, the other checks and transfers tickets.",
+        vi: "Hai công cụ nhỏ ngay trong trình duyệt: một công cụ đọc nhóm chat, công cụ còn lại kiểm tra và chuyển ticket."
+      },
+      points: [
+        { b: { en: "Reads free-form messages", vi: "Đọc tin nhắn tự do" }, en: "picks out the customer, the current store and the destination store from different writing styles.", vi: "nhận ra khách hàng, cửa hàng đang giữ và cửa hàng nhận từ nhiều cách viết khác nhau." },
+        { b: { en: "Checks before acting", vi: "Kiểm tra trước khi làm" }, en: "verifies ticket status and location first. Unclear cases go back to a person.", vi: "xác minh trạng thái và vị trí ticket trước. Trường hợp không rõ được trả về cho người xử lý." },
+        { b: { en: "Approval by reaction", vi: "Duyệt bằng cảm xúc" }, en: "a thumbs-up on the message approves a transfer, so I can also approve from my phone.", vi: "thả 👍 vào tin nhắn là duyệt chuyển, nên tôi duyệt được cả trên điện thoại." },
+        { b: { en: "One tracking board", vi: "Một bảng theo dõi chung" }, en: "shows what is waiting, what is overdue and why a request was blocked.", vi: "thấy yêu cầu nào đang chờ, yêu cầu nào trễ và lý do bị chặn." },
+        { b: { en: "Closes the loop", vi: "Phản hồi khép kín" }, en: "marks completed requests in the chat so the requester can see the result.", vi: "đánh dấu yêu cầu đã xong ngay trong nhóm chat để người gửi biết kết quả." }
+      ],
+      how: { en: "", vi: "" },
+      steps: [
+        { b: { en: "Map the work", vi: "Vẽ lại công việc" }, en: "I wrote down each step I did on duty and sorted requests into separate flows.", vi: "Tôi ghi ra từng bước mình làm khi trực và chia yêu cầu thành các luồng riêng." },
+        { b: { en: "Choose the approach", vi: "Chọn hướng làm" }, en: "I first explored a workflow automation platform, then chose bookmarklets because they run in the browser and need no separate server.", vi: "Ban đầu tôi tìm hiểu nền tảng tự động hóa quy trình, sau đó chọn bookmarklet vì chạy ngay trên trình duyệt, không cần máy chủ riêng." },
+        { b: { en: "Set the rules", vi: "Đặt quy tắc" }, en: "I decided when the tool may act, when it must ask and when it must stop.", vi: "Tôi quyết định khi nào công cụ được tự làm, khi nào phải hỏi và khi nào phải dừng." },
+        { b: { en: "Build with AI", vi: "Xây cùng AI" }, en: "I described the rules, supplied message formats and reviewed behavior. Claude helped write the code.", vi: "Tôi mô tả quy tắc, cung cấp các dạng tin nhắn và kiểm tra cách công cụ hoạt động. Claude hỗ trợ viết code." },
+        { b: { en: "Test in stages", vi: "Thử theo từng nấc" }, en: "Simulated pages first, then a dry-run mode, one real case, and finally continuous use.", vi: "Trang mô phỏng trước, rồi chế độ chạy thử, một trường hợp thật, cuối cùng mới chạy liên tục." },
+        { b: { en: "Improve from real shifts", vi: "Cải tiến từ ca trực thật" }, en: "I used logs and screenshots to find errors, then released updated versions with a guide.", vi: "Tôi dùng nhật ký và ảnh chụp màn hình để tìm lỗi, rồi ra bản mới kèm hướng dẫn." }
+      ],
+      impact: { en: "", vi: "" },
+      impactPoints: [
+        { b: { en: "Less repetitive work", vi: "Bớt việc lặp lại" }, en: "fewer manual steps between reading, looking up, transferring and replying.", vi: "giảm thao tác tay giữa các bước đọc tin, tra cứu, chuyển và phản hồi." },
+        { b: { en: "Lower risk of mistakes", vi: "Giảm nguy cơ sai sót" }, en: "store and ticket status are checked before every transfer.", vi: "cửa hàng và trạng thái ticket được kiểm tra trước mỗi lần chuyển." },
+        { b: { en: "Better visibility", vi: "Minh bạch hơn" }, en: "waiting, overdue and blocked requests appear in one place.", vi: "yêu cầu đang chờ, trễ hoặc bị chặn đều nằm ở một nơi." },
+        { b: { en: "Easier to trace", vi: "Dễ tra lại" }, en: "each processed request leaves a result and a reason to review later.", vi: "mỗi yêu cầu đã xử lý đều có kết quả và lý do để xem lại." }
+      ],
+      learned: {
+        en: "The hardest part was not automating the clicks. It was deciding when the tool should stop and ask a person. I am most proud of turning a routine I knew first-hand into a working product, even though I come from marketing rather than software engineering.",
+        vi: "Phần khó nhất không phải là tự động hóa thao tác bấm, mà là quyết định khi nào công cụ phải dừng lại để hỏi con người. Điều tôi tự hào nhất là biến một công việc mình trực tiếp làm hằng ngày thành sản phẩm chạy được, dù xuất thân từ marketing chứ không phải kỹ sư phần mềm."
+      }
+    },
+    {
       id: "pnj-mall",
       logo: "assets/logos/pnj.png",
       company: "PNJ",
@@ -1112,7 +1185,7 @@ window.SITE = {
         role: { en: "Brand Marketing Specialist", vi: "Brand Marketing Specialist" }, date: { en: "03/2026 – Present", vi: "03/2026 – Hiện tại" },
         intro: { en: "Integrated ATL/BTL communication and retail marketing for 100+ stores in HCMC.", vi: "Truyền thông tích hợp ATL/BTL và retail marketing cho hơn 100 cửa hàng tại TP.HCM." },
         groups: [
-          { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker", "task-manager"] },
+          { label: { en: "Internal digital tools", vi: "Công cụ số nội bộ" }, items: ["promotion-handbook", "transfer-tracker", "ticket-transfer", "task-manager"] },
           { label: { en: "Trade & Activation", vi: "Trade & Activation" }, items: ["pnj-mall", "pnj-unitour", "pnj-hawee", "wedding-expo"] }
         ] },
       { company: "W Business Center & NAI Vietnam", logos: [{ src: "assets/logos/wbc.png", h: 40 }, { src: "assets/logos/nai.png", h: 28 }],
